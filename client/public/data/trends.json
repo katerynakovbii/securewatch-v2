@@ -1,14 +1,137 @@
 {
-  "lastRunAt": "2026-11-30T05:16:26.111Z",
+  "lastRunAt": "2026-12-01T08:11:17.677Z",
   "trends": [
+    {
+      "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
+      "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
+      "status": "confirmed",
+      "firstDetected": "2026-11-27",
+      "lastActive": "2026-12-01",
+      "cooledAt": null,
+      "rationale": "Microsoft's agent-framework PyPI package was compromised to push a credential stealer (Nov 18), and React2Shell exploitation automated harvesting of tens of thousands of credentials from 400+ organizations (Nov 30). GitGuardian's State of Secrets Sprawl 2026 reveals 64% of valid secrets from 2022 still worked in January 2026 due to remediation delays (Nov 25). Meta Muse credential extraction via malicious webpages (Nov 21) adds another vector. These incidents across developer platforms, CI/CD systems, and AI assistants demonstrate systemic credential lifecycle management failures affecting hundreds of organizations.",
+      "signalTypes": [],
+      "articleCount": 5,
+      "sources": [
+        "The Hacker News",
+        "Dark Reading"
+      ],
+      "articles": [
+        {
+          "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html",
+          "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials",
+          "source": "The Hacker News",
+          "publishedAt": "2026-11-18"
+        },
+        {
+          "url": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
+          "title": "Cursor Traces Malicious Claude Code Extensions to Third-Party Breach",
+          "source": "Dark Reading",
+          "publishedAt": "2026-11-17"
+        },
+        {
+          "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
+          "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
+          "source": "The Hacker News",
+          "publishedAt": "2026-11-25"
+        },
+        {
+          "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+          "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+          "source": "Dark Reading",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "url": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html",
+          "title": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
+          "source": "The Hacker News",
+          "publishedAt": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": "ai-agents-creating-new-unauthorized-access-and-control-risks",
+      "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
+      "status": "emerging",
+      "firstDetected": "2026-11-23",
+      "lastActive": "2026-12-01",
+      "cooledAt": null,
+      "rationale": "Dark Reading analysis details how AI agents operating within enterprise systems create new access control challenges requiring identity, runtime, and development controls to converge and keep agents within assigned tasks (Nov 21). This architectural mismatch between traditional access models designed for humans and autonomous AI agents executing multiple actions based on natural language instructions represents a fundamental shift in how organizations must approach access control policy enforcement.",
+      "signalTypes": [
+        "source_authority",
+        "cross_topic",
+        "velocity"
+      ],
+      "articleCount": 2,
+      "sources": [
+        "Dark Reading",
+        "The Hacker News"
+      ],
+      "articles": [
+        {
+          "url": "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
+          "title": "How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
+          "source": "Dark Reading",
+          "publishedAt": "2026-11-21"
+        },
+        {
+          "url": "https://thehackernews.com/2026/11/when-ai-agent-goes-wrong-can-you-stop-it.html",
+          "title": "When an AI Agent Goes Wrong, Can You Stop It?",
+          "source": "The Hacker News",
+          "publishedAt": "2026-11-13"
+        }
+      ]
+    },
+    {
+      "id": "access-control-system-interoperability-emerging-as-market-de",
+      "name": "Access control system interoperability emerging as market demand forcing industry standardization",
+      "status": "emerging",
+      "firstDetected": "2026-11-20",
+      "lastActive": "2026-12-01",
+      "cooledAt": null,
+      "rationale": "Security Sales editorial states that people want interoperability in access control systems but it essentially doesn't exist yet (Nov 19). AMAG and SIA celebrated 150 graduates of the OSDP training program with 200 more in the pipeline (Nov 20), demonstrating industry-wide standardization efforts around interoperability protocols. NAPCO identifies technician shortage and market hurdles around access control adoption (Nov 18), confirming interoperability and standardization are critical industry priorities. Allegion's vertically integrated solutions and multiple vendor initiatives reflect market-wide push for open standards.",
+      "signalTypes": [
+        "source_authority",
+        "cross_topic"
+      ],
+      "articleCount": 4,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/insights/access-control-closed-on-purpose-its-time-to-open-it/621592/",
+          "title": "Access Control Was Closed on Purpose. It’s Time to Open It.",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-19"
+        },
+        {
+          "url": "https://www.securitysales.com/sponsored/allegion-on-vertically-integrated-solutions-for-access-control/621489/",
+          "title": "Allegion on Vertically Integrated Solutions for Access Control",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-23"
+        },
+        {
+          "url": "https://www.securitysales.com/news/amag-sia-150-osdp-training-program-graduates/621636/",
+          "title": "AMAG and SIA Celebrate First 150 OSDP Training Program Graduates",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.securitysales.com/sponsored/napco-access-control-real-hurdles-labor-cost-and-awareness/621580/",
+          "title": "Access Control&#8217;s Real Hurdles: Labor, Cost and Awareness",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-18"
+        }
+      ]
+    },
     {
       "id": "ai-adoption-uncertainty-in-video-security-due-to-trust-and-a",
       "name": "AI adoption uncertainty in video security due to trust and accountability gaps",
       "status": "confirmed",
       "firstDetected": "2026-11-18",
-      "lastActive": "2026-11-30",
+      "lastActive": "2026-12-01",
       "cooledAt": null,
-      "rationale": "IQSIGHT report shows AI is the #1 video security investment priority but fewer than 10% of organizations are ready, with trust, proof and accountability identified as gatekeepers to adoption (Nov 17). A separate editorial emphasizes building trust in AI tools through guardrails and accountability mechanisms (Nov 17). Resideo's launch of AI camera and software portal reflects the market push to address these gaps (Nov 19). Southeastern University using DSPM to enable safer AI adoption (Nov 24) demonstrates widespread organizational concern about deploying AI without proper trust frameworks.",
+      "rationale": "Resideo launched AI camera and software portal to provide intelligent video monitoring and AI-powered insights (Nov 19), reflecting market push to address trust gaps. Southeastern University used DSPM to uncover sensitive information and lay groundwork for safer AI adoption (Nov 24), demonstrating widespread organizational concern about deploying AI without proper trust frameworks. These initiatives show vendors and enterprises actively working to establish the accountability mechanisms and guardrails necessary to accelerate AI adoption in video security.",
       "signalTypes": [
         "source_authority",
         "velocity",
@@ -53,124 +176,13 @@
       ]
     },
     {
-      "id": "access-control-system-interoperability-emerging-as-market-de",
-      "name": "Access control system interoperability emerging as market demand forcing industry standardization",
-      "status": "emerging",
-      "firstDetected": "2026-11-20",
-      "lastActive": "2026-11-30",
-      "cooledAt": null,
-      "rationale": "Security Sales editorial states that people want interoperability in access control systems but it essentially doesn't exist yet (Nov 19). Allegion's vertically integrated solutions showcase breadth across ecosystem components (Nov 23). AMAG and SIA celebrated 150 graduates of OSDP training program with 200 more in pipeline (Nov 20), signaling industry-wide standardization efforts around interoperability protocols. NAPCO addressing access control technician shortage and market hurdles (Nov 18) confirms this is a priority area requiring industry alignment around open standards.",
-      "signalTypes": [
-        "source_authority",
-        "cross_topic"
-      ],
-      "articleCount": 4,
-      "sources": [
-        "Security Sales"
-      ],
-      "articles": [
-        {
-          "url": "https://www.securitysales.com/insights/access-control-closed-on-purpose-its-time-to-open-it/621592/",
-          "title": "Access Control Was Closed on Purpose. It’s Time to Open It.",
-          "source": "Security Sales",
-          "publishedAt": "2026-11-19"
-        },
-        {
-          "url": "https://www.securitysales.com/sponsored/allegion-on-vertically-integrated-solutions-for-access-control/621489/",
-          "title": "Allegion on Vertically Integrated Solutions for Access Control",
-          "source": "Security Sales",
-          "publishedAt": "2026-11-23"
-        },
-        {
-          "url": "https://www.securitysales.com/news/amag-sia-150-osdp-training-program-graduates/621636/",
-          "title": "AMAG and SIA Celebrate First 150 OSDP Training Program Graduates",
-          "source": "Security Sales",
-          "publishedAt": "2026-11-20"
-        },
-        {
-          "url": "https://www.securitysales.com/sponsored/napco-access-control-real-hurdles-labor-cost-and-awareness/621580/",
-          "title": "Access Control&#8217;s Real Hurdles: Labor, Cost and Awareness",
-          "source": "Security Sales",
-          "publishedAt": "2026-11-18"
-        }
-      ]
-    },
-    {
-      "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
-      "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
-      "status": "emerging",
-      "firstDetected": "2026-11-27",
-      "lastActive": "2026-11-30",
-      "cooledAt": null,
-      "rationale": "Microsoft's agent-framework PyPI package was compromised to push a credential stealer (Nov 18), and Cursor's malicious Claude Code extension exposed credentials via compromised Fireworks API key (Nov 17), demonstrating developers and AI tools as systematic attack vectors for credential harvesting. The GitGuardian report reveals that 64% of valid secrets discovered in 2022 still worked in January 2026, indicating widespread remediation delays (Nov 25). These independent incidents across multiple developer platforms combined with credential persistence data signal systemic risk in how development organizations handle credential lifecycle management.",
-      "signalTypes": [],
-      "articleCount": 3,
-      "sources": [
-        "The Hacker News",
-        "Dark Reading"
-      ],
-      "articles": [
-        {
-          "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html",
-          "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials",
-          "source": "The Hacker News",
-          "publishedAt": "2026-11-18"
-        },
-        {
-          "url": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
-          "title": "Cursor Traces Malicious Claude Code Extensions to Third-Party Breach",
-          "source": "Dark Reading",
-          "publishedAt": "2026-11-17"
-        },
-        {
-          "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-          "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-          "source": "The Hacker News",
-          "publishedAt": "2026-11-25"
-        }
-      ]
-    },
-    {
-      "id": "ai-agents-creating-new-unauthorized-access-and-control-risks",
-      "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
-      "status": "emerging",
-      "firstDetected": "2026-11-23",
-      "lastActive": "2026-11-30",
-      "cooledAt": null,
-      "rationale": "Dark Reading analysis details how AI agents operating within enterprise systems create new access control challenges, as identity, runtime, and development controls must converge to keep agents within assigned tasks (Nov 21). This represents a fundamental architectural mismatch between traditional access control models designed for human users and the runtime behavior of autonomous AI agents that can execute multiple actions based on natural language instructions.",
-      "signalTypes": [
-        "source_authority",
-        "cross_topic",
-        "velocity"
-      ],
-      "articleCount": 2,
-      "sources": [
-        "Dark Reading",
-        "The Hacker News"
-      ],
-      "articles": [
-        {
-          "url": "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
-          "title": "How Security Vendors Are Tackling Access-Control Challenges for AI Agents",
-          "source": "Dark Reading",
-          "publishedAt": "2026-11-21"
-        },
-        {
-          "url": "https://thehackernews.com/2026/11/when-ai-agent-goes-wrong-can-you-stop-it.html",
-          "title": "When an AI Agent Goes Wrong, Can You Stop It?",
-          "source": "The Hacker News",
-          "publishedAt": "2026-11-13"
-        }
-      ]
-    },
-    {
       "id": "llm-integrated-mobile-malware-enabling-automated-credential-",
       "name": "LLM-integrated mobile malware enabling automated credential harvesting at scale",
       "status": "emerging",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-11-30",
+      "lastActive": "2026-12-01",
       "cooledAt": null,
-      "rationale": "Bazuka, a previously unknown Android malware framework discovered by ThreatFabric, integrates large language models for victim management and control at scale, using fake screen overlays to hide credential theft and device control (Nov 20). The integration of LLM capabilities into mobile malware represents a significant escalation in automation and sophistication for targeting credential harvesting across potentially thousands of devices simultaneously.",
+      "rationale": "Bazuka, a previously unknown Android malware framework discovered by ThreatFabric, integrates large language models for victim management and control at scale, using fake screen overlays to hide credential theft and device control (Nov 20). The integration of LLM capabilities into mobile malware represents a significant escalation in automation and sophistication for targeting credential harvesting across potentially thousands of devices simultaneously, creating a new attack surface not previously seen in mobile threats.",
       "signalTypes": [
         "claim_magnitude",
         "velocity",
@@ -194,9 +206,9 @@
       "name": "Holiday seasonal staffing creating critical physical security vulnerability windows",
       "status": "emerging",
       "firstDetected": "2026-11-24",
-      "lastActive": "2026-11-30",
+      "lastActive": "2026-12-01",
       "cooledAt": null,
-      "rationale": "Security Sales editorial highlights that seasonal hiring during the holiday season puts pressure on physical security in ways that are easy to miss, suggesting integrators can position themselves by addressing these gaps (Nov 23). This identifies a recurring, predictable window of heightened risk created by temporary workforce expansion and reduced security oversight during peak retail activity periods that creates exploitable security vulnerabilities coinciding with high-value inventory periods.",
+      "rationale": "Security Sales editorial highlights that seasonal hiring during the holiday season puts pressure on physical security in ways that are easy to miss, suggesting integrators can position themselves by addressing these gaps (Nov 23). This identifies a recurring, predictable window of heightened risk created by temporary workforce expansion and reduced security oversight during peak retail activity periods that coincides with high-value inventory and holiday shopping traffic.",
       "signalTypes": [
         "cross_topic",
         "velocity",
@@ -218,10 +230,10 @@
     {
       "id": "meta-muse-ai-assistant-credential-and-conversation-extractio",
       "name": "Meta Muse AI assistant credential and conversation extraction via web exploit",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-11-30",
       "lastActive": "2026-11-30",
-      "cooledAt": null,
+      "cooledAt": "2026-12-01",
       "rationale": "Security researchers demonstrated that a malicious webpage could extract Meta Muse user's private conversations and stored memories from the assistant without triggering approval prompts, extending to credentials stored for connected accounts (Nov 21). This reveals a critical vulnerability in AI assistant architecture where web-based exploitation can bypass security controls to access sensitive user data and credentials.",
       "signalTypes": [
         "claim_magnitude",
