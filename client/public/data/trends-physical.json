@@ -1,19 +1,19 @@
 {
-  "lastRunAt": "2026-12-01T08:11:17.677Z",
+  "lastRunAt": "2026-12-02T09:49:09.479Z",
   "trends": [
     {
       "id": "access-control-innovation-momentum-and-market-expansion",
       "name": "Access control innovation momentum and market expansion",
       "status": "emerging",
       "firstDetected": "2026-10-30",
-      "lastActive": "2026-12-01",
+      "lastActive": "2026-12-02",
       "cooledAt": null,
-      "rationale": "Five articles from Security Sales between Nov 18-24 document sustained access control vendor innovation and market positioning. NAPCO's Nov 18 article on labor and technician awareness challenges, the Nov 19 Rapid Response First/Resideo One integration announcement, Allegion's Nov 23 vertically integrated solutions positioning, and the Nov 20 SIA OSDP training program milestone (150 graduates with 200 in pipeline) demonstrate concentrated competitive advancement across cloud infrastructure, strategic partnerships, and industry certification driving access control market expansion.",
+      "rationale": "Five articles from Security Sales between Nov 19-30 document sustained access control vendor innovation and market positioning. The Nov 20 SIA OSDP training program milestone (150 graduates with 200 in pipeline), Nov 23 Allegion vertically integrated solutions positioning, Nov 19 Rapid Response First/Resideo One integration announcement, and Nov 30 TNT Awards submission opening across access control and surveillance categories demonstrate concentrated competitive advancement driving access control market expansion.",
       "signalTypes": [
         "velocity",
         "cross_topic"
       ],
-      "articleCount": 12,
+      "articleCount": 13,
       "sources": [
         "Security Sales"
       ],
@@ -89,44 +89,12 @@
           "title": "Allegion on Vertically Integrated Solutions for Access Control",
           "source": "Security Sales",
           "publishedAt": "2026-11-23"
-        }
-      ]
-    },
-    {
-      "id": "access-control-technician-labor-shortage-and-skill-gaps",
-      "name": "Access control technician labor shortage and skill gaps",
-      "status": "emerging",
-      "firstDetected": "2026-11-19",
-      "lastActive": "2026-12-01",
-      "cooledAt": null,
-      "rationale": "NAPCO vice president of sales Rob Etmans explicitly identifies technician shortage and skill gaps as core market barriers in the Nov 18 article. The Nov 20 SIA OSDP training program announcement (150 graduates with 200 in pipeline) directly responds to this skill gap by establishing industry-recognized certification. The Nov 23 holiday staffing article raises seasonal pressure on physical security staffing, confirming this as a sustained and multi-faceted market constraint.",
-      "signalTypes": [
-        "source_authority",
-        "claim_magnitude",
-        "velocity"
-      ],
-      "articleCount": 3,
-      "sources": [
-        "Security Sales"
-      ],
-      "articles": [
-        {
-          "url": "https://www.securitysales.com/sponsored/napco-access-control-real-hurdles-labor-cost-and-awareness/621580/",
-          "title": "Access Control&#8217;s Real Hurdles: Labor, Cost and Awareness",
-          "source": "Security Sales",
-          "publishedAt": "2026-11-18"
         },
         {
-          "url": "https://www.securitysales.com/news/amag-sia-150-osdp-training-program-graduates/621636/",
-          "title": "AMAG and SIA Celebrate First 150 OSDP Training Program Graduates",
+          "url": "https://www.securitysales.com/news/2027-top-new-technology-tnt-awards-submissions/621706/",
+          "title": "Submissions Now Open for 2027 Top New Technology (TNT) Awards",
           "source": "Security Sales",
-          "publishedAt": "2026-11-20"
-        },
-        {
-          "url": "https://www.securitysales.com/insights/closing-security-gaps-holiday-season-staffing-surge/621649/",
-          "title": "Closing the Security Gaps During the Holiday Season Staffing Surge",
-          "source": "Security Sales",
-          "publishedAt": "2026-11-23"
+          "publishedAt": "2026-11-30"
         }
       ]
     },
@@ -135,9 +103,9 @@
       "name": "Access control interoperability and integration standards demand",
       "status": "emerging",
       "firstDetected": "2026-11-20",
-      "lastActive": "2026-12-01",
+      "lastActive": "2026-12-02",
       "cooledAt": null,
-      "rationale": "The Nov 19 Security Sales article explicitly states that people want interoperability in access control systems but it basically doesn't exist yet, positioning this as documented market demand. This aligns directly with the Nov 19 Rapid Response First/Resideo One integration announcement and the Nov 20 SIA OSDP training program milestone emphasizing standardized protocols, demonstrating vendor and industry movement toward addressing interoperability gaps.",
+      "rationale": "The Nov 19 Security Sales article explicitly documents that people want interoperability in access control systems but it basically doesn't exist yet, positioning this as a market demand gap. This aligns directly with the Nov 19 Rapid Response First/Resideo One integration announcement and the Nov 20 SIA OSDP training program emphasizing standardized protocols (OSDP), demonstrating vendor and industry movement toward addressing interoperability gaps.",
       "signalTypes": [
         "velocity",
         "cross_topic"
@@ -178,9 +146,9 @@
       "name": "Holiday seasonal staffing creating physical security vulnerabilities",
       "status": "emerging",
       "firstDetected": "2026-11-24",
-      "lastActive": "2026-12-01",
+      "lastActive": "2026-12-02",
       "cooledAt": null,
-      "rationale": "The Nov 23 Security Sales article identifies seasonal hiring during the holiday surge as a specific physical security vulnerability that integrators can help customers address. This signals a timely market opportunity for integrators to position security solutions around predictable annual staffing peaks during the peak retail and logistics season.",
+      "rationale": "The Nov 23 Security Sales article identifies seasonal hiring during the holiday surge as a specific physical security vulnerability that integrators can help customers address. Combined with Nov 20 SIA OSDP training program establishing technician skill standards and Nov 24 Milestone Developer Summit emphasizing technology partnerships, this signals a timely market opportunity for integrators to position security solutions around predictable annual staffing peaks.",
       "signalTypes": [
         "velocity"
       ],
@@ -202,9 +170,9 @@
       "name": "Physical security ecosystem consolidation and technology partnership expansion",
       "status": "emerging",
       "firstDetected": "2026-11-25",
-      "lastActive": "2026-12-01",
+      "lastActive": "2026-12-02",
       "cooledAt": null,
-      "rationale": "Multiple articles from Nov 19-24 document strategic partnerships and ecosystem expansion among major vendors. The Nov 19 Rapid Response First/Resideo One integration, the Nov 23 Allegion vertically integrated solutions announcement, and the Nov 24 Milestone Systems Developer Summit (160+ developers from 35 countries) demonstrate coordinated movement toward platform consolidation and partner ecosystem deepening as competitive strategy.",
+      "rationale": "Multiple articles from Nov 19-24 document strategic partnerships and ecosystem expansion among major vendors. The Nov 19 Rapid Response First/Resideo One integration, Nov 23 Allegion vertically integrated solutions announcement, and Nov 24 Milestone Systems Developer Summit (160+ developers from 35 countries) demonstrate coordinated movement toward platform consolidation and partner ecosystem deepening as a core competitive strategy.",
       "signalTypes": [
         "source_authority",
         "velocity"
@@ -231,6 +199,44 @@
           "title": "Milestone Brings Together Partners and Developers for Annual Summit",
           "source": "Security Sales",
           "publishedAt": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "id": "access-control-technician-labor-shortage-and-skill-gaps",
+      "name": "Access control technician labor shortage and skill gaps",
+      "status": "cooled",
+      "firstDetected": "2026-11-19",
+      "lastActive": "2026-12-01",
+      "cooledAt": "2026-12-02",
+      "rationale": "NAPCO vice president of sales Rob Etmans explicitly identifies technician shortage and skill gaps as core market barriers in the Nov 18 article. The Nov 20 SIA OSDP training program announcement (150 graduates with 200 in pipeline) directly responds to this skill gap by establishing industry-recognized certification. The Nov 23 holiday staffing article raises seasonal pressure on physical security staffing, confirming this as a sustained and multi-faceted market constraint.",
+      "signalTypes": [
+        "source_authority",
+        "claim_magnitude",
+        "velocity"
+      ],
+      "articleCount": 3,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/sponsored/napco-access-control-real-hurdles-labor-cost-and-awareness/621580/",
+          "title": "Access Control&#8217;s Real Hurdles: Labor, Cost and Awareness",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-18"
+        },
+        {
+          "url": "https://www.securitysales.com/news/amag-sia-150-osdp-training-program-graduates/621636/",
+          "title": "AMAG and SIA Celebrate First 150 OSDP Training Program Graduates",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/closing-security-gaps-holiday-season-staffing-surge/621649/",
+          "title": "Closing the Security Gaps During the Holiday Season Staffing Surge",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-23"
         }
       ]
     },

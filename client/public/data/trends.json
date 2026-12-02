@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-12-01T08:11:17.677Z",
+  "lastRunAt": "2026-12-02T09:49:09.479Z",
   "trends": [
     {
       "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
       "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
       "status": "confirmed",
       "firstDetected": "2026-11-27",
-      "lastActive": "2026-12-01",
+      "lastActive": "2026-12-02",
       "cooledAt": null,
-      "rationale": "Microsoft's agent-framework PyPI package was compromised to push a credential stealer (Nov 18), and React2Shell exploitation automated harvesting of tens of thousands of credentials from 400+ organizations (Nov 30). GitGuardian's State of Secrets Sprawl 2026 reveals 64% of valid secrets from 2022 still worked in January 2026 due to remediation delays (Nov 25). Meta Muse credential extraction via malicious webpages (Nov 21) adds another vector. These incidents across developer platforms, CI/CD systems, and AI assistants demonstrate systemic credential lifecycle management failures affecting hundreds of organizations.",
+      "rationale": "React2Shell exploitation automated harvesting of tens of thousands of credentials from 400+ organizations across cloud, AI, and CI/CD systems (Nov 30). GitGuardian's State of Secrets Sprawl 2026 reveals 64% of valid secrets from 2022 still worked in January 2026 due to remediation delays (Nov 25). Meta Muse credential extraction via malicious webpages (Nov 21) adds another vector. These incidents across developer platforms, CI/CD systems, and AI assistants demonstrate systemic credential lifecycle management failures affecting hundreds of organizations.",
       "signalTypes": [],
       "articleCount": 5,
       "sources": [
@@ -53,18 +53,19 @@
       "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
       "status": "emerging",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-01",
+      "lastActive": "2026-12-02",
       "cooledAt": null,
-      "rationale": "Dark Reading analysis details how AI agents operating within enterprise systems create new access control challenges requiring identity, runtime, and development controls to converge and keep agents within assigned tasks (Nov 21). This architectural mismatch between traditional access models designed for humans and autonomous AI agents executing multiple actions based on natural language instructions represents a fundamental shift in how organizations must approach access control policy enforcement.",
+      "rationale": "Dark Reading details how AI agents operating within enterprise systems create new access control challenges requiring identity, runtime, and development controls to converge and keep agents within assigned tasks (Nov 21). Resideo's AI camera and software portal integration demonstrates vendor efforts to establish accountability mechanisms for autonomous systems (Nov 19). Southeastern University used DSPM to lay groundwork for safer AI adoption (Nov 24), reflecting widespread organizational concern about deploying AI without proper trust frameworks. This architectural mismatch between traditional access models designed for humans and autonomous AI agents represents a fundamental shift in access control policy enforcement.",
       "signalTypes": [
         "source_authority",
         "cross_topic",
         "velocity"
       ],
-      "articleCount": 2,
+      "articleCount": 4,
       "sources": [
         "Dark Reading",
-        "The Hacker News"
+        "The Hacker News",
+        "Security Sales"
       ],
       "articles": [
         {
@@ -78,6 +79,18 @@
           "title": "When an AI Agent Goes Wrong, Can You Stop It?",
           "source": "The Hacker News",
           "publishedAt": "2026-11-13"
+        },
+        {
+          "url": "https://www.securitysales.com/news/resideo-cx6t-camera-software-portal-ai-security-portfolio/621602/",
+          "title": "Resideo Adds Camera and Software Portal to AI Security Portfolio",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-19"
+        },
+        {
+          "url": "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
+          "title": "How Southeastern University Got a Handle on Its Data",
+          "source": "Dark Reading",
+          "publishedAt": "2026-11-24"
         }
       ]
     },
@@ -86,9 +99,9 @@
       "name": "Access control system interoperability emerging as market demand forcing industry standardization",
       "status": "emerging",
       "firstDetected": "2026-11-20",
-      "lastActive": "2026-12-01",
+      "lastActive": "2026-12-02",
       "cooledAt": null,
-      "rationale": "Security Sales editorial states that people want interoperability in access control systems but it essentially doesn't exist yet (Nov 19). AMAG and SIA celebrated 150 graduates of the OSDP training program with 200 more in the pipeline (Nov 20), demonstrating industry-wide standardization efforts around interoperability protocols. NAPCO identifies technician shortage and market hurdles around access control adoption (Nov 18), confirming interoperability and standardization are critical industry priorities. Allegion's vertically integrated solutions and multiple vendor initiatives reflect market-wide push for open standards.",
+      "rationale": "Security Sales editorial states that people want interoperability in access control systems but it essentially doesn't exist yet, with integrators able to gain competitive advantage by raising this issue (Nov 19). AMAG and SIA celebrated 150 graduates of the OSDP training program with 200 more in the pipeline, demonstrating industry-wide standardization efforts around interoperability protocols (Nov 20). Allegion's vertically integrated solutions presentation reflects market-wide push for open standards and ecosystem breadth (Nov 23). These initiatives across multiple vendors show the industry is mobilizing around standardization as a critical market demand.",
       "signalTypes": [
         "source_authority",
         "cross_topic"
@@ -125,12 +138,102 @@
       ]
     },
     {
+      "id": "llm-integrated-mobile-malware-enabling-automated-credential-",
+      "name": "LLM-integrated mobile malware enabling automated credential harvesting at scale",
+      "status": "emerging",
+      "firstDetected": "2026-11-23",
+      "lastActive": "2026-12-02",
+      "cooledAt": null,
+      "rationale": "Bazuka, a previously unknown Android malware framework discovered by ThreatFabric, integrates large language models for victim management and control at scale, using fake screen overlays to hide credential theft and device control (Nov 20). The integration of LLM capabilities into mobile malware represents a significant escalation in automation and sophistication for targeting credential harvesting across potentially thousands of devices simultaneously, creating a new attack surface not previously seen in mobile threats.",
+      "signalTypes": [
+        "claim_magnitude",
+        "velocity",
+        "source_authority"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "The Hacker News"
+      ],
+      "articles": [
+        {
+          "url": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
+          "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
+          "source": "The Hacker News",
+          "publishedAt": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "holiday-seasonal-staffing-creating-critical-physical-securit",
+      "name": "Holiday seasonal staffing creating critical physical security vulnerability windows",
+      "status": "emerging",
+      "firstDetected": "2026-11-24",
+      "lastActive": "2026-12-02",
+      "cooledAt": null,
+      "rationale": "Security Sales editorial highlights that seasonal hiring during the holiday season puts pressure on physical security in ways that are easy to miss, suggesting integrators can position themselves by addressing these gaps (Nov 23). This identifies a recurring, predictable window of heightened risk created by temporary workforce expansion and reduced security oversight during peak retail activity periods that coincides with high-value inventory and holiday shopping traffic.",
+      "signalTypes": [
+        "cross_topic",
+        "velocity",
+        "source_authority"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/insights/closing-security-gaps-holiday-season-staffing-surge/621649/",
+          "title": "Closing the Security Gaps During the Holiday Season Staffing Surge",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": "executive-leadership-appointments-at-security-vendors-positi",
+      "name": "Executive leadership appointments at security vendors positioning for 2027 growth",
+      "status": "emerging",
+      "firstDetected": "2026-12-02",
+      "lastActive": "2026-12-02",
+      "cooledAt": null,
+      "rationale": "Multiple security vendors announced senior leadership appointments within days: Lumana appointed McSweeney as VP of U.S. Channel Sales (Dec 1), SAGE Integration appointed Inclan as VP of Corporate Development (Nov 23), Everon appointed Sanpietro as Senior VP of Service (Nov 19). These simultaneous leadership promotions across different companies suggest industry-wide positioning for expansion and market consolidation heading into 2027.",
+      "signalTypes": [
+        "source_authority",
+        "velocity",
+        "cross_topic"
+      ],
+      "articleCount": 3,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/lumana-mike-mcsweeney-vp-u-s-channel-sales/621745/",
+          "title": "Lumana Appoints McSweeney as Vice President of U.S. Channel Sales",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "url": "https://www.securitysales.com/news/sage-integration-hannah-inclan-vp-corporate-development/621661/",
+          "title": "SAGE Integration Welcomes Inclan as VP of Corporate Development",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-23"
+        },
+        {
+          "url": "https://www.securitysales.com/news/everon-michael-sanpietro-senior-vice-president-service/621598/",
+          "title": "Everon Appoints Michael Sanpietro as Senior Vice President, Service",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-19"
+        }
+      ]
+    },
+    {
       "id": "ai-adoption-uncertainty-in-video-security-due-to-trust-and-a",
       "name": "AI adoption uncertainty in video security due to trust and accountability gaps",
-      "status": "confirmed",
+      "status": "cooled",
       "firstDetected": "2026-11-18",
       "lastActive": "2026-12-01",
-      "cooledAt": null,
+      "cooledAt": "2026-12-02",
       "rationale": "Resideo launched AI camera and software portal to provide intelligent video monitoring and AI-powered insights (Nov 19), reflecting market push to address trust gaps. Southeastern University used DSPM to uncover sensitive information and lay groundwork for safer AI adoption (Nov 24), demonstrating widespread organizational concern about deploying AI without proper trust frameworks. These initiatives show vendors and enterprises actively working to establish the accountability mechanisms and guardrails necessary to accelerate AI adoption in video security.",
       "signalTypes": [
         "source_authority",
@@ -172,58 +275,6 @@
           "title": "How Southeastern University Got a Handle on Its Data",
           "source": "Dark Reading",
           "publishedAt": "2026-11-24"
-        }
-      ]
-    },
-    {
-      "id": "llm-integrated-mobile-malware-enabling-automated-credential-",
-      "name": "LLM-integrated mobile malware enabling automated credential harvesting at scale",
-      "status": "emerging",
-      "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-01",
-      "cooledAt": null,
-      "rationale": "Bazuka, a previously unknown Android malware framework discovered by ThreatFabric, integrates large language models for victim management and control at scale, using fake screen overlays to hide credential theft and device control (Nov 20). The integration of LLM capabilities into mobile malware represents a significant escalation in automation and sophistication for targeting credential harvesting across potentially thousands of devices simultaneously, creating a new attack surface not previously seen in mobile threats.",
-      "signalTypes": [
-        "claim_magnitude",
-        "velocity",
-        "source_authority"
-      ],
-      "articleCount": 1,
-      "sources": [
-        "The Hacker News"
-      ],
-      "articles": [
-        {
-          "url": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
-          "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
-          "source": "The Hacker News",
-          "publishedAt": "2026-11-20"
-        }
-      ]
-    },
-    {
-      "id": "holiday-seasonal-staffing-creating-critical-physical-securit",
-      "name": "Holiday seasonal staffing creating critical physical security vulnerability windows",
-      "status": "emerging",
-      "firstDetected": "2026-11-24",
-      "lastActive": "2026-12-01",
-      "cooledAt": null,
-      "rationale": "Security Sales editorial highlights that seasonal hiring during the holiday season puts pressure on physical security in ways that are easy to miss, suggesting integrators can position themselves by addressing these gaps (Nov 23). This identifies a recurring, predictable window of heightened risk created by temporary workforce expansion and reduced security oversight during peak retail activity periods that coincides with high-value inventory and holiday shopping traffic.",
-      "signalTypes": [
-        "cross_topic",
-        "velocity",
-        "source_authority"
-      ],
-      "articleCount": 1,
-      "sources": [
-        "Security Sales"
-      ],
-      "articles": [
-        {
-          "url": "https://www.securitysales.com/insights/closing-security-gaps-holiday-season-staffing-surge/621649/",
-          "title": "Closing the Security Gaps During the Holiday Season Staffing Surge",
-          "source": "Security Sales",
-          "publishedAt": "2026-11-23"
         }
       ]
     },
