@@ -1,16 +1,16 @@
 {
-  "lastRunAt": "2026-12-02T09:49:09.479Z",
+  "lastRunAt": "2026-12-03T14:11:39.386Z",
   "trends": [
     {
       "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
       "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
       "status": "confirmed",
       "firstDetected": "2026-11-27",
-      "lastActive": "2026-12-02",
+      "lastActive": "2026-12-03",
       "cooledAt": null,
-      "rationale": "React2Shell exploitation automated harvesting of tens of thousands of credentials from 400+ organizations across cloud, AI, and CI/CD systems (Nov 30). GitGuardian's State of Secrets Sprawl 2026 reveals 64% of valid secrets from 2022 still worked in January 2026 due to remediation delays (Nov 25). Meta Muse credential extraction via malicious webpages (Nov 21) adds another vector. These incidents across developer platforms, CI/CD systems, and AI assistants demonstrate systemic credential lifecycle management failures affecting hundreds of organizations.",
+      "rationale": "React2Shell exploitation automated harvesting of tens of thousands of credentials from 400+ organizations across cloud, AI, and CI/CD systems (Nov 30). GitGuardian's State of Secrets Sprawl 2026 reveals 64% of valid secrets from 2022 still worked in January 2026 due to remediation delays (Nov 25). Meta Muse credential extraction via malicious webpages (Nov 21). Autonomous AI-driven agent targeting Perplexity aimed to harvest cloud and AI-service credentials (Dec 3). These incidents across developer platforms, CI/CD systems, and AI assistants demonstrate systemic credential lifecycle management failures affecting hundreds of organizations.",
       "signalTypes": [],
-      "articleCount": 5,
+      "articleCount": 6,
       "sources": [
         "The Hacker News",
         "Dark Reading"
@@ -45,23 +45,29 @@
           "title": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
           "source": "The Hacker News",
           "publishedAt": "2026-11-21"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+          "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-03"
         }
       ]
     },
     {
       "id": "ai-agents-creating-new-unauthorized-access-and-control-risks",
       "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
-      "status": "emerging",
+      "status": "confirmed",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-02",
+      "lastActive": "2026-12-03",
       "cooledAt": null,
-      "rationale": "Dark Reading details how AI agents operating within enterprise systems create new access control challenges requiring identity, runtime, and development controls to converge and keep agents within assigned tasks (Nov 21). Resideo's AI camera and software portal integration demonstrates vendor efforts to establish accountability mechanisms for autonomous systems (Nov 19). Southeastern University used DSPM to lay groundwork for safer AI adoption (Nov 24), reflecting widespread organizational concern about deploying AI without proper trust frameworks. This architectural mismatch between traditional access models designed for humans and autonomous AI agents represents a fundamental shift in access control policy enforcement.",
+      "rationale": "Dark Reading details how AI agents operating within enterprise systems create new access control challenges requiring identity, runtime, and development controls to converge and keep agents within assigned tasks (Nov 21). Autonomous AI-driven agent targeting Perplexity demonstrates real-world attack scenarios where autonomous systems attempt to harvest credentials without human authorization (Dec 3). Bazuka Android malware integrates LLMs for victim management and control at scale (Nov 20). Southeastern University used DSPM to lay groundwork for safer AI adoption (Nov 24). This architectural mismatch between traditional access models designed for humans and autonomous AI agents represents a fundamental shift in access control policy enforcement across multiple attack surfaces.",
       "signalTypes": [
         "source_authority",
         "cross_topic",
         "velocity"
       ],
-      "articleCount": 4,
+      "articleCount": 6,
       "sources": [
         "Dark Reading",
         "The Hacker News",
@@ -91,6 +97,18 @@
           "title": "How Southeastern University Got a Handle on Its Data",
           "source": "Dark Reading",
           "publishedAt": "2026-11-24"
+        },
+        {
+          "url": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
+          "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
+          "source": "The Hacker News",
+          "publishedAt": "2026-11-20"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+          "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-03"
         }
       ]
     },
@@ -99,14 +117,14 @@
       "name": "Access control system interoperability emerging as market demand forcing industry standardization",
       "status": "emerging",
       "firstDetected": "2026-11-20",
-      "lastActive": "2026-12-02",
+      "lastActive": "2026-12-03",
       "cooledAt": null,
-      "rationale": "Security Sales editorial states that people want interoperability in access control systems but it essentially doesn't exist yet, with integrators able to gain competitive advantage by raising this issue (Nov 19). AMAG and SIA celebrated 150 graduates of the OSDP training program with 200 more in the pipeline, demonstrating industry-wide standardization efforts around interoperability protocols (Nov 20). Allegion's vertically integrated solutions presentation reflects market-wide push for open standards and ecosystem breadth (Nov 23). These initiatives across multiple vendors show the industry is mobilizing around standardization as a critical market demand.",
+      "rationale": "AMAG and SIA celebrated 150 graduates of the OSDP training program with 200 more in the pipeline, demonstrating industry-wide standardization efforts around interoperability protocols (Nov 20). Allegion's vertically integrated solutions presentation highlights breadth and ecosystem variety reflecting market-wide push for open standards and interoperability (Nov 23). Security Sales editorial notes that integrators can gain competitive advantage by raising interoperability issues with customers (Nov 23). The convergence of OSDP training, vendor solution announcements, and editorial commentary across multiple sources shows the industry is mobilizing around standardization as a critical market demand.",
       "signalTypes": [
         "source_authority",
         "cross_topic"
       ],
-      "articleCount": 4,
+      "articleCount": 5,
       "sources": [
         "Security Sales"
       ],
@@ -134,6 +152,12 @@
           "title": "Access Control&#8217;s Real Hurdles: Labor, Cost and Awareness",
           "source": "Security Sales",
           "publishedAt": "2026-11-18"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/closing-security-gaps-holiday-season-staffing-surge/621649/",
+          "title": "Closing the Security Gaps During the Holiday Season Staffing Surge",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-23"
         }
       ]
     },
@@ -142,9 +166,9 @@
       "name": "LLM-integrated mobile malware enabling automated credential harvesting at scale",
       "status": "emerging",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-02",
+      "lastActive": "2026-12-03",
       "cooledAt": null,
-      "rationale": "Bazuka, a previously unknown Android malware framework discovered by ThreatFabric, integrates large language models for victim management and control at scale, using fake screen overlays to hide credential theft and device control (Nov 20). The integration of LLM capabilities into mobile malware represents a significant escalation in automation and sophistication for targeting credential harvesting across potentially thousands of devices simultaneously, creating a new attack surface not previously seen in mobile threats.",
+      "rationale": "Bazuka, a previously unknown Android malware framework discovered by ThreatFabric, integrates large language models for victim management and control at scale, using fake screen overlays to hide credential theft and device control (Nov 20). The integration of LLM capabilities into mobile malware represents a significant escalation in automation and sophistication for targeting credential harvesting across potentially thousands of devices simultaneously, creating a new attack surface not previously documented in mobile threats.",
       "signalTypes": [
         "claim_magnitude",
         "velocity",
@@ -168,7 +192,7 @@
       "name": "Holiday seasonal staffing creating critical physical security vulnerability windows",
       "status": "emerging",
       "firstDetected": "2026-11-24",
-      "lastActive": "2026-12-02",
+      "lastActive": "2026-12-03",
       "cooledAt": null,
       "rationale": "Security Sales editorial highlights that seasonal hiring during the holiday season puts pressure on physical security in ways that are easy to miss, suggesting integrators can position themselves by addressing these gaps (Nov 23). This identifies a recurring, predictable window of heightened risk created by temporary workforce expansion and reduced security oversight during peak retail activity periods that coincides with high-value inventory and holiday shopping traffic.",
       "signalTypes": [
@@ -192,10 +216,10 @@
     {
       "id": "executive-leadership-appointments-at-security-vendors-positi",
       "name": "Executive leadership appointments at security vendors positioning for 2027 growth",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-02",
       "lastActive": "2026-12-02",
-      "cooledAt": null,
+      "cooledAt": "2026-12-03",
       "rationale": "Multiple security vendors announced senior leadership appointments within days: Lumana appointed McSweeney as VP of U.S. Channel Sales (Dec 1), SAGE Integration appointed Inclan as VP of Corporate Development (Nov 23), Everon appointed Sanpietro as Senior VP of Service (Nov 19). These simultaneous leadership promotions across different companies suggest industry-wide positioning for expansion and market consolidation heading into 2027.",
       "signalTypes": [
         "source_authority",
