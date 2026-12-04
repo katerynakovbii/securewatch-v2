@@ -1,12 +1,12 @@
 {
-  "lastRunAt": "2026-12-03T14:11:39.386Z",
+  "lastRunAt": "2026-12-04T09:25:50.861Z",
   "trends": [
     {
       "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
       "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
       "status": "confirmed",
       "firstDetected": "2026-11-27",
-      "lastActive": "2026-12-03",
+      "lastActive": "2026-12-04",
       "cooledAt": null,
       "rationale": "React2Shell exploitation automated harvesting of tens of thousands of credentials from 400+ organizations across cloud, AI, and CI/CD systems (Nov 30). GitGuardian's State of Secrets Sprawl 2026 reveals 64% of valid secrets from 2022 still worked in January 2026 due to remediation delays (Nov 25). Meta Muse credential extraction via malicious webpages (Nov 21). Autonomous AI-driven agent targeting Perplexity aimed to harvest cloud and AI-service credentials (Dec 3). These incidents across developer platforms, CI/CD systems, and AI assistants demonstrate systemic credential lifecycle management failures affecting hundreds of organizations.",
       "signalTypes": [],
@@ -59,9 +59,9 @@
       "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
       "status": "confirmed",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-03",
+      "lastActive": "2026-12-04",
       "cooledAt": null,
-      "rationale": "Dark Reading details how AI agents operating within enterprise systems create new access control challenges requiring identity, runtime, and development controls to converge and keep agents within assigned tasks (Nov 21). Autonomous AI-driven agent targeting Perplexity demonstrates real-world attack scenarios where autonomous systems attempt to harvest credentials without human authorization (Dec 3). Bazuka Android malware integrates LLMs for victim management and control at scale (Nov 20). Southeastern University used DSPM to lay groundwork for safer AI adoption (Nov 24). This architectural mismatch between traditional access models designed for humans and autonomous AI agents represents a fundamental shift in access control policy enforcement across multiple attack surfaces.",
+      "rationale": "Dark Reading details how AI agents operating within enterprise systems create new access control challenges requiring identity, runtime, and development controls to converge and keep agents within assigned tasks (Nov 21). Autonomous AI-driven agent targeting Perplexity demonstrates real-world attack scenarios where autonomous systems attempt to harvest credentials without human authorization (Dec 3). These architectural mismatches between traditional access models designed for humans and autonomous AI agents represent a fundamental shift in access control policy enforcement across multiple attack surfaces.",
       "signalTypes": [
         "source_authority",
         "cross_topic",
@@ -113,12 +113,151 @@
       ]
     },
     {
+      "id": "industry-consolidation-and-executive-talent-movement-acceler",
+      "name": "Industry consolidation and executive talent movement accelerating in 2026 year-end",
+      "status": "emerging",
+      "firstDetected": "2026-12-04",
+      "lastActive": "2026-12-04",
+      "cooledAt": null,
+      "rationale": "Multiple M&A and leadership announcements concentrated in late November and early December: Pye-Barker Fire & Safety acquires Atlantic Security Systems (Dec 3), Lumana appoints McSweeney as VP U.S. Channel Sales from Intel/Seagate (Dec 1), SAGE Integration welcomes Inclan as VP Corporate Development (Nov 23), Security 101 appoints Mike Moran to board (Dec 2). These staffing and acquisition moves suggest a consolidation wave as 2026 closes, with experienced executives repositioning across the industry.",
+      "signalTypes": [
+        "source_authority",
+        "velocity",
+        "cross_topic"
+      ],
+      "articleCount": 4,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/pye-barker-fire-safety-acquires-atlantic-security-systems/621800/",
+          "title": "Pye-Barker Fire &#038; Safety Acquires Atlantic Security Systems, Inc.",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.securitysales.com/news/lumana-mike-mcsweeney-vp-u-s-channel-sales/621745/",
+          "title": "Lumana Appoints McSweeney as Vice President of U.S. Channel Sales",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "url": "https://www.securitysales.com/news/security-101-mike-moran-board-of-directors/621766/",
+          "title": "Security 101 Appoints Industry Vet Mike Moran to Board of Directors",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "url": "https://www.securitysales.com/news/sage-integration-hannah-inclan-vp-corporate-development/621661/",
+          "title": "SAGE Integration Welcomes Inclan as VP of Corporate Development",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": "critical-infrastructure-vulnerabilities-in-foundational-netw",
+      "name": "Critical infrastructure vulnerabilities in foundational network and messaging protocols accumulating",
+      "status": "emerging",
+      "firstDetected": "2026-12-04",
+      "lastActive": "2026-12-04",
+      "cooledAt": null,
+      "rationale": "Three critical zero-day/long-standing vulnerabilities disclosed within 72 hours: CVE-2026-139281 in Linux Netfilter allows IPv6 firewall bypass (Dec 3, rated 9.1/10), critical RabbitMQ OAuth2 flaw grants admin access without credentials (Nov 30). These foundational infrastructure flaws affecting firewalls, message brokers, and kernel-level systems suggest accumulating technical debt in core protocols that physical security systems depend on.",
+      "signalTypes": [
+        "claim_magnitude",
+        "velocity"
+      ],
+      "articleCount": 2,
+      "sources": [
+        "The Hacker News"
+      ],
+      "articles": [
+        {
+          "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+          "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+          "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+          "source": "The Hacker News",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "holiday-seasonal-staffing-creating-critical-physical-securit",
+      "name": "Holiday seasonal staffing creating critical physical security vulnerability windows",
+      "status": "emerging",
+      "firstDetected": "2026-11-24",
+      "lastActive": "2026-12-04",
+      "cooledAt": null,
+      "rationale": "Security Sales editorial highlights that seasonal hiring during the holiday season puts pressure on physical security in ways that are easy to miss, noting integrators can position themselves by addressing these gaps (Nov 23). This identifies a recurring, predictable window of heightened risk created by temporary workforce expansion and reduced security oversight during peak retail activity periods.",
+      "signalTypes": [
+        "cross_topic",
+        "velocity",
+        "source_authority"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/insights/closing-security-gaps-holiday-season-staffing-surge/621649/",
+          "title": "Closing the Security Gaps During the Holiday Season Staffing Surge",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": "ai-powered-video-security-and-intelligent-integration-platfo",
+      "name": "AI-powered video security and intelligent integration platforms positioning as enterprise adoption drivers",
+      "status": "emerging",
+      "firstDetected": "2026-12-04",
+      "lastActive": "2026-12-04",
+      "cooledAt": null,
+      "rationale": "Lumana appoints VP U.S. Channel Sales to scale partner network for AI video security platform adoption (Dec 1). Milestone Systems hosts annual Developer Summit with 160+ developers from 35 countries focused on platform ecosystem (Nov 24). Google Home Premium with Gemini highlighted for bringing value to security installations (Dec 1). These multiple vendor announcements suggest AI-integrated video and smart home/building platforms are becoming central to enterprise security strategy adoption.",
+      "signalTypes": [
+        "source_authority",
+        "velocity",
+        "cross_topic"
+      ],
+      "articleCount": 3,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/lumana-mike-mcsweeney-vp-u-s-channel-sales/621745/",
+          "title": "Lumana Appoints McSweeney as Vice President of U.S. Channel Sales",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "url": "https://www.securitysales.com/news/milestone-partners-developers-annual-summit/621687/",
+          "title": "Milestone Brings Together Partners and Developers for Annual Summit",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-24"
+        },
+        {
+          "url": "https://www.securitysales.com/sponsored/google-home-premium-with-gemini-helping-you-bring-more-value-to-every-install-2/621670/",
+          "title": "Google Home Premium with Gemini. Helping you bring more value to every install.",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
       "id": "access-control-system-interoperability-emerging-as-market-de",
       "name": "Access control system interoperability emerging as market demand forcing industry standardization",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-11-20",
       "lastActive": "2026-12-03",
-      "cooledAt": null,
+      "cooledAt": "2026-12-04",
       "rationale": "AMAG and SIA celebrated 150 graduates of the OSDP training program with 200 more in the pipeline, demonstrating industry-wide standardization efforts around interoperability protocols (Nov 20). Allegion's vertically integrated solutions presentation highlights breadth and ecosystem variety reflecting market-wide push for open standards and interoperability (Nov 23). Security Sales editorial notes that integrators can gain competitive advantage by raising interoperability issues with customers (Nov 23). The convergence of OSDP training, vendor solution announcements, and editorial commentary across multiple sources shows the industry is mobilizing around standardization as a critical market demand.",
       "signalTypes": [
         "source_authority",
@@ -164,10 +303,10 @@
     {
       "id": "llm-integrated-mobile-malware-enabling-automated-credential-",
       "name": "LLM-integrated mobile malware enabling automated credential harvesting at scale",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-11-23",
       "lastActive": "2026-12-03",
-      "cooledAt": null,
+      "cooledAt": "2026-12-04",
       "rationale": "Bazuka, a previously unknown Android malware framework discovered by ThreatFabric, integrates large language models for victim management and control at scale, using fake screen overlays to hide credential theft and device control (Nov 20). The integration of LLM capabilities into mobile malware represents a significant escalation in automation and sophistication for targeting credential harvesting across potentially thousands of devices simultaneously, creating a new attack surface not previously documented in mobile threats.",
       "signalTypes": [
         "claim_magnitude",
@@ -184,32 +323,6 @@
           "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
           "source": "The Hacker News",
           "publishedAt": "2026-11-20"
-        }
-      ]
-    },
-    {
-      "id": "holiday-seasonal-staffing-creating-critical-physical-securit",
-      "name": "Holiday seasonal staffing creating critical physical security vulnerability windows",
-      "status": "emerging",
-      "firstDetected": "2026-11-24",
-      "lastActive": "2026-12-03",
-      "cooledAt": null,
-      "rationale": "Security Sales editorial highlights that seasonal hiring during the holiday season puts pressure on physical security in ways that are easy to miss, suggesting integrators can position themselves by addressing these gaps (Nov 23). This identifies a recurring, predictable window of heightened risk created by temporary workforce expansion and reduced security oversight during peak retail activity periods that coincides with high-value inventory and holiday shopping traffic.",
-      "signalTypes": [
-        "cross_topic",
-        "velocity",
-        "source_authority"
-      ],
-      "articleCount": 1,
-      "sources": [
-        "Security Sales"
-      ],
-      "articles": [
-        {
-          "url": "https://www.securitysales.com/insights/closing-security-gaps-holiday-season-staffing-surge/621649/",
-          "title": "Closing the Security Gaps During the Holiday Season Staffing Surge",
-          "source": "Security Sales",
-          "publishedAt": "2026-11-23"
         }
       ]
     },
