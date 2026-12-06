@@ -1,12 +1,12 @@
 {
-  "lastRunAt": "2026-12-05T05:20:12.199Z",
+  "lastRunAt": "2026-12-06T04:56:56.474Z",
   "trends": [
     {
       "id": "access-control-innovation-momentum-and-market-expansion",
       "name": "Access control innovation momentum and market expansion",
       "status": "emerging",
       "firstDetected": "2026-10-30",
-      "lastActive": "2026-12-05",
+      "lastActive": "2026-12-06",
       "cooledAt": null,
       "rationale": "The Nov 30 TNT Awards submission opening explicitly includes access control as a category for 2027 innovation recognition. The Nov 23 Allegion vertically integrated solutions announcement demonstrates continued vendor innovation in access control. The Dec 3 Pye-Barker acquisition strengthens regional access control capabilities in the Mid-Atlantic. Multiple vendors are actively positioning access control as a core competitive battleground heading into 2027.",
       "signalTypes": [
@@ -110,7 +110,7 @@
       "name": "Holiday seasonal staffing creating physical security vulnerabilities",
       "status": "emerging",
       "firstDetected": "2026-11-24",
-      "lastActive": "2026-12-05",
+      "lastActive": "2026-12-06",
       "cooledAt": null,
       "rationale": "The Nov 23 Security Sales article explicitly frames seasonal hiring during the holiday surge as a specific, addressable physical security vulnerability that integrators can position as a service opportunity. This timely narrative identifies a predictable annual window where access control and surveillance gaps emerge due to staffing pressures, particularly relevant as the holiday season peaks in December.",
       "signalTypes": [
@@ -136,7 +136,7 @@
       "name": "Physical security ecosystem consolidation and technology partnership expansion",
       "status": "emerging",
       "firstDetected": "2026-11-25",
-      "lastActive": "2026-12-05",
+      "lastActive": "2026-12-06",
       "cooledAt": null,
       "rationale": "The Dec 3 Pye-Barker acquisition of Atlantic Security Systems represents direct market consolidation activity. The Nov 24 Milestone Systems Developer Summit brought together 160+ developers from 35 countries, demonstrating coordinated platform ecosystem expansion. The Nov 23 Allegion vertically integrated solutions positioning shows major vendors simultaneously pursuing both M&A and strategic partnership deepening from late November through early December.",
       "signalTypes": [
