@@ -1,12 +1,12 @@
 {
-  "lastRunAt": "2026-12-06T04:56:56.474Z",
+  "lastRunAt": "2026-12-07T05:19:52.831Z",
   "trends": [
     {
       "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
       "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
       "status": "confirmed",
       "firstDetected": "2026-11-27",
-      "lastActive": "2026-12-06",
+      "lastActive": "2026-12-07",
       "cooledAt": null,
       "rationale": "Autonomous AI-driven agent targeting Perplexity aimed to harvest cloud and AI-service credentials (Dec 3). React2Shell exploitation automated harvesting of tens of thousands of credentials from 400+ organizations across cloud, AI, and CI/CD systems (Nov 30). GitGuardian's State of Secrets Sprawl 2026 reveals 64% of valid secrets from 2022 still worked in January 2026 due to remediation delays (Nov 25). These incidents across developer platforms, CI/CD systems, and AI assistants demonstrate systemic credential lifecycle management failures affecting hundreds of organizations.",
       "signalTypes": [],
@@ -59,9 +59,9 @@
       "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
       "status": "confirmed",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-06",
+      "lastActive": "2026-12-07",
       "cooledAt": null,
-      "rationale": "Autonomous AI-driven agent targeting Perplexity demonstrates real-world attack scenarios where autonomous systems attempt to harvest credentials without human authorization (Dec 3). ThreatsDay briefing reports AI attacks hitting 100+ firms with sophisticated credential collection and exploitation (Dec 3). These architectural mismatches between traditional access models designed for humans and autonomous AI agents represent a fundamental shift in access control policy enforcement across multiple attack surfaces.",
+      "rationale": "Autonomous AI-driven agent targeting Perplexity demonstrates real-world attack scenarios where autonomous systems attempt to harvest credentials without human authorization (Dec 3). ThreatsDay briefing reports AI attacks hitting 100+ firms with sophisticated credential collection and exploitation (Dec 3). These architectural mismatches between traditional access models designed for humans and autonomous AI agents represent a fundamental shift in access control policy enforcement.",
       "signalTypes": [
         "source_authority",
         "cross_topic",
@@ -123,7 +123,7 @@
       "name": "Critical infrastructure vulnerabilities in foundational network and messaging protocols accumulating",
       "status": "emerging",
       "firstDetected": "2026-12-04",
-      "lastActive": "2026-12-06",
+      "lastActive": "2026-12-07",
       "cooledAt": null,
       "rationale": "CVE-2026-139281 in Linux Netfilter allows IPv6 firewall bypass (Dec 3, rated 9.1/10 by Red Hat). Critical RabbitMQ OAuth2 flaw grants admin access without credentials on deployments using management plugin OAuth2 login (Nov 30). These foundational infrastructure flaws affecting firewalls, message brokers, and kernel-level systems suggest accumulating technical debt in core protocols that physical security systems depend on.",
       "signalTypes": [
@@ -150,13 +150,82 @@
       ]
     },
     {
+      "id": "critical-identity-and-api-management-flaws-under-active-expl",
+      "name": "Critical identity and API management flaws under active exploitation in enterprise infrastructure",
+      "status": "emerging",
+      "firstDetected": "2026-12-06",
+      "lastActive": "2026-12-07",
+      "cooledAt": null,
+      "rationale": "CISA added three critical flaws impacting Ping Identity PingIDM and Microsoft Azure API Management to its Known Exploited Vulnerabilities catalog with active exploitation reported (Dec 5). These are foundational identity and API gateway components used across enterprise infrastructure. The active exploitation designation indicates attackers are targeting core authentication and authorization systems at scale.",
+      "signalTypes": [
+        "source_authority",
+        "claim_magnitude",
+        "velocity"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "The Hacker News"
+      ],
+      "articles": [
+        {
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+          "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "2027-industry-conference-expansion-and-regional-event-strate",
+      "name": "2027 industry conference expansion and regional event strategy repositioning",
+      "status": "emerging",
+      "firstDetected": "2026-12-05",
+      "lastActive": "2026-12-07",
+      "cooledAt": null,
+      "rationale": "SIA expands Securing New Ground Conference to London in 2027 alongside NYC (Dec 4). D-Tools announces official itinerary for 2027 User Conference in Atlanta (March 22-24, Dec 4), marking first conference since D-Tools and Portal.io merger. SIA opens call for 2027 Expo Seguridad México speakers (Nov 30). SIA opens 2027 Women in Security Forum Power 100 nominations (Dec 1). Multiple vendors are aggressively scheduling 2027 conferences and expanding to international venues.",
+      "signalTypes": [
+        "velocity",
+        "source_authority"
+      ],
+      "articleCount": 4,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/sia-securing-new-ground-conference-london-2027/621823/",
+          "title": "SIA Expands Securing New Ground Conference to London in 2027",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.securitysales.com/news/d-tools-2027-user-conference-atlanta-itinerary/621834/",
+          "title": "D-Tools Releases Official Itinerary for 2027 User Conference in Atlanta",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.securitysales.com/news/sia-2027-expo-seguridad-mexico-speakers-call/621699/",
+          "title": "SIA Opens Call for 2027 Expo Seguridad México Speakers",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "url": "https://www.securitysales.com/news/sia-opens-2027-women-in-security-forum-power-100-nominations/621729/",
+          "title": "SIA Opens 2027 Women in Security Forum Power 100 Nominations",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
       "id": "industry-consolidation-and-executive-talent-movement-acceler",
       "name": "Industry consolidation and executive talent movement accelerating in 2026 year-end",
       "status": "emerging",
       "firstDetected": "2026-12-04",
-      "lastActive": "2026-12-06",
+      "lastActive": "2026-12-07",
       "cooledAt": null,
-      "rationale": "Pye-Barker Fire & Safety acquires Atlantic Security Systems (Dec 3), Lumana appoints McSweeney as VP U.S. Channel Sales from Intel/Seagate (Dec 1), SAGE Integration welcomes Inclan as VP Corporate Development (Nov 23), Security 101 appoints Mike Moran to board (Dec 2), LVT strengthens Seattle footprint in Bellevue (Dec 3). These staffing and acquisition moves suggest a consolidation wave as 2026 closes, with experienced executives repositioning across the industry.",
+      "rationale": "Pye-Barker Fire & Safety acquires Atlantic Security Systems (Dec 3). Lumana appoints McSweeney as VP U.S. Channel Sales from Intel/Seagate (Dec 1). Security 101 appoints Mike Moran to board (Dec 2). LVT strengthens Seattle footprint in Bellevue (Dec 3). These staffing and acquisition moves suggest a consolidation wave as 2026 closes, with experienced executives repositioning across the industry.",
       "signalTypes": [
         "source_authority",
         "velocity",
@@ -200,54 +269,11 @@
       ]
     },
     {
-      "id": "2027-industry-conference-expansion-and-regional-event-strate",
-      "name": "2027 industry conference expansion and regional event strategy repositioning",
-      "status": "emerging",
-      "firstDetected": "2026-12-05",
-      "lastActive": "2026-12-06",
-      "cooledAt": null,
-      "rationale": "SIA expands Securing New Ground Conference to London in 2027 alongside NYC (Dec 4). D-Tools announces official itinerary for 2027 User Conference in Atlanta (March 22-24, Dec 4), marking first conference since D-Tools and Portal.io merger. SIA opens call for 2027 Expo Seguridad México speakers (Nov 30). SIA opens 2027 Women in Security Forum Power 100 nominations (Dec 1). Multiple vendors are aggressively scheduling 2027 conferences and expanding to international venues.",
-      "signalTypes": [
-        "velocity",
-        "source_authority"
-      ],
-      "articleCount": 4,
-      "sources": [
-        "Security Sales"
-      ],
-      "articles": [
-        {
-          "url": "https://www.securitysales.com/news/sia-securing-new-ground-conference-london-2027/621823/",
-          "title": "SIA Expands Securing New Ground Conference to London in 2027",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-04"
-        },
-        {
-          "url": "https://www.securitysales.com/news/d-tools-2027-user-conference-atlanta-itinerary/621834/",
-          "title": "D-Tools Releases Official Itinerary for 2027 User Conference in Atlanta",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-04"
-        },
-        {
-          "url": "https://www.securitysales.com/news/sia-2027-expo-seguridad-mexico-speakers-call/621699/",
-          "title": "SIA Opens Call for 2027 Expo Seguridad México Speakers",
-          "source": "Security Sales",
-          "publishedAt": "2026-11-30"
-        },
-        {
-          "url": "https://www.securitysales.com/news/sia-opens-2027-women-in-security-forum-power-100-nominations/621729/",
-          "title": "SIA Opens 2027 Women in Security Forum Power 100 Nominations",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-01"
-        }
-      ]
-    },
-    {
       "id": "ai-powered-video-security-and-intelligent-integration-platfo",
       "name": "AI-powered video security and intelligent integration platforms positioning as enterprise adoption drivers",
       "status": "emerging",
       "firstDetected": "2026-12-04",
-      "lastActive": "2026-12-06",
+      "lastActive": "2026-12-07",
       "cooledAt": null,
       "rationale": "Lumana appoints VP U.S. Channel Sales to scale partner network for AI video security platform adoption (Dec 1). Milestone Systems hosts annual Developer Summit with 160+ developers from 35 countries focused on platform ecosystem (Nov 24). Google Home Premium with Gemini highlighted for bringing value to security installations (Dec 1). D-Tools announces portal conference with sessions on cloud and integration (Dec 4). These multiple vendor announcements suggest AI-integrated video and smart building platforms are becoming central to enterprise security strategy adoption.",
       "signalTypes": [
@@ -283,32 +309,6 @@
           "title": "D-Tools Releases Official Itinerary for 2027 User Conference in Atlanta",
           "source": "Security Sales",
           "publishedAt": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "id": "critical-identity-and-api-management-flaws-under-active-expl",
-      "name": "Critical identity and API management flaws under active exploitation in enterprise infrastructure",
-      "status": "emerging",
-      "firstDetected": "2026-12-06",
-      "lastActive": "2026-12-06",
-      "cooledAt": null,
-      "rationale": "CISA added three critical flaws impacting Ping Identity PingIDM and Microsoft Azure API Management to its Known Exploited Vulnerabilities catalog with active exploitation reported (Dec 5). These are foundational identity and API gateway components used across enterprise infrastructure, suggesting attackers are targeting core authentication and authorization systems.",
-      "signalTypes": [
-        "source_authority",
-        "claim_magnitude",
-        "velocity"
-      ],
-      "articleCount": 1,
-      "sources": [
-        "The Hacker News"
-      ],
-      "articles": [
-        {
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-          "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-          "source": "The Hacker News",
-          "publishedAt": "2026-12-05"
         }
       ]
     },

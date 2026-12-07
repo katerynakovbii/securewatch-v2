@@ -1,20 +1,20 @@
 {
-  "lastRunAt": "2026-12-06T04:56:56.474Z",
+  "lastRunAt": "2026-12-07T05:19:52.831Z",
   "trends": [
     {
       "id": "access-control-innovation-momentum-and-market-expansion",
       "name": "Access control innovation momentum and market expansion",
       "status": "emerging",
       "firstDetected": "2026-10-30",
-      "lastActive": "2026-12-06",
+      "lastActive": "2026-12-07",
       "cooledAt": null,
-      "rationale": "The Nov 30 TNT Awards submission opening explicitly includes access control as a category for 2027 innovation recognition. The Nov 23 Allegion vertically integrated solutions announcement demonstrates continued vendor innovation in access control. The Dec 3 Pye-Barker acquisition strengthens regional access control capabilities in the Mid-Atlantic. Multiple vendors are actively positioning access control as a core competitive battleground heading into 2027.",
+      "rationale": "The Nov 30 TNT Awards submission opening explicitly lists access control as a category for 2027 innovation recognition. The Dec 3 Pye-Barker acquisition of Atlantic Security Systems strengthens regional access control capabilities in the Mid-Atlantic. The Dec 4 industry reflections article from Genetec executive Andrew Elvish provides vendor perspective on 2027 positioning. Access control continues to be positioned as a core competitive category heading into 2027.",
       "signalTypes": [
         "velocity",
         "cross_topic",
         "source_authority"
       ],
-      "articleCount": 14,
+      "articleCount": 15,
       "sources": [
         "Security Sales"
       ],
@@ -102,32 +102,12 @@
           "title": "Pye-Barker Fire &#038; Safety Acquires Atlantic Security Systems, Inc.",
           "source": "Security Sales",
           "publishedAt": "2026-12-03"
-        }
-      ]
-    },
-    {
-      "id": "holiday-seasonal-staffing-creating-physical-security-vulnera",
-      "name": "Holiday seasonal staffing creating physical security vulnerabilities",
-      "status": "emerging",
-      "firstDetected": "2026-11-24",
-      "lastActive": "2026-12-06",
-      "cooledAt": null,
-      "rationale": "The Nov 23 Security Sales article explicitly frames seasonal hiring during the holiday surge as a specific, addressable physical security vulnerability that integrators can position as a service opportunity. This timely narrative identifies a predictable annual window where access control and surveillance gaps emerge due to staffing pressures, particularly relevant as the holiday season peaks in December.",
-      "signalTypes": [
-        "velocity",
-        "claim_magnitude",
-        "cross_topic"
-      ],
-      "articleCount": 1,
-      "sources": [
-        "Security Sales"
-      ],
-      "articles": [
+        },
         {
-          "url": "https://www.securitysales.com/insights/closing-security-gaps-holiday-season-staffing-surge/621649/",
-          "title": "Closing the Security Gaps During the Holiday Season Staffing Surge",
+          "url": "https://www.securitysales.com/insights/andrew-elvish-genetec-2026-security-industry-reflections-2027-predictions/621813/",
+          "title": "Andrew Elvish, Genetec, 2026 Reflections and 2027 Predictions",
           "source": "Security Sales",
-          "publishedAt": "2026-11-23"
+          "publishedAt": "2026-12-04"
         }
       ]
     },
@@ -136,15 +116,15 @@
       "name": "Physical security ecosystem consolidation and technology partnership expansion",
       "status": "emerging",
       "firstDetected": "2026-11-25",
-      "lastActive": "2026-12-06",
+      "lastActive": "2026-12-07",
       "cooledAt": null,
-      "rationale": "The Dec 3 Pye-Barker acquisition of Atlantic Security Systems represents direct market consolidation activity. The Nov 24 Milestone Systems Developer Summit brought together 160+ developers from 35 countries, demonstrating coordinated platform ecosystem expansion. The Nov 23 Allegion vertically integrated solutions positioning shows major vendors simultaneously pursuing both M&A and strategic partnership deepening from late November through early December.",
+      "rationale": "The Dec 3 Pye-Barker acquisition of Atlantic Security Systems represents direct market consolidation activity. The Nov 24 Milestone Systems Developer Summit convened 160+ developers from 35 countries, demonstrating coordinated platform ecosystem expansion. The Dec 4 Genetec industry reflections and Dec 3 Pavion leadership insights show major vendors actively engaging with partners and stakeholders during this consolidation window.",
       "signalTypes": [
         "source_authority",
         "velocity",
         "claim_magnitude"
       ],
-      "articleCount": 4,
+      "articleCount": 5,
       "sources": [
         "Security Sales"
       ],
@@ -172,6 +152,38 @@
           "title": "Pye-Barker Fire &#038; Safety Acquires Atlantic Security Systems, Inc.",
           "source": "Security Sales",
           "publishedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/andrew-elvish-genetec-2026-security-industry-reflections-2027-predictions/621813/",
+          "title": "Andrew Elvish, Genetec, 2026 Reflections and 2027 Predictions",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "holiday-seasonal-staffing-creating-physical-security-vulnera",
+      "name": "Holiday seasonal staffing creating physical security vulnerabilities",
+      "status": "cooled",
+      "firstDetected": "2026-11-24",
+      "lastActive": "2026-12-06",
+      "cooledAt": "2026-12-07",
+      "rationale": "The Nov 23 Security Sales article explicitly frames seasonal hiring during the holiday surge as a specific, addressable physical security vulnerability that integrators can position as a service opportunity. This timely narrative identifies a predictable annual window where access control and surveillance gaps emerge due to staffing pressures, particularly relevant as the holiday season peaks in December.",
+      "signalTypes": [
+        "velocity",
+        "claim_magnitude",
+        "cross_topic"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/insights/closing-security-gaps-holiday-season-staffing-surge/621649/",
+          "title": "Closing the Security Gaps During the Holiday Season Staffing Surge",
+          "source": "Security Sales",
+          "publishedAt": "2026-11-23"
         }
       ]
     },
