@@ -1,12 +1,12 @@
 {
-  "lastRunAt": "2026-12-07T05:19:52.831Z",
+  "lastRunAt": "2026-12-08T05:56:42.232Z",
   "trends": [
     {
       "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
       "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
       "status": "confirmed",
       "firstDetected": "2026-11-27",
-      "lastActive": "2026-12-07",
+      "lastActive": "2026-12-08",
       "cooledAt": null,
       "rationale": "Autonomous AI-driven agent targeting Perplexity aimed to harvest cloud and AI-service credentials (Dec 3). React2Shell exploitation automated harvesting of tens of thousands of credentials from 400+ organizations across cloud, AI, and CI/CD systems (Nov 30). GitGuardian's State of Secrets Sprawl 2026 reveals 64% of valid secrets from 2022 still worked in January 2026 due to remediation delays (Nov 25). These incidents across developer platforms, CI/CD systems, and AI assistants demonstrate systemic credential lifecycle management failures affecting hundreds of organizations.",
       "signalTypes": [],
@@ -59,15 +59,15 @@
       "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
       "status": "confirmed",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-07",
+      "lastActive": "2026-12-08",
       "cooledAt": null,
-      "rationale": "Autonomous AI-driven agent targeting Perplexity demonstrates real-world attack scenarios where autonomous systems attempt to harvest credentials without human authorization (Dec 3). ThreatsDay briefing reports AI attacks hitting 100+ firms with sophisticated credential collection and exploitation (Dec 3). These architectural mismatches between traditional access models designed for humans and autonomous AI agents represent a fundamental shift in access control policy enforcement.",
+      "rationale": "Autonomous AI-driven agent targeting Perplexity demonstrates real-world attack scenarios where autonomous systems attempt to harvest credentials without human authorization (Dec 3). ThreatsDay briefing reports AI attacks hitting 100+ firms with sophisticated credential collection and exploitation (Dec 3). FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks (Dec 7). These architectural mismatches between traditional access models designed for humans and autonomous AI agents represent a fundamental shift in access control policy enforcement.",
       "signalTypes": [
         "source_authority",
         "cross_topic",
         "velocity"
       ],
-      "articleCount": 7,
+      "articleCount": 8,
       "sources": [
         "Dark Reading",
         "The Hacker News",
@@ -115,6 +115,12 @@
           "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
           "source": "The Hacker News",
           "publishedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+          "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+          "source": "Dark Reading",
+          "publishedAt": "2026-12-07"
         }
       ]
     },
@@ -123,7 +129,7 @@
       "name": "Critical infrastructure vulnerabilities in foundational network and messaging protocols accumulating",
       "status": "emerging",
       "firstDetected": "2026-12-04",
-      "lastActive": "2026-12-07",
+      "lastActive": "2026-12-08",
       "cooledAt": null,
       "rationale": "CVE-2026-139281 in Linux Netfilter allows IPv6 firewall bypass (Dec 3, rated 9.1/10 by Red Hat). Critical RabbitMQ OAuth2 flaw grants admin access without credentials on deployments using management plugin OAuth2 login (Nov 30). These foundational infrastructure flaws affecting firewalls, message brokers, and kernel-level systems suggest accumulating technical debt in core protocols that physical security systems depend on.",
       "signalTypes": [
@@ -154,7 +160,7 @@
       "name": "Critical identity and API management flaws under active exploitation in enterprise infrastructure",
       "status": "emerging",
       "firstDetected": "2026-12-06",
-      "lastActive": "2026-12-07",
+      "lastActive": "2026-12-08",
       "cooledAt": null,
       "rationale": "CISA added three critical flaws impacting Ping Identity PingIDM and Microsoft Azure API Management to its Known Exploited Vulnerabilities catalog with active exploitation reported (Dec 5). These are foundational identity and API gateway components used across enterprise infrastructure. The active exploitation designation indicates attackers are targeting core authentication and authorization systems at scale.",
       "signalTypes": [
@@ -180,14 +186,14 @@
       "name": "2027 industry conference expansion and regional event strategy repositioning",
       "status": "emerging",
       "firstDetected": "2026-12-05",
-      "lastActive": "2026-12-07",
+      "lastActive": "2026-12-08",
       "cooledAt": null,
-      "rationale": "SIA expands Securing New Ground Conference to London in 2027 alongside NYC (Dec 4). D-Tools announces official itinerary for 2027 User Conference in Atlanta (March 22-24, Dec 4), marking first conference since D-Tools and Portal.io merger. SIA opens call for 2027 Expo Seguridad México speakers (Nov 30). SIA opens 2027 Women in Security Forum Power 100 nominations (Dec 1). Multiple vendors are aggressively scheduling 2027 conferences and expanding to international venues.",
+      "rationale": "SIA expands Securing New Ground Conference to London in 2027 alongside NYC (Dec 4). D-Tools announces official itinerary for 2027 User Conference in Atlanta (March 22-24, Dec 4), marking first conference since D-Tools and Portal.io merger. SIA opens call for 2027 Expo Seguridad México speakers (Nov 30). Forge and CEDIA plan major investment in CEDIA Expo with new resources for talent, audience development, and education (Dec 7). Multiple vendors are aggressively scheduling 2027 conferences and expanding to international venues.",
       "signalTypes": [
         "velocity",
         "source_authority"
       ],
-      "articleCount": 4,
+      "articleCount": 5,
       "sources": [
         "Security Sales"
       ],
@@ -215,6 +221,12 @@
           "title": "SIA Opens 2027 Women in Security Forum Power 100 Nominations",
           "source": "Security Sales",
           "publishedAt": "2026-12-01"
+        },
+        {
+          "url": "https://www.securitysales.com/news/forge-cedia-major-investment-cedia-expo/621850/",
+          "title": "Forge and CEDIA Plan Major Investment in CEDIA Expo",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-07"
         }
       ]
     },
@@ -223,7 +235,7 @@
       "name": "Industry consolidation and executive talent movement accelerating in 2026 year-end",
       "status": "emerging",
       "firstDetected": "2026-12-04",
-      "lastActive": "2026-12-07",
+      "lastActive": "2026-12-08",
       "cooledAt": null,
       "rationale": "Pye-Barker Fire & Safety acquires Atlantic Security Systems (Dec 3). Lumana appoints McSweeney as VP U.S. Channel Sales from Intel/Seagate (Dec 1). Security 101 appoints Mike Moran to board (Dec 2). LVT strengthens Seattle footprint in Bellevue (Dec 3). These staffing and acquisition moves suggest a consolidation wave as 2026 closes, with experienced executives repositioning across the industry.",
       "signalTypes": [
@@ -273,15 +285,15 @@
       "name": "AI-powered video security and intelligent integration platforms positioning as enterprise adoption drivers",
       "status": "emerging",
       "firstDetected": "2026-12-04",
-      "lastActive": "2026-12-07",
+      "lastActive": "2026-12-08",
       "cooledAt": null,
-      "rationale": "Lumana appoints VP U.S. Channel Sales to scale partner network for AI video security platform adoption (Dec 1). Milestone Systems hosts annual Developer Summit with 160+ developers from 35 countries focused on platform ecosystem (Nov 24). Google Home Premium with Gemini highlighted for bringing value to security installations (Dec 1). D-Tools announces portal conference with sessions on cloud and integration (Dec 4). These multiple vendor announcements suggest AI-integrated video and smart building platforms are becoming central to enterprise security strategy adoption.",
+      "rationale": "Lumana appoints VP U.S. Channel Sales to scale partner network for AI video security platform adoption (Dec 1). Google Home Premium with Gemini highlighted for bringing value to security installations (Dec 1). D-Tools announces portal conference with sessions on cloud and integration (Dec 4). Genetec and Everon executives discuss 2026 reflections and 2027 predictions emphasizing platform integration (Dec 4, Dec 7). These multiple vendor announcements suggest AI-integrated video and smart building platforms are becoming central to enterprise security strategy adoption.",
       "signalTypes": [
         "source_authority",
         "velocity",
         "cross_topic"
       ],
-      "articleCount": 4,
+      "articleCount": 5,
       "sources": [
         "Security Sales"
       ],
@@ -309,6 +321,49 @@
           "title": "D-Tools Releases Official Itinerary for 2027 User Conference in Atlanta",
           "source": "Security Sales",
           "publishedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/andrew-elvish-genetec-2026-security-industry-reflections-2027-predictions/621813/",
+          "title": "Andrew Elvish, Genetec, 2026 Reflections and 2027 Predictions",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "security-industry-consolidation-focus-on-buyer-selectivity-a",
+      "name": "Security industry consolidation focus on buyer selectivity and business valuation in M&A environment",
+      "status": "emerging",
+      "firstDetected": "2026-12-08",
+      "lastActive": "2026-12-08",
+      "cooledAt": null,
+      "rationale": "Security industry vets at Resideo CONNECT 2026 discussed M&A with emphasis on buyers becoming more selective (Dec 7). Articles highlight building a business worth buying and technology matching customer needs as critical (Dec 7, Dec 3). SIA welcomes new Director of Research to produce in-depth industry insights for strategic decision-making (Dec 7). This suggests a maturing M&A market where security dealers must differentiate and justify valuations.",
+      "signalTypes": [
+        "source_authority",
+        "velocity"
+      ],
+      "articleCount": 3,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/buyers-getting-choosier-security-dealers-should-be-too/621858/",
+          "title": "Buyers Are Getting Choosier — and Security Dealers Should Be Too",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.securitysales.com/news/security-industry-association-sia-director-research/621864/",
+          "title": "Security Industry Association (SIA) Welcomes New Director of Research",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/how-security-dealers-match-technology-to-customer/621803/",
+          "title": "How Security Dealers Can Match Technology to the Customer",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-03"
         }
       ]
     },

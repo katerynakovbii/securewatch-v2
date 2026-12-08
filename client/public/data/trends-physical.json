@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-12-07T05:19:52.831Z",
+  "lastRunAt": "2026-12-08T05:56:42.232Z",
   "trends": [
     {
       "id": "access-control-innovation-momentum-and-market-expansion",
       "name": "Access control innovation momentum and market expansion",
       "status": "emerging",
       "firstDetected": "2026-10-30",
-      "lastActive": "2026-12-07",
+      "lastActive": "2026-12-08",
       "cooledAt": null,
-      "rationale": "The Nov 30 TNT Awards submission opening explicitly lists access control as a category for 2027 innovation recognition. The Dec 3 Pye-Barker acquisition of Atlantic Security Systems strengthens regional access control capabilities in the Mid-Atlantic. The Dec 4 industry reflections article from Genetec executive Andrew Elvish provides vendor perspective on 2027 positioning. Access control continues to be positioned as a core competitive category heading into 2027.",
+      "rationale": "The Nov 30 TNT Awards submission opening explicitly lists access control as a category for 2027 innovation recognition. The Dec 3 Pye-Barker acquisition of Atlantic Security Systems strengthens regional access control capabilities in the Mid-Atlantic. The Dec 4 Genetec industry reflections article from executive Andrew Elvish provides vendor perspective on market positioning heading into 2027. Access control is positioned as a core competitive category for innovation and regional expansion.",
       "signalTypes": [
         "velocity",
         "cross_topic",
@@ -116,15 +116,15 @@
       "name": "Physical security ecosystem consolidation and technology partnership expansion",
       "status": "emerging",
       "firstDetected": "2026-11-25",
-      "lastActive": "2026-12-07",
+      "lastActive": "2026-12-08",
       "cooledAt": null,
-      "rationale": "The Dec 3 Pye-Barker acquisition of Atlantic Security Systems represents direct market consolidation activity. The Nov 24 Milestone Systems Developer Summit convened 160+ developers from 35 countries, demonstrating coordinated platform ecosystem expansion. The Dec 4 Genetec industry reflections and Dec 3 Pavion leadership insights show major vendors actively engaging with partners and stakeholders during this consolidation window.",
+      "rationale": "The Dec 3 Pye-Barker acquisition of Atlantic Security Systems represents direct market consolidation activity strengthening regional capabilities. The Dec 4 Genetec executive Andrew Elvish article reflects major vendors engaging with industry stakeholders during consolidation windows. The Dec 3 Pavion leadership insights from Andy Bierer demonstrate vendor engagement and mentorship within the consolidating ecosystem. Multiple articles from Dec 3-4 show vendors actively positioning themselves during industry consolidation.",
       "signalTypes": [
         "source_authority",
         "velocity",
         "claim_magnitude"
       ],
-      "articleCount": 5,
+      "articleCount": 6,
       "sources": [
         "Security Sales"
       ],
@@ -158,6 +158,12 @@
           "title": "Andrew Elvish, Genetec, 2026 Reflections and 2027 Predictions",
           "source": "Security Sales",
           "publishedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/andy-bierer-pavion-best-security-advice/621790/",
+          "title": "Andy Bierer, Pavion: Best Advice",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-03"
         }
       ]
     },
