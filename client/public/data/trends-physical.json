@@ -1,20 +1,20 @@
 {
-  "lastRunAt": "2026-12-08T05:56:42.232Z",
+  "lastRunAt": "2026-12-09T03:04:58.662Z",
   "trends": [
     {
       "id": "access-control-innovation-momentum-and-market-expansion",
       "name": "Access control innovation momentum and market expansion",
       "status": "emerging",
       "firstDetected": "2026-10-30",
-      "lastActive": "2026-12-08",
+      "lastActive": "2026-12-09",
       "cooledAt": null,
-      "rationale": "The Nov 30 TNT Awards submission opening explicitly lists access control as a category for 2027 innovation recognition. The Dec 3 Pye-Barker acquisition of Atlantic Security Systems strengthens regional access control capabilities in the Mid-Atlantic. The Dec 4 Genetec industry reflections article from executive Andrew Elvish provides vendor perspective on market positioning heading into 2027. Access control is positioned as a core competitive category for innovation and regional expansion.",
+      "rationale": "The Nov 30 TNT Awards submission opening explicitly lists access control as a category for 2027 innovation recognition. The Dec 3 Pye-Barker acquisition of Atlantic Security Systems strengthens regional access control capabilities in the Mid-Atlantic. The Dec 4 Genetec industry reflections article from executive Andrew Elvish provides vendor perspective on market positioning heading into 2027. The Dec 8 Genetec VP Pervez Siddiqui and Dec 3 Pavion Andy Bierer executive insights demonstrate vendor leadership engagement in market evolution.",
       "signalTypes": [
         "velocity",
         "cross_topic",
         "source_authority"
       ],
-      "articleCount": 15,
+      "articleCount": 16,
       "sources": [
         "Security Sales"
       ],
@@ -108,6 +108,12 @@
           "title": "Andrew Elvish, Genetec, 2026 Reflections and 2027 Predictions",
           "source": "Security Sales",
           "publishedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/pervez-siddiqui-genetec-best-security-advice/621880/",
+          "title": "Pervez Siddiqui, Vice President, Genetec: Best Advice",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-08"
         }
       ]
     },
@@ -116,15 +122,15 @@
       "name": "Physical security ecosystem consolidation and technology partnership expansion",
       "status": "emerging",
       "firstDetected": "2026-11-25",
-      "lastActive": "2026-12-08",
+      "lastActive": "2026-12-09",
       "cooledAt": null,
-      "rationale": "The Dec 3 Pye-Barker acquisition of Atlantic Security Systems represents direct market consolidation activity strengthening regional capabilities. The Dec 4 Genetec executive Andrew Elvish article reflects major vendors engaging with industry stakeholders during consolidation windows. The Dec 3 Pavion leadership insights from Andy Bierer demonstrate vendor engagement and mentorship within the consolidating ecosystem. Multiple articles from Dec 3-4 show vendors actively positioning themselves during industry consolidation.",
+      "rationale": "The Dec 3 Pye-Barker acquisition of Atlantic Security Systems represents direct market consolidation activity strengthening regional capabilities in the Mid-Atlantic. The Dec 4 Genetec executive Andrew Elvish article reflects major vendors engaging with industry stakeholders and providing 2027 predictions during consolidation windows. The Dec 3 Pavion leadership insights from Andy Bierer and Dec 8 Genetec VP Pervez Siddiqui demonstrate vendor engagement and mentorship within the consolidating ecosystem. Multiple vendor-led articles from Dec 3-8 show integrators and platform providers actively positioning during industry consolidation.",
       "signalTypes": [
         "source_authority",
         "velocity",
         "claim_magnitude"
       ],
-      "articleCount": 6,
+      "articleCount": 7,
       "sources": [
         "Security Sales"
       ],
@@ -158,6 +164,55 @@
           "title": "Andrew Elvish, Genetec, 2026 Reflections and 2027 Predictions",
           "source": "Security Sales",
           "publishedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/andy-bierer-pavion-best-security-advice/621790/",
+          "title": "Andy Bierer, Pavion: Best Advice",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/pervez-siddiqui-genetec-best-security-advice/621880/",
+          "title": "Pervez Siddiqui, Vice President, Genetec: Best Advice",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "year-end-industry-retrospective-and-forward-looking-strategy",
+      "name": "Year-end industry retrospective and forward-looking strategy positioning",
+      "status": "emerging",
+      "firstDetected": "2026-12-09",
+      "lastActive": "2026-12-09",
+      "cooledAt": null,
+      "rationale": "Multiple vendor executives and industry leaders released year-end reflections and 2027 predictions in rapid succession (Dec 3-8), signaling coordinated strategic positioning as the industry enters a new planning cycle. The Dec 8 Genetec trend-setting technologies roundup, Dec 4 Andrew Elvish reflections and predictions, Dec 8 Pervez Siddiqui advice article, and Dec 3 Andy Bierer insights all represent vendor leadership engagement in defining industry narrative for 2027.",
+      "signalTypes": [
+        "source_authority",
+        "velocity"
+      ],
+      "articleCount": 4,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/trend-setting-technologies-2026-part-1/621886/",
+          "title": "Trend-Setting Security Product Holiday Roundup 2026, Part 1",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/andrew-elvish-genetec-2026-security-industry-reflections-2027-predictions/621813/",
+          "title": "Andrew Elvish, Genetec, 2026 Reflections and 2027 Predictions",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/pervez-siddiqui-genetec-best-security-advice/621880/",
+          "title": "Pervez Siddiqui, Vice President, Genetec: Best Advice",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-08"
         },
         {
           "url": "https://www.securitysales.com/insights/andy-bierer-pavion-best-security-advice/621790/",
