@@ -1,20 +1,75 @@
 {
-  "lastRunAt": "2026-12-09T03:04:58.662Z",
+  "lastRunAt": "2026-12-10T12:10:22.399Z",
   "trends": [
+    {
+      "id": "year-end-industry-retrospective-and-forward-looking-strategy",
+      "name": "Year-end industry retrospective and forward-looking strategy positioning",
+      "status": "emerging",
+      "firstDetected": "2026-12-09",
+      "lastActive": "2026-12-10",
+      "cooledAt": null,
+      "rationale": "Multiple vendor executives and industry leaders released coordinated year-end reflections and 2027 predictions between Dec 3-9, with ASIS International President Eddie Sorrells (Dec 9), Genetec executives Andrew Elvish (Dec 4) and Pervez Siddiqui (Dec 8), and Pavion's Andy Bierer (Dec 3) all sharing strategic insights. The Dec 8-9 trend-setting technology roundups and Dec 9 GSX 2027 call for proposals demonstrate industry-wide strategic positioning as the sector enters 2027 planning cycles.",
+      "signalTypes": [
+        "source_authority",
+        "velocity"
+      ],
+      "articleCount": 6,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/trend-setting-technologies-2026-part-1/621886/",
+          "title": "Trend-Setting Security Product Holiday Roundup 2026, Part 1",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/andrew-elvish-genetec-2026-security-industry-reflections-2027-predictions/621813/",
+          "title": "Andrew Elvish, Genetec, 2026 Reflections and 2027 Predictions",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/pervez-siddiqui-genetec-best-security-advice/621880/",
+          "title": "Pervez Siddiqui, Vice President, Genetec: Best Advice",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/andy-bierer-pavion-best-security-advice/621790/",
+          "title": "Andy Bierer, Pavion: Best Advice",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/eddie-sorrells-asis-international-2026-security-industry-reflections/621918/",
+          "title": "Eddie Sorrells, President, ASIS International: 2026 Reflections",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "url": "https://www.securitysales.com/news/trend-setting-security-product-holiday-roundup-2026-part-2/621929/",
+          "title": "Trend-Setting Security Product Holiday Roundup 2026, Part 2",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    },
     {
       "id": "access-control-innovation-momentum-and-market-expansion",
       "name": "Access control innovation momentum and market expansion",
       "status": "emerging",
       "firstDetected": "2026-10-30",
-      "lastActive": "2026-12-09",
+      "lastActive": "2026-12-10",
       "cooledAt": null,
-      "rationale": "The Nov 30 TNT Awards submission opening explicitly lists access control as a category for 2027 innovation recognition. The Dec 3 Pye-Barker acquisition of Atlantic Security Systems strengthens regional access control capabilities in the Mid-Atlantic. The Dec 4 Genetec industry reflections article from executive Andrew Elvish provides vendor perspective on market positioning heading into 2027. The Dec 8 Genetec VP Pervez Siddiqui and Dec 3 Pavion Andy Bierer executive insights demonstrate vendor leadership engagement in market evolution.",
+      "rationale": "The Nov 30 TNT Awards explicitly lists access control as a 2027 innovation category, the Dec 3 Pye-Barker acquisition of Atlantic Security Systems strengthens regional access control capabilities in the Mid-Atlantic, and the Dec 9 Genetec State of Physical Security report reveals organizations are under-utilizing their physical security investments. These signals demonstrate active market expansion and vendor repositioning around access control solutions.",
       "signalTypes": [
         "velocity",
         "cross_topic",
         "source_authority"
       ],
-      "articleCount": 16,
+      "articleCount": 17,
       "sources": [
         "Security Sales"
       ],
@@ -114,6 +169,12 @@
           "title": "Pervez Siddiqui, Vice President, Genetec: Best Advice",
           "source": "Security Sales",
           "publishedAt": "2026-12-08"
+        },
+        {
+          "url": "https://www.securitysales.com/news/genetec-organizations-arent-fully-using-physical-security/621921/",
+          "title": "Genetec: Most Organizations Aren&#8217;t Fully Using Their Physical Security",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-09"
         }
       ]
     },
@@ -122,15 +183,15 @@
       "name": "Physical security ecosystem consolidation and technology partnership expansion",
       "status": "emerging",
       "firstDetected": "2026-11-25",
-      "lastActive": "2026-12-09",
+      "lastActive": "2026-12-10",
       "cooledAt": null,
-      "rationale": "The Dec 3 Pye-Barker acquisition of Atlantic Security Systems represents direct market consolidation activity strengthening regional capabilities in the Mid-Atlantic. The Dec 4 Genetec executive Andrew Elvish article reflects major vendors engaging with industry stakeholders and providing 2027 predictions during consolidation windows. The Dec 3 Pavion leadership insights from Andy Bierer and Dec 8 Genetec VP Pervez Siddiqui demonstrate vendor engagement and mentorship within the consolidating ecosystem. Multiple vendor-led articles from Dec 3-8 show integrators and platform providers actively positioning during industry consolidation.",
+      "rationale": "The Dec 3 Pye-Barker acquisition of Atlantic Security Systems represents direct market consolidation strengthening Mid-Atlantic regional capabilities. Multiple vendor executives (Genetec, Pavion, ASIS International leadership) are actively engaging in strategic positioning and mentorship between Dec 3-9, signaling vendor-led ecosystem evolution. The Dec 9 GSX 2027 call for proposals and TNT Awards framework indicate industry infrastructure supporting continued consolidation and partnership.",
       "signalTypes": [
         "source_authority",
         "velocity",
         "claim_magnitude"
       ],
-      "articleCount": 7,
+      "articleCount": 8,
       "sources": [
         "Security Sales"
       ],
@@ -176,49 +237,38 @@
           "title": "Pervez Siddiqui, Vice President, Genetec: Best Advice",
           "source": "Security Sales",
           "publishedAt": "2026-12-08"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/eddie-sorrells-asis-international-2026-security-industry-reflections/621918/",
+          "title": "Eddie Sorrells, President, ASIS International: 2026 Reflections",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-09"
         }
       ]
     },
     {
-      "id": "year-end-industry-retrospective-and-forward-looking-strategy",
-      "name": "Year-end industry retrospective and forward-looking strategy positioning",
+      "id": "physical-security-underutilization-driving-roi-and-integrati",
+      "name": "Physical security underutilization driving ROI and integration demand",
       "status": "emerging",
-      "firstDetected": "2026-12-09",
-      "lastActive": "2026-12-09",
+      "firstDetected": "2026-12-10",
+      "lastActive": "2026-12-10",
       "cooledAt": null,
-      "rationale": "Multiple vendor executives and industry leaders released year-end reflections and 2027 predictions in rapid succession (Dec 3-8), signaling coordinated strategic positioning as the industry enters a new planning cycle. The Dec 8 Genetec trend-setting technologies roundup, Dec 4 Andrew Elvish reflections and predictions, Dec 8 Pervez Siddiqui advice article, and Dec 3 Andy Bierer insights all represent vendor leadership engagement in defining industry narrative for 2027.",
+      "rationale": "The Dec 9 Genetec State of Physical Security report reveals that most organizations are not fully using their existing physical security systems, creating an emerging market narrative around maximization of current investments and integration improvements. This finding signals a shift from pure hardware expansion to optimization and software-driven solutions that unlock latent value in deployed infrastructure.",
       "signalTypes": [
         "source_authority",
+        "claim_magnitude",
         "velocity"
       ],
-      "articleCount": 4,
+      "articleCount": 1,
       "sources": [
         "Security Sales"
       ],
       "articles": [
         {
-          "url": "https://www.securitysales.com/news/trend-setting-technologies-2026-part-1/621886/",
-          "title": "Trend-Setting Security Product Holiday Roundup 2026, Part 1",
+          "url": "https://www.securitysales.com/news/genetec-organizations-arent-fully-using-physical-security/621921/",
+          "title": "Genetec: Most Organizations Aren&#8217;t Fully Using Their Physical Security",
           "source": "Security Sales",
-          "publishedAt": "2026-12-08"
-        },
-        {
-          "url": "https://www.securitysales.com/insights/andrew-elvish-genetec-2026-security-industry-reflections-2027-predictions/621813/",
-          "title": "Andrew Elvish, Genetec, 2026 Reflections and 2027 Predictions",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-04"
-        },
-        {
-          "url": "https://www.securitysales.com/insights/pervez-siddiqui-genetec-best-security-advice/621880/",
-          "title": "Pervez Siddiqui, Vice President, Genetec: Best Advice",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-08"
-        },
-        {
-          "url": "https://www.securitysales.com/insights/andy-bierer-pavion-best-security-advice/621790/",
-          "title": "Andy Bierer, Pavion: Best Advice",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-03"
+          "publishedAt": "2026-12-09"
         }
       ]
     },

@@ -1,16 +1,16 @@
 {
-  "lastRunAt": "2026-12-08T05:56:42.232Z",
+  "lastRunAt": "2026-12-10T12:10:22.399Z",
   "trends": [
     {
       "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
       "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
       "status": "confirmed",
       "firstDetected": "2026-11-27",
-      "lastActive": "2026-12-08",
+      "lastActive": "2026-12-10",
       "cooledAt": null,
-      "rationale": "Autonomous AI-driven agent targeting Perplexity aimed to harvest cloud and AI-service credentials (Dec 3). React2Shell exploitation automated harvesting of tens of thousands of credentials from 400+ organizations across cloud, AI, and CI/CD systems (Nov 30). GitGuardian's State of Secrets Sprawl 2026 reveals 64% of valid secrets from 2022 still worked in January 2026 due to remediation delays (Nov 25). These incidents across developer platforms, CI/CD systems, and AI assistants demonstrate systemic credential lifecycle management failures affecting hundreds of organizations.",
+      "rationale": "Autonomous AI-driven agent targeting Perplexity aimed to harvest cloud and AI-service credentials (Dec 3). React2Keys campaign automated exploitation harvesting tens of thousands of credentials from 400+ organizations across cloud, AI, and CI/CD systems (Nov 30). HashiCorp restricted releases after CI attack using automation accounts for credential theft (Dec 8). Latitude.sh cloud provider incident required all customers to rotate credentials and SSH keys (Dec 8). These incidents across developer platforms, CI/CD infrastructure, and cloud providers demonstrate systemic credential lifecycle management failures affecting hundreds of organizations.",
       "signalTypes": [],
-      "articleCount": 6,
+      "articleCount": 8,
       "sources": [
         "The Hacker News",
         "Dark Reading"
@@ -51,6 +51,18 @@
           "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
           "source": "The Hacker News",
           "publishedAt": "2026-12-03"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+          "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+          "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-08"
         }
       ]
     },
@@ -59,15 +71,15 @@
       "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
       "status": "confirmed",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-08",
+      "lastActive": "2026-12-10",
       "cooledAt": null,
-      "rationale": "Autonomous AI-driven agent targeting Perplexity demonstrates real-world attack scenarios where autonomous systems attempt to harvest credentials without human authorization (Dec 3). ThreatsDay briefing reports AI attacks hitting 100+ firms with sophisticated credential collection and exploitation (Dec 3). FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks (Dec 7). These architectural mismatches between traditional access models designed for humans and autonomous AI agents represent a fundamental shift in access control policy enforcement.",
+      "rationale": "Autonomous AI-driven agent targeting Perplexity demonstrates real-world attack scenarios where autonomous systems attempt to harvest credentials without human authorization (Dec 3). ThreatsDay briefing reports AI attacks hitting 100+ firms with sophisticated credential collection and exploitation (Dec 3). FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks (Dec 7). HashiCorp incident shows automation accounts weaponized for credential theft at scale (Dec 8). These incidents demonstrate fundamental architectural mismatches between traditional access models designed for humans and autonomous systems.",
       "signalTypes": [
         "source_authority",
         "cross_topic",
         "velocity"
       ],
-      "articleCount": 8,
+      "articleCount": 9,
       "sources": [
         "Dark Reading",
         "The Hacker News",
@@ -121,6 +133,12 @@
           "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
           "source": "Dark Reading",
           "publishedAt": "2026-12-07"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+          "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-08"
         }
       ]
     },
@@ -129,14 +147,14 @@
       "name": "Critical infrastructure vulnerabilities in foundational network and messaging protocols accumulating",
       "status": "emerging",
       "firstDetected": "2026-12-04",
-      "lastActive": "2026-12-08",
+      "lastActive": "2026-12-10",
       "cooledAt": null,
-      "rationale": "CVE-2026-139281 in Linux Netfilter allows IPv6 firewall bypass (Dec 3, rated 9.1/10 by Red Hat). Critical RabbitMQ OAuth2 flaw grants admin access without credentials on deployments using management plugin OAuth2 login (Nov 30). These foundational infrastructure flaws affecting firewalls, message brokers, and kernel-level systems suggest accumulating technical debt in core protocols that physical security systems depend on.",
+      "rationale": "CVE-2026-139281 in Linux Netfilter kernel allows IPv6 firewall bypass (Dec 3, rated 9.1/10 by Red Hat). Critical RabbitMQ OAuth2 flaw grants admin access without credentials on deployments using management plugin OAuth2 login (Nov 30). CISA added three critical flaws impacting Ping Identity PingIDM and Microsoft Azure API Management to its Known Exploited Vulnerabilities catalog with active exploitation (Dec 5). These foundational infrastructure flaws affecting firewalls, message brokers, and identity/API gateways suggest accumulating technical debt in core protocols that security systems depend on.",
       "signalTypes": [
         "claim_magnitude",
         "velocity"
       ],
-      "articleCount": 2,
+      "articleCount": 3,
       "sources": [
         "The Hacker News"
       ],
@@ -152,27 +170,7 @@
           "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
           "source": "The Hacker News",
           "publishedAt": "2026-11-30"
-        }
-      ]
-    },
-    {
-      "id": "critical-identity-and-api-management-flaws-under-active-expl",
-      "name": "Critical identity and API management flaws under active exploitation in enterprise infrastructure",
-      "status": "emerging",
-      "firstDetected": "2026-12-06",
-      "lastActive": "2026-12-08",
-      "cooledAt": null,
-      "rationale": "CISA added three critical flaws impacting Ping Identity PingIDM and Microsoft Azure API Management to its Known Exploited Vulnerabilities catalog with active exploitation reported (Dec 5). These are foundational identity and API gateway components used across enterprise infrastructure. The active exploitation designation indicates attackers are targeting core authentication and authorization systems at scale.",
-      "signalTypes": [
-        "source_authority",
-        "claim_magnitude",
-        "velocity"
-      ],
-      "articleCount": 1,
-      "sources": [
-        "The Hacker News"
-      ],
-      "articles": [
+        },
         {
           "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
           "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
@@ -186,14 +184,14 @@
       "name": "2027 industry conference expansion and regional event strategy repositioning",
       "status": "emerging",
       "firstDetected": "2026-12-05",
-      "lastActive": "2026-12-08",
+      "lastActive": "2026-12-10",
       "cooledAt": null,
-      "rationale": "SIA expands Securing New Ground Conference to London in 2027 alongside NYC (Dec 4). D-Tools announces official itinerary for 2027 User Conference in Atlanta (March 22-24, Dec 4), marking first conference since D-Tools and Portal.io merger. SIA opens call for 2027 Expo Seguridad México speakers (Nov 30). Forge and CEDIA plan major investment in CEDIA Expo with new resources for talent, audience development, and education (Dec 7). Multiple vendors are aggressively scheduling 2027 conferences and expanding to international venues.",
+      "rationale": "SIA expands Securing New Ground Conference to London in 2027 alongside NYC (Dec 4). D-Tools announces official itinerary for 2027 User Conference in Atlanta (March 22-24, Dec 4), marking first conference since D-Tools and Portal.io merger. SIA opens call for 2027 Expo Seguridad México speakers (Nov 30). Forge and CEDIA plan major investment in CEDIA Expo with new resources for talent, audience development, and education (Dec 7). ASIS International launches call for GSX 2027 proposals for Sept. 20-22 in Orlando (Dec 9). Multiple vendors are aggressively scheduling 2027 conferences and expanding internationally.",
       "signalTypes": [
         "velocity",
         "source_authority"
       ],
-      "articleCount": 5,
+      "articleCount": 6,
       "sources": [
         "Security Sales"
       ],
@@ -227,23 +225,29 @@
           "title": "Forge and CEDIA Plan Major Investment in CEDIA Expo",
           "source": "Security Sales",
           "publishedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.securitysales.com/news/asis-international-call-gsx-2027-proposals-reviewers/621950/",
+          "title": "ASIS International Launches Call for GSX 2027 Proposals and Reviewers",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-09"
         }
       ]
     },
     {
       "id": "industry-consolidation-and-executive-talent-movement-acceler",
-      "name": "Industry consolidation and executive talent movement accelerating in 2026 year-end",
+      "name": "Industry consolidation and executive talent movement accelerating in year-end 2026",
       "status": "emerging",
       "firstDetected": "2026-12-04",
-      "lastActive": "2026-12-08",
+      "lastActive": "2026-12-10",
       "cooledAt": null,
-      "rationale": "Pye-Barker Fire & Safety acquires Atlantic Security Systems (Dec 3). Lumana appoints McSweeney as VP U.S. Channel Sales from Intel/Seagate (Dec 1). Security 101 appoints Mike Moran to board (Dec 2). LVT strengthens Seattle footprint in Bellevue (Dec 3). These staffing and acquisition moves suggest a consolidation wave as 2026 closes, with experienced executives repositioning across the industry.",
+      "rationale": "Pye-Barker Fire & Safety acquires Atlantic Security Systems, strengthening Mid-Atlantic offerings (Dec 3). Lumana appoints McSweeney as VP U.S. Channel Sales from Intel/Seagate to scale partner network (Dec 1). Security 101 appoints Mike Moran to board with 35 years of industry experience from Johnson Controls (Dec 2). LVT strengthens Seattle footprint with new Bellevue space following major 2026 milestones (Dec 3). PSA Network welcomes Naistadt and Ottman for tech transformation and sales growth (Dec 9). Multiple staffing and acquisition moves suggest a consolidation wave as 2026 closes.",
       "signalTypes": [
         "source_authority",
         "velocity",
         "cross_topic"
       ],
-      "articleCount": 5,
+      "articleCount": 6,
       "sources": [
         "Security Sales"
       ],
@@ -277,16 +281,104 @@
           "title": "LVT Strengthens Seattle Footprint with Bellevue, Washington, Space",
           "source": "Security Sales",
           "publishedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.securitysales.com/news/psa-network-alexander-naistadt-derek-ottman/621945/",
+          "title": "PSA Network Welcomes Alexander Naistadt and Derek Ottman",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "2026-year-end-industry-reflections-highlight-underutilizatio",
+      "name": "2026 year-end industry reflections highlight underutilization of security technology and need for dealer selectivity",
+      "status": "emerging",
+      "firstDetected": "2026-12-10",
+      "lastActive": "2026-12-10",
+      "cooledAt": null,
+      "rationale": "Genetec State of Physical Security report reveals most organizations aren't fully using their physical security investments (Dec 9). Security industry vets at Resideo CONNECT 2026 emphasized buyers getting choosier and dealers needing to match technology to customer needs (Dec 7). Multiple executive reflections from ASIS International, Everon, ADI, and others discuss 2026 industry developments and 2027 predictions (Dec 7-9). SIA welcomes new Director of Research to produce in-depth insights for strategic decision-making (Dec 7). Industry leaders collectively signaling a maturing market focused on ROI and technology alignment.",
+      "signalTypes": [
+        "source_authority",
+        "claim_magnitude",
+        "velocity"
+      ],
+      "articleCount": 6,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/genetec-organizations-arent-fully-using-physical-security/621921/",
+          "title": "Genetec: Most Organizations Aren&#8217;t Fully Using Their Physical Security",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "url": "https://www.securitysales.com/news/buyers-getting-choosier-security-dealers-should-be-too/621858/",
+          "title": "Buyers Are Getting Choosier — and Security Dealers Should Be Too",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/eddie-sorrells-asis-international-2026-security-industry-reflections/621918/",
+          "title": "Eddie Sorrells, President, ASIS International: 2026 Reflections",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "url": "https://www.securitysales.com/news/security-industry-association-sia-director-research/621864/",
+          "title": "Security Industry Association (SIA) Welcomes New Director of Research",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/tim-whall-everon-2026-reflections-2027-predictions/621842/",
+          "title": "Tim Whall, Chairman, Everon: 2026 Reflections and 2027 Predictions",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/cynthia-menna-vp-general-manager-adi-2026-reflections/621779/",
+          "title": "Cynthia Menna, VP/General Manager, ADI: 2026 Reflections",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "critical-identity-and-api-management-flaws-under-active-expl",
+      "name": "Critical identity and API management flaws under active exploitation in enterprise infrastructure",
+      "status": "cooled",
+      "firstDetected": "2026-12-06",
+      "lastActive": "2026-12-08",
+      "cooledAt": "2026-12-10",
+      "rationale": "CISA added three critical flaws impacting Ping Identity PingIDM and Microsoft Azure API Management to its Known Exploited Vulnerabilities catalog with active exploitation reported (Dec 5). These are foundational identity and API gateway components used across enterprise infrastructure. The active exploitation designation indicates attackers are targeting core authentication and authorization systems at scale.",
+      "signalTypes": [
+        "source_authority",
+        "claim_magnitude",
+        "velocity"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "The Hacker News"
+      ],
+      "articles": [
+        {
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+          "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-05"
         }
       ]
     },
     {
       "id": "ai-powered-video-security-and-intelligent-integration-platfo",
       "name": "AI-powered video security and intelligent integration platforms positioning as enterprise adoption drivers",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-04",
       "lastActive": "2026-12-08",
-      "cooledAt": null,
+      "cooledAt": "2026-12-10",
       "rationale": "Lumana appoints VP U.S. Channel Sales to scale partner network for AI video security platform adoption (Dec 1). Google Home Premium with Gemini highlighted for bringing value to security installations (Dec 1). D-Tools announces portal conference with sessions on cloud and integration (Dec 4). Genetec and Everon executives discuss 2026 reflections and 2027 predictions emphasizing platform integration (Dec 4, Dec 7). These multiple vendor announcements suggest AI-integrated video and smart building platforms are becoming central to enterprise security strategy adoption.",
       "signalTypes": [
         "source_authority",
@@ -333,10 +425,10 @@
     {
       "id": "security-industry-consolidation-focus-on-buyer-selectivity-a",
       "name": "Security industry consolidation focus on buyer selectivity and business valuation in M&A environment",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-08",
       "lastActive": "2026-12-08",
-      "cooledAt": null,
+      "cooledAt": "2026-12-10",
       "rationale": "Security industry vets at Resideo CONNECT 2026 discussed M&A with emphasis on buyers becoming more selective (Dec 7). Articles highlight building a business worth buying and technology matching customer needs as critical (Dec 7, Dec 3). SIA welcomes new Director of Research to produce in-depth industry insights for strategic decision-making (Dec 7). This suggests a maturing M&A market where security dealers must differentiate and justify valuations.",
       "signalTypes": [
         "source_authority",
