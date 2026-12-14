@@ -1,16 +1,16 @@
 {
-  "lastRunAt": "2026-12-10T12:10:22.399Z",
+  "lastRunAt": "2026-12-14T02:57:51.342Z",
   "trends": [
     {
       "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
       "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
       "status": "confirmed",
       "firstDetected": "2026-11-27",
-      "lastActive": "2026-12-10",
+      "lastActive": "2026-12-14",
       "cooledAt": null,
-      "rationale": "Autonomous AI-driven agent targeting Perplexity aimed to harvest cloud and AI-service credentials (Dec 3). React2Keys campaign automated exploitation harvesting tens of thousands of credentials from 400+ organizations across cloud, AI, and CI/CD systems (Nov 30). HashiCorp restricted releases after CI attack using automation accounts for credential theft (Dec 8). Latitude.sh cloud provider incident required all customers to rotate credentials and SSH keys (Dec 8). These incidents across developer platforms, CI/CD infrastructure, and cloud providers demonstrate systemic credential lifecycle management failures affecting hundreds of organizations.",
+      "rationale": "NemesIIS attackers used ARTEX AI to hunt for machine keys and database credentials on compromised ASP.NET servers (Dec 12). HashiCorp restricted releases after CI attack using automation accounts for credential theft (Dec 8). Latitude.sh cloud provider incident required all customers to rotate credentials and SSH keys (Dec 8). These incidents demonstrate systemic failures in credential lifecycle management across infrastructure, CI/CD, and cloud platforms.",
       "signalTypes": [],
-      "articleCount": 8,
+      "articleCount": 9,
       "sources": [
         "The Hacker News",
         "Dark Reading"
@@ -63,6 +63,12 @@
           "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
           "source": "The Hacker News",
           "publishedAt": "2026-12-08"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+          "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-12"
         }
       ]
     },
@@ -71,15 +77,15 @@
       "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
       "status": "confirmed",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-10",
+      "lastActive": "2026-12-14",
       "cooledAt": null,
-      "rationale": "Autonomous AI-driven agent targeting Perplexity demonstrates real-world attack scenarios where autonomous systems attempt to harvest credentials without human authorization (Dec 3). ThreatsDay briefing reports AI attacks hitting 100+ firms with sophisticated credential collection and exploitation (Dec 3). FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks (Dec 7). HashiCorp incident shows automation accounts weaponized for credential theft at scale (Dec 8). These incidents demonstrate fundamental architectural mismatches between traditional access models designed for humans and autonomous systems.",
+      "rationale": "NemesIIS attackers deployed ARTEX AI framework to automatically hunt credentials on compromised servers within seconds of initial access (Dec 12). FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks (Dec 7). ThreatsDay briefing reports AI attacks hitting 100+ firms with sophisticated automated exploitation (Dec 3). These incidents demonstrate fundamental mismatches between traditional access controls and autonomous system capabilities.",
       "signalTypes": [
         "source_authority",
         "cross_topic",
         "velocity"
       ],
-      "articleCount": 9,
+      "articleCount": 10,
       "sources": [
         "Dark Reading",
         "The Hacker News",
@@ -139,6 +145,12 @@
           "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
           "source": "The Hacker News",
           "publishedAt": "2026-12-08"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+          "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-12"
         }
       ]
     },
@@ -147,9 +159,9 @@
       "name": "Critical infrastructure vulnerabilities in foundational network and messaging protocols accumulating",
       "status": "emerging",
       "firstDetected": "2026-12-04",
-      "lastActive": "2026-12-10",
+      "lastActive": "2026-12-14",
       "cooledAt": null,
-      "rationale": "CVE-2026-139281 in Linux Netfilter kernel allows IPv6 firewall bypass (Dec 3, rated 9.1/10 by Red Hat). Critical RabbitMQ OAuth2 flaw grants admin access without credentials on deployments using management plugin OAuth2 login (Nov 30). CISA added three critical flaws impacting Ping Identity PingIDM and Microsoft Azure API Management to its Known Exploited Vulnerabilities catalog with active exploitation (Dec 5). These foundational infrastructure flaws affecting firewalls, message brokers, and identity/API gateways suggest accumulating technical debt in core protocols that security systems depend on.",
+      "rationale": "CVE-2026-139281 in Linux Netfilter kernel allows IPv6 firewall bypass (Dec 3, rated 9.1/10 by Red Hat). CISA added three critical flaws impacting Ping Identity PingIDM and Microsoft Azure API Management to Known Exploited Vulnerabilities catalog with active exploitation (Dec 5). Emperador ransomware group used credentials from one intrusion to target sister companies in coordinated attacks (Dec 10). These foundational infrastructure flaws affecting firewalls, identity management, and API gateways represent accumulating technical debt in core protocols.",
       "signalTypes": [
         "claim_magnitude",
         "velocity"
@@ -184,9 +196,9 @@
       "name": "2027 industry conference expansion and regional event strategy repositioning",
       "status": "emerging",
       "firstDetected": "2026-12-05",
-      "lastActive": "2026-12-10",
+      "lastActive": "2026-12-14",
       "cooledAt": null,
-      "rationale": "SIA expands Securing New Ground Conference to London in 2027 alongside NYC (Dec 4). D-Tools announces official itinerary for 2027 User Conference in Atlanta (March 22-24, Dec 4), marking first conference since D-Tools and Portal.io merger. SIA opens call for 2027 Expo Seguridad México speakers (Nov 30). Forge and CEDIA plan major investment in CEDIA Expo with new resources for talent, audience development, and education (Dec 7). ASIS International launches call for GSX 2027 proposals for Sept. 20-22 in Orlando (Dec 9). Multiple vendors are aggressively scheduling 2027 conferences and expanding internationally.",
+      "rationale": "SIA expands Securing New Ground Conference to London in 2027 alongside NYC (Dec 4). D-Tools announces official itinerary for 2027 User Conference in Atlanta (March 22-24, Dec 4). Forge and CEDIA plan major investment in CEDIA Expo with expanded resources (Dec 7). ASIS International launches call for GSX 2027 proposals for Sept. 20-22 in Orlando (Dec 9). Multiple conference organizers are aggressively expanding 2027 schedules and investing in attendee experience.",
       "signalTypes": [
         "velocity",
         "source_authority"
@@ -239,9 +251,9 @@
       "name": "Industry consolidation and executive talent movement accelerating in year-end 2026",
       "status": "emerging",
       "firstDetected": "2026-12-04",
-      "lastActive": "2026-12-10",
+      "lastActive": "2026-12-14",
       "cooledAt": null,
-      "rationale": "Pye-Barker Fire & Safety acquires Atlantic Security Systems, strengthening Mid-Atlantic offerings (Dec 3). Lumana appoints McSweeney as VP U.S. Channel Sales from Intel/Seagate to scale partner network (Dec 1). Security 101 appoints Mike Moran to board with 35 years of industry experience from Johnson Controls (Dec 2). LVT strengthens Seattle footprint with new Bellevue space following major 2026 milestones (Dec 3). PSA Network welcomes Naistadt and Ottman for tech transformation and sales growth (Dec 9). Multiple staffing and acquisition moves suggest a consolidation wave as 2026 closes.",
+      "rationale": "Pye-Barker Fire & Safety acquires Atlantic Security Systems, strengthening Mid-Atlantic offerings (Dec 3). Lumana appoints McSweeney as VP U.S. Channel Sales from Intel/Seagate to scale partner network (Dec 1). Security 101 appoints Mike Moran to board with 35 years from Johnson Controls (Dec 2). LVT strengthens Seattle footprint with new Bellevue space (Dec 3). PSA Network welcomes Naistadt and Ottman for tech transformation (Dec 9). Multiple M&A and executive staffing moves suggest consolidation acceleration.",
       "signalTypes": [
         "source_authority",
         "velocity",
@@ -295,9 +307,9 @@
       "name": "2026 year-end industry reflections highlight underutilization of security technology and need for dealer selectivity",
       "status": "emerging",
       "firstDetected": "2026-12-10",
-      "lastActive": "2026-12-10",
+      "lastActive": "2026-12-14",
       "cooledAt": null,
-      "rationale": "Genetec State of Physical Security report reveals most organizations aren't fully using their physical security investments (Dec 9). Security industry vets at Resideo CONNECT 2026 emphasized buyers getting choosier and dealers needing to match technology to customer needs (Dec 7). Multiple executive reflections from ASIS International, Everon, ADI, and others discuss 2026 industry developments and 2027 predictions (Dec 7-9). SIA welcomes new Director of Research to produce in-depth insights for strategic decision-making (Dec 7). Industry leaders collectively signaling a maturing market focused on ROI and technology alignment.",
+      "rationale": "Genetec State of Physical Security report reveals most organizations aren't fully using their physical security investments (Dec 9). Security industry vets at Resideo CONNECT 2026 emphasized buyers getting choosier and dealers needing to match technology to customer needs (Dec 7). Multiple executive reflections from ASIS International, Everon, ADI, and others discuss 2026 developments and gaps (Dec 7-9). SIA welcomes new Director of Research to produce in-depth market insights (Dec 7). Industry leaders collectively signal a maturing market focused on ROI and technology alignment.",
       "signalTypes": [
         "source_authority",
         "claim_magnitude",
@@ -343,6 +355,31 @@
           "title": "Cynthia Menna, VP/General Manager, ADI: 2026 Reflections",
           "source": "Security Sales",
           "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "eyeq-monitoring-expanding-into-sports-and-entertainment-venu",
+      "name": "EyeQ Monitoring expanding into sports and entertainment venue security partnerships",
+      "status": "emerging",
+      "firstDetected": "2026-12-14",
+      "lastActive": "2026-12-14",
+      "cooledAt": null,
+      "rationale": "EyeQ Monitoring named Official Security Partner of Atlanta Hawks and State Farm Arena, marking the Atlanta-based company's debut in sports and entertainment venue security (Dec 11). This represents a targeted expansion of physical security technology into a new vertical market segment.",
+      "signalTypes": [
+        "source_authority",
+        "velocity"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/eyeq-monitoring-official-security-partner-atlanta-hawks/622027/",
+          "title": "EyeQ Monitoring Named Official Security Partner of Atlanta Hawks",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-11"
         }
       ]
     },
