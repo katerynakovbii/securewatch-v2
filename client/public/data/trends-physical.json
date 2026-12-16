@@ -1,12 +1,12 @@
 {
-  "lastRunAt": "2026-12-15T18:09:38.189Z",
+  "lastRunAt": "2026-12-16T10:38:40.857Z",
   "trends": [
     {
       "id": "year-end-industry-retrospective-and-forward-looking-strategy",
       "name": "Year-end industry retrospective and forward-looking strategy positioning",
       "status": "emerging",
       "firstDetected": "2026-12-09",
-      "lastActive": "2026-12-15",
+      "lastActive": "2026-12-16",
       "cooledAt": null,
       "rationale": "Multiple vendor executives and industry leaders released coordinated year-end reflections and 2027 predictions between Dec 3-9, including ASIS International President Eddie Sorrells (Dec 9), Genetec executives Andrew Elvish (Dec 4) and Pervez Siddiqui (Dec 8), and Pavion's Andy Bierer (Dec 3). The Dec 8-10 three-part trend-setting technology roundups and Dec 9 GSX 2027 call for proposals demonstrate industry-wide strategic positioning. ESX 2027 registration opening (Dec 10) and multiple major conference announcements show coordinated forward-planning momentum across the industry.",
       "signalTypes": [
@@ -85,9 +85,9 @@
       "name": "Physical security underutilization driving ROI and integration demand",
       "status": "emerging",
       "firstDetected": "2026-12-10",
-      "lastActive": "2026-12-15",
+      "lastActive": "2026-12-16",
       "cooledAt": null,
-      "rationale": "The Dec 9 Genetec State of Physical Security report reveals that most organizations are not fully using their existing physical security systems, creating an emerging market narrative around maximization of current investments and integration improvements. This finding from a major vendor signals a shift from pure hardware expansion to optimization and software-driven solutions that unlock latent value in deployed infrastructure. Supporting commentary from Genetec executives (Andrew Elvish on Dec 4 and Pervez Siddiqui on Dec 8) reinforces this strategic positioning around utilization and integration.",
+      "rationale": "The Dec 9 Genetec State of Physical Security report reveals that most organizations are not fully using their existing physical security systems, creating a market narrative around maximization of current investments and integration improvements. This finding from a major vendor signals a shift from pure hardware expansion to optimization and software-driven solutions that unlock latent value in deployed infrastructure. Supporting commentary from Genetec executives Andrew Elvish (Dec 4) and Pervez Siddiqui (Dec 8) reinforces this strategic positioning around utilization and integration.",
       "signalTypes": [
         "source_authority",
         "claim_magnitude",
@@ -123,7 +123,7 @@
       "name": "Access control innovation momentum and market expansion",
       "status": "emerging",
       "firstDetected": "2026-10-30",
-      "lastActive": "2026-12-15",
+      "lastActive": "2026-12-16",
       "cooledAt": null,
       "rationale": "The Dec 3 Pye-Barker acquisition of Atlantic Security Systems strengthens regional access control capabilities in the Mid-Atlantic, demonstrating active market expansion and vendor repositioning around access control solutions. This signals consolidation activity and strategic focus on access control competencies within the integrator market.",
       "signalTypes": [
