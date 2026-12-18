@@ -1,19 +1,19 @@
 {
-  "lastRunAt": "2026-12-17T03:58:09.598Z",
+  "lastRunAt": "2026-12-18T03:18:37.336Z",
   "trends": [
     {
       "id": "year-end-industry-retrospective-and-forward-looking-strategy",
       "name": "Year-end industry retrospective and forward-looking strategy positioning",
       "status": "emerging",
       "firstDetected": "2026-12-09",
-      "lastActive": "2026-12-17",
+      "lastActive": "2026-12-18",
       "cooledAt": null,
-      "rationale": "Multiple vendor executives and industry leaders released coordinated year-end reflections between Dec 4-16, including ASIS International President Eddie Sorrells (Dec 9), Genetec executives Andrew Elvish (Dec 4) and Pervez Siddiqui (Dec 8), Convergint's Eric Yunag (Dec 16), and Axis Communications' Larry Newman (Dec 15). The Dec 8-10 three-part trend-setting technology roundups and Dec 9 GSX 2027 call for proposals demonstrate industry-wide strategic positioning. ESX 2027 registration opening (Dec 10), ASIS 2027 leadership announcements (Dec 16), and multiple major conference speaker calls (Dec 9, 15) show coordinated forward-planning momentum across the industry.",
+      "rationale": "Multiple vendor executives and industry leaders released coordinated year-end reflections between Dec 8-16, including ASIS International President Eddie Sorrells (Dec 9), Genetec VP Pervez Siddiqui (Dec 8), Convergint EVP Eric Yunag (Dec 16), and Axis Communications Sr. Director Larry Newman (Dec 15). The Dec 8-10 three-part trend-setting technology roundups demonstrate systematic industry-wide strategic positioning. ESX 2027 registration opening (Dec 10), ASIS 2027 leadership announcements (Dec 16), and multiple major conference speaker calls (Dec 9, 15) show coordinated forward-planning momentum across vendor, association, and integrator segments.",
       "signalTypes": [
         "source_authority",
         "velocity"
       ],
-      "articleCount": 13,
+      "articleCount": 14,
       "sources": [
         "Security Sales"
       ],
@@ -95,6 +95,12 @@
           "title": "SIA Opens Call for GovSummit and Perimeter PREVENT Speakers",
           "source": "Security Sales",
           "publishedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/larry-newman-axis-communications-best-security-advice/622064/",
+          "title": "Larry Newman, Sr. Director, Sales, Axis Communications: Best Advice",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-15"
         }
       ]
     },
@@ -103,9 +109,9 @@
       "name": "Physical security underutilization driving ROI and integration demand",
       "status": "emerging",
       "firstDetected": "2026-12-10",
-      "lastActive": "2026-12-17",
+      "lastActive": "2026-12-18",
       "cooledAt": null,
-      "rationale": "The Dec 9 Genetec State of Physical Security report reveals that most organizations are not fully using their existing physical security systems, creating a market narrative around maximization of current investments and integration improvements. This finding from a major vendor is reinforced by supporting commentary from Genetec executives Andrew Elvish (Dec 4) and Pervez Siddiqui (Dec 8), all positioning integration and utilization optimization as key strategic priorities for the industry moving forward.",
+      "rationale": "The Dec 9 Genetec State of Physical Security report explicitly states that most organizations are not fully using their existing physical security systems, creating a market narrative around maximization of current investments and integration improvements. This finding from a major vendor is reinforced by supporting commentary from Genetec VP Pervez Siddiqui (Dec 8), positioning integration and utilization optimization as a key strategic priority for the industry. The report's focus on usage changes, end-user metrics, and investment plans demonstrates this underutilization thesis is now backed by quantitative research.",
       "signalTypes": [
         "source_authority",
         "claim_magnitude",

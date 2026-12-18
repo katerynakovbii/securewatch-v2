@@ -1,16 +1,16 @@
 {
-  "lastRunAt": "2026-12-14T02:57:51.342Z",
+  "lastRunAt": "2026-12-18T03:18:37.336Z",
   "trends": [
     {
       "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
       "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
       "status": "confirmed",
       "firstDetected": "2026-11-27",
-      "lastActive": "2026-12-14",
+      "lastActive": "2026-12-18",
       "cooledAt": null,
-      "rationale": "NemesIIS attackers used ARTEX AI to hunt for machine keys and database credentials on compromised ASP.NET servers (Dec 12). HashiCorp restricted releases after CI attack using automation accounts for credential theft (Dec 8). Latitude.sh cloud provider incident required all customers to rotate credentials and SSH keys (Dec 8). These incidents demonstrate systemic failures in credential lifecycle management across infrastructure, CI/CD, and cloud platforms.",
+      "rationale": "Attackers exploited critical Vite bug to plant backdoors targeting AI coding tools like Claude Code and Codex, stealing credentials and tokens (Dec 14). Malicious Firefox extensions stole banking credentials from Banco do Brasil corporate customers (Dec 15). Bex supply chain attack dumped production secrets into GitHub Actions logs via credential-harvesting hooks (Dec 15). Citizen developers in finance and marketing using AI assistants lack credential guardrails, creating expanded attack surface (Dec 15).",
       "signalTypes": [],
-      "articleCount": 9,
+      "articleCount": 13,
       "sources": [
         "The Hacker News",
         "Dark Reading"
@@ -69,6 +69,30 @@
           "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
           "source": "The Hacker News",
           "publishedAt": "2026-12-12"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+          "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+          "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+          "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+          "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-15"
         }
       ]
     },
@@ -77,15 +101,15 @@
       "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
       "status": "confirmed",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-14",
+      "lastActive": "2026-12-18",
       "cooledAt": null,
-      "rationale": "NemesIIS attackers deployed ARTEX AI framework to automatically hunt credentials on compromised servers within seconds of initial access (Dec 12). FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks (Dec 7). ThreatsDay briefing reports AI attacks hitting 100+ firms with sophisticated automated exploitation (Dec 3). These incidents demonstrate fundamental mismatches between traditional access controls and autonomous system capabilities.",
+      "rationale": "Agentic attack on German engine diagnostics used Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations (Dec 15). NemesIIS attackers used ARTEX AI framework to hunt for machine keys and database credentials on compromised ASP.NET servers within seconds of initial access (Dec 12). FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks (Dec 7).",
       "signalTypes": [
         "source_authority",
         "cross_topic",
         "velocity"
       ],
-      "articleCount": 10,
+      "articleCount": 11,
       "sources": [
         "Dark Reading",
         "The Hacker News",
@@ -151,24 +175,31 @@
           "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
           "source": "The Hacker News",
           "publishedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+          "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+          "source": "Dark Reading",
+          "publishedAt": "2026-12-15"
         }
       ]
     },
     {
       "id": "critical-infrastructure-vulnerabilities-in-foundational-netw",
-      "name": "Critical infrastructure vulnerabilities in foundational network and messaging protocols accumulating",
+      "name": "Critical infrastructure vulnerabilities in foundational identity and API management platforms under active exploitation",
       "status": "emerging",
       "firstDetected": "2026-12-04",
-      "lastActive": "2026-12-14",
+      "lastActive": "2026-12-18",
       "cooledAt": null,
-      "rationale": "CVE-2026-139281 in Linux Netfilter kernel allows IPv6 firewall bypass (Dec 3, rated 9.1/10 by Red Hat). CISA added three critical flaws impacting Ping Identity PingIDM and Microsoft Azure API Management to Known Exploited Vulnerabilities catalog with active exploitation (Dec 5). Emperador ransomware group used credentials from one intrusion to target sister companies in coordinated attacks (Dec 10). These foundational infrastructure flaws affecting firewalls, identity management, and API gateways represent accumulating technical debt in core protocols.",
+      "rationale": "CISA added three critical flaws impacting Ping Identity PingIDM and Microsoft Azure API Management to Known Exploited Vulnerabilities catalog with active exploitation (Dec 5). Emperador ransomware group used credentials obtained from one intrusion to target sister companies in coordinated attacks, demonstrating lateral movement via compromised credentials (Dec 10). IBM accelerated post-quantum cryptography migration timeline after warnings about AI-discovered cryptographic weaknesses threatened identity and digital signatures (Dec 15).",
       "signalTypes": [
         "claim_magnitude",
         "velocity"
       ],
-      "articleCount": 3,
+      "articleCount": 4,
       "sources": [
-        "The Hacker News"
+        "The Hacker News",
+        "Dark Reading"
       ],
       "articles": [
         {
@@ -188,16 +219,196 @@
           "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
           "source": "The Hacker News",
           "publishedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+          "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+          "source": "Dark Reading",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "k-12-emergency-response-gap-between-alerting-and-actual-inci",
+      "name": "K-12 emergency response gap between alerting and actual incident response coordination",
+      "status": "emerging",
+      "firstDetected": "2026-12-18",
+      "lastActive": "2026-12-18",
+      "cooledAt": null,
+      "rationale": "Security Sales published multiple articles focused on the gap between emergency alerting systems and actual coordinated response in K-12 schools, emphasizing that seconds matter in school emergencies (Dec 17). The Emergency Response Gap whitepaper makes both a case to school districts and a business case for security integrators (Dec 14). Articles highlight questions about wearable alerting, coordination, and reliability in K-12 emergency response (Dec 17).",
+      "signalTypes": [
+        "source_authority",
+        "velocity"
+      ],
+      "articleCount": 2,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/sponsored/alerting-isnt-responding-closing-the-gap-in-k-12-emergency-response/622141/",
+          "title": "Alerting Isn&#8217;t Responding: Closing the Gap in K-12 Emergency Response",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-17"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/the-emergency-response-gap-an-integrator-business-case/622054/",
+          "title": "The Emergency Response Gap: An Integrator Business Case",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "2026-year-end-industry-reflections-highlight-underutilizatio",
+      "name": "2026 year-end industry reflections highlight underutilization of security technology and need for dealer selectivity",
+      "status": "emerging",
+      "firstDetected": "2026-12-10",
+      "lastActive": "2026-12-18",
+      "cooledAt": null,
+      "rationale": "Genetec State of Physical Security report reveals most organizations aren't fully using their physical security investments (Dec 9). Security industry vets at Resideo CONNECT 2026 emphasized buyers getting choosier and dealers needing to match technology to customer needs (Dec 7). Multiple executive reflections from ASIS International President Sorrells, Everon Chairman Whall, PSA CEO Barnette, and Convergint EVP Yunag discuss 2026 developments, technology staying power, and industry gaps (Dec 7-17). SIA released report identifying 10 forces reshaping the security industry rooted in AI, software platforms and enterprise intelligence (Dec 16).",
+      "signalTypes": [
+        "source_authority",
+        "claim_magnitude",
+        "velocity"
+      ],
+      "articleCount": 7,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/genetec-organizations-arent-fully-using-physical-security/621921/",
+          "title": "Genetec: Most Organizations Aren&#8217;t Fully Using Their Physical Security",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "url": "https://www.securitysales.com/news/buyers-getting-choosier-security-dealers-should-be-too/621858/",
+          "title": "Buyers Are Getting Choosier — and Security Dealers Should Be Too",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/eddie-sorrells-asis-international-2026-security-industry-reflections/621918/",
+          "title": "Eddie Sorrells, President, ASIS International: 2026 Reflections",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "url": "https://www.securitysales.com/news/security-industry-association-sia-director-research/621864/",
+          "title": "Security Industry Association (SIA) Welcomes New Director of Research",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/tim-whall-everon-2026-reflections-2027-predictions/621842/",
+          "title": "Tim Whall, Chairman, Everon: 2026 Reflections and 2027 Predictions",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/cynthia-menna-vp-general-manager-adi-2026-reflections/621779/",
+          "title": "Cynthia Menna, VP/General Manager, ADI: 2026 Reflections",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.securitysales.com/news/security-industry-association-2027-security-megatrends/622102/",
+          "title": "Security Industry Association Names 2027 Security Megatrends",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "ci-cd-pipeline-security-emerging-as-critical-access-control-",
+      "name": "CI/CD pipeline security emerging as critical access control challenge with production deployment risks",
+      "status": "emerging",
+      "firstDetected": "2026-12-18",
+      "lastActive": "2026-12-18",
+      "cooledAt": null,
+      "rationale": "HashiCorp restricted new software releases and advised users to pause automated upgrades after CI attack used automation accounts to run credential-stealing commands (Dec 8). Article on CI/CD pipeline security emphasizes that workflows with production access should be governed like privileged identity, requiring control over who modifies workflows and which production systems jobs can access (Dec 14). These incidents demonstrate that CI/CD pipelines represent high-impact attack surfaces requiring enforcement of privileged access management principles.",
+      "signalTypes": [
+        "source_authority",
+        "velocity"
+      ],
+      "articleCount": 2,
+      "sources": [
+        "The Hacker News"
+      ],
+      "articles": [
+        {
+          "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+          "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+          "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "cloud-infrastructure-provider-security-incidents-forcing-sys",
+      "name": "Cloud infrastructure provider security incidents forcing systemic credential rotation across customer bases",
+      "status": "emerging",
+      "firstDetected": "2026-12-18",
+      "lastActive": "2026-12-18",
+      "cooledAt": null,
+      "rationale": "Latitude.sh cloud infrastructure provider suspended customer access to virtual machines and took management services offline while investigating a security incident, requiring all customers to rotate root passwords, check SSH keys, and rotate stored secrets (Dec 8). This represents a systemic credential exposure event affecting an entire customer base of cloud infrastructure users.",
+      "signalTypes": [
+        "claim_magnitude",
+        "source_authority"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "The Hacker News"
+      ],
+      "articles": [
+        {
+          "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+          "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "targeted-espionage-campaigns-against-gulf-strategic-sectors-",
+      "name": "Targeted espionage campaigns against Gulf strategic sectors using credential phishing and hack-for-hire operations",
+      "status": "emerging",
+      "firstDetected": "2026-12-18",
+      "lastActive": "2026-12-18",
+      "cooledAt": null,
+      "rationale": "Suspected hack-for-hire group TA393 targets government, investment, and energy organizations in UAE and Saudi Arabia, as well as consultancies, law firms, and advisory institutions through espionage-motivated credential phishing (Dec 17). This demonstrates focused nation-state or commercial espionage targeting of critical Gulf infrastructure sectors and their advisory ecosystem.",
+      "signalTypes": [
+        "claim_magnitude",
+        "source_authority"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "The Hacker News"
+      ],
+      "articles": [
+        {
+          "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+          "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-17"
         }
       ]
     },
     {
       "id": "2027-industry-conference-expansion-and-regional-event-strate",
       "name": "2027 industry conference expansion and regional event strategy repositioning",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-05",
       "lastActive": "2026-12-14",
-      "cooledAt": null,
+      "cooledAt": "2026-12-18",
       "rationale": "SIA expands Securing New Ground Conference to London in 2027 alongside NYC (Dec 4). D-Tools announces official itinerary for 2027 User Conference in Atlanta (March 22-24, Dec 4). Forge and CEDIA plan major investment in CEDIA Expo with expanded resources (Dec 7). ASIS International launches call for GSX 2027 proposals for Sept. 20-22 in Orlando (Dec 9). Multiple conference organizers are aggressively expanding 2027 schedules and investing in attendee experience.",
       "signalTypes": [
         "velocity",
@@ -249,10 +460,10 @@
     {
       "id": "industry-consolidation-and-executive-talent-movement-acceler",
       "name": "Industry consolidation and executive talent movement accelerating in year-end 2026",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-04",
       "lastActive": "2026-12-14",
-      "cooledAt": null,
+      "cooledAt": "2026-12-18",
       "rationale": "Pye-Barker Fire & Safety acquires Atlantic Security Systems, strengthening Mid-Atlantic offerings (Dec 3). Lumana appoints McSweeney as VP U.S. Channel Sales from Intel/Seagate to scale partner network (Dec 1). Security 101 appoints Mike Moran to board with 35 years from Johnson Controls (Dec 2). LVT strengthens Seattle footprint with new Bellevue space (Dec 3). PSA Network welcomes Naistadt and Ottman for tech transformation (Dec 9). Multiple M&A and executive staffing moves suggest consolidation acceleration.",
       "signalTypes": [
         "source_authority",
@@ -303,68 +514,12 @@
       ]
     },
     {
-      "id": "2026-year-end-industry-reflections-highlight-underutilizatio",
-      "name": "2026 year-end industry reflections highlight underutilization of security technology and need for dealer selectivity",
-      "status": "emerging",
-      "firstDetected": "2026-12-10",
-      "lastActive": "2026-12-14",
-      "cooledAt": null,
-      "rationale": "Genetec State of Physical Security report reveals most organizations aren't fully using their physical security investments (Dec 9). Security industry vets at Resideo CONNECT 2026 emphasized buyers getting choosier and dealers needing to match technology to customer needs (Dec 7). Multiple executive reflections from ASIS International, Everon, ADI, and others discuss 2026 developments and gaps (Dec 7-9). SIA welcomes new Director of Research to produce in-depth market insights (Dec 7). Industry leaders collectively signal a maturing market focused on ROI and technology alignment.",
-      "signalTypes": [
-        "source_authority",
-        "claim_magnitude",
-        "velocity"
-      ],
-      "articleCount": 6,
-      "sources": [
-        "Security Sales"
-      ],
-      "articles": [
-        {
-          "url": "https://www.securitysales.com/news/genetec-organizations-arent-fully-using-physical-security/621921/",
-          "title": "Genetec: Most Organizations Aren&#8217;t Fully Using Their Physical Security",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-09"
-        },
-        {
-          "url": "https://www.securitysales.com/news/buyers-getting-choosier-security-dealers-should-be-too/621858/",
-          "title": "Buyers Are Getting Choosier — and Security Dealers Should Be Too",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-07"
-        },
-        {
-          "url": "https://www.securitysales.com/insights/eddie-sorrells-asis-international-2026-security-industry-reflections/621918/",
-          "title": "Eddie Sorrells, President, ASIS International: 2026 Reflections",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-09"
-        },
-        {
-          "url": "https://www.securitysales.com/news/security-industry-association-sia-director-research/621864/",
-          "title": "Security Industry Association (SIA) Welcomes New Director of Research",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-07"
-        },
-        {
-          "url": "https://www.securitysales.com/insights/tim-whall-everon-2026-reflections-2027-predictions/621842/",
-          "title": "Tim Whall, Chairman, Everon: 2026 Reflections and 2027 Predictions",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-07"
-        },
-        {
-          "url": "https://www.securitysales.com/insights/cynthia-menna-vp-general-manager-adi-2026-reflections/621779/",
-          "title": "Cynthia Menna, VP/General Manager, ADI: 2026 Reflections",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-03"
-        }
-      ]
-    },
-    {
       "id": "eyeq-monitoring-expanding-into-sports-and-entertainment-venu",
       "name": "EyeQ Monitoring expanding into sports and entertainment venue security partnerships",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-14",
       "lastActive": "2026-12-14",
-      "cooledAt": null,
+      "cooledAt": "2026-12-18",
       "rationale": "EyeQ Monitoring named Official Security Partner of Atlanta Hawks and State Farm Arena, marking the Atlanta-based company's debut in sports and entertainment venue security (Dec 11). This represents a targeted expansion of physical security technology into a new vertical market segment.",
       "signalTypes": [
         "source_authority",
