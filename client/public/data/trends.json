@@ -1,12 +1,12 @@
 {
-  "lastRunAt": "2026-12-18T03:18:37.336Z",
+  "lastRunAt": "2026-12-19T03:12:24.501Z",
   "trends": [
     {
       "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
       "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
       "status": "confirmed",
       "firstDetected": "2026-11-27",
-      "lastActive": "2026-12-18",
+      "lastActive": "2026-12-19",
       "cooledAt": null,
       "rationale": "Attackers exploited critical Vite bug to plant backdoors targeting AI coding tools like Claude Code and Codex, stealing credentials and tokens (Dec 14). Malicious Firefox extensions stole banking credentials from Banco do Brasil corporate customers (Dec 15). Bex supply chain attack dumped production secrets into GitHub Actions logs via credential-harvesting hooks (Dec 15). Citizen developers in finance and marketing using AI assistants lack credential guardrails, creating expanded attack surface (Dec 15).",
       "signalTypes": [],
@@ -101,7 +101,7 @@
       "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
       "status": "confirmed",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-18",
+      "lastActive": "2026-12-19",
       "cooledAt": null,
       "rationale": "Agentic attack on German engine diagnostics used Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations (Dec 15). NemesIIS attackers used ARTEX AI framework to hunt for machine keys and database credentials on compromised ASP.NET servers within seconds of initial access (Dec 12). FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks (Dec 7).",
       "signalTypes": [
@@ -185,94 +185,19 @@
       ]
     },
     {
-      "id": "critical-infrastructure-vulnerabilities-in-foundational-netw",
-      "name": "Critical infrastructure vulnerabilities in foundational identity and API management platforms under active exploitation",
-      "status": "emerging",
-      "firstDetected": "2026-12-04",
-      "lastActive": "2026-12-18",
-      "cooledAt": null,
-      "rationale": "CISA added three critical flaws impacting Ping Identity PingIDM and Microsoft Azure API Management to Known Exploited Vulnerabilities catalog with active exploitation (Dec 5). Emperador ransomware group used credentials obtained from one intrusion to target sister companies in coordinated attacks, demonstrating lateral movement via compromised credentials (Dec 10). IBM accelerated post-quantum cryptography migration timeline after warnings about AI-discovered cryptographic weaknesses threatened identity and digital signatures (Dec 15).",
-      "signalTypes": [
-        "claim_magnitude",
-        "velocity"
-      ],
-      "articleCount": 4,
-      "sources": [
-        "The Hacker News",
-        "Dark Reading"
-      ],
-      "articles": [
-        {
-          "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-          "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-          "source": "The Hacker News",
-          "publishedAt": "2026-12-03"
-        },
-        {
-          "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-          "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-          "source": "The Hacker News",
-          "publishedAt": "2026-11-30"
-        },
-        {
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-          "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-          "source": "The Hacker News",
-          "publishedAt": "2026-12-05"
-        },
-        {
-          "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-          "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-          "source": "Dark Reading",
-          "publishedAt": "2026-12-15"
-        }
-      ]
-    },
-    {
-      "id": "k-12-emergency-response-gap-between-alerting-and-actual-inci",
-      "name": "K-12 emergency response gap between alerting and actual incident response coordination",
-      "status": "emerging",
-      "firstDetected": "2026-12-18",
-      "lastActive": "2026-12-18",
-      "cooledAt": null,
-      "rationale": "Security Sales published multiple articles focused on the gap between emergency alerting systems and actual coordinated response in K-12 schools, emphasizing that seconds matter in school emergencies (Dec 17). The Emergency Response Gap whitepaper makes both a case to school districts and a business case for security integrators (Dec 14). Articles highlight questions about wearable alerting, coordination, and reliability in K-12 emergency response (Dec 17).",
-      "signalTypes": [
-        "source_authority",
-        "velocity"
-      ],
-      "articleCount": 2,
-      "sources": [
-        "Security Sales"
-      ],
-      "articles": [
-        {
-          "url": "https://www.securitysales.com/sponsored/alerting-isnt-responding-closing-the-gap-in-k-12-emergency-response/622141/",
-          "title": "Alerting Isn&#8217;t Responding: Closing the Gap in K-12 Emergency Response",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-17"
-        },
-        {
-          "url": "https://www.securitysales.com/insights/the-emergency-response-gap-an-integrator-business-case/622054/",
-          "title": "The Emergency Response Gap: An Integrator Business Case",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-14"
-        }
-      ]
-    },
-    {
       "id": "2026-year-end-industry-reflections-highlight-underutilizatio",
       "name": "2026 year-end industry reflections highlight underutilization of security technology and need for dealer selectivity",
       "status": "emerging",
       "firstDetected": "2026-12-10",
-      "lastActive": "2026-12-18",
+      "lastActive": "2026-12-19",
       "cooledAt": null,
-      "rationale": "Genetec State of Physical Security report reveals most organizations aren't fully using their physical security investments (Dec 9). Security industry vets at Resideo CONNECT 2026 emphasized buyers getting choosier and dealers needing to match technology to customer needs (Dec 7). Multiple executive reflections from ASIS International President Sorrells, Everon Chairman Whall, PSA CEO Barnette, and Convergint EVP Yunag discuss 2026 developments, technology staying power, and industry gaps (Dec 7-17). SIA released report identifying 10 forces reshaping the security industry rooted in AI, software platforms and enterprise intelligence (Dec 16).",
+      "rationale": "Genetec State of Physical Security report reveals most organizations aren't fully using their physical security investments (Dec 9). Security industry vets at Resideo CONNECT 2026 emphasized buyers getting choosier and dealers needing to match technology to customer needs (Dec 7). SIA released report identifying 10 forces reshaping the security industry rooted in AI, software platforms and enterprise intelligence (Dec 16). Multiple executive reflections from ASIS International, PSA, and Convergint leadership discuss technology staying power and industry dynamics (Dec 7-17).",
       "signalTypes": [
         "source_authority",
         "claim_magnitude",
         "velocity"
       ],
-      "articleCount": 7,
+      "articleCount": 9,
       "sources": [
         "Security Sales"
       ],
@@ -318,6 +243,74 @@
           "title": "Security Industry Association Names 2027 Security Megatrends",
           "source": "Security Sales",
           "publishedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/matt-barnette-psa-network-2026-security-reflections/622121/",
+          "title": "Matt Barnette, President and CEO, PSA Network: 2026 Reflections",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-17"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/eric-yunag-convergint-2026-security-industry-reflections/622097/",
+          "title": "Eric Yunag, Executive VP, Convergint: 2026 Reflections",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "k-12-emergency-response-gap-between-alerting-and-actual-inci",
+      "name": "K-12 emergency response gap between alerting and actual incident response coordination",
+      "status": "emerging",
+      "firstDetected": "2026-12-18",
+      "lastActive": "2026-12-19",
+      "cooledAt": null,
+      "rationale": "Security Sales published multiple articles focused on the gap between emergency alerting systems and actual coordinated response in K-12 schools, emphasizing that seconds matter in school emergencies (Dec 17). The Emergency Response Gap whitepaper makes both a case to school districts and a business case for security integrators (Dec 14). Articles highlight questions about wearable alerting, coordination, and reliability in K-12 emergency response.",
+      "signalTypes": [
+        "source_authority",
+        "velocity"
+      ],
+      "articleCount": 2,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/sponsored/alerting-isnt-responding-closing-the-gap-in-k-12-emergency-response/622141/",
+          "title": "Alerting Isn&#8217;t Responding: Closing the Gap in K-12 Emergency Response",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-17"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/the-emergency-response-gap-an-integrator-business-case/622054/",
+          "title": "The Emergency Response Gap: An Integrator Business Case",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "post-quantum-cryptography-acceleration-driven-by-ai-discover",
+      "name": "Post-quantum cryptography acceleration driven by AI-discovered cryptographic weaknesses",
+      "status": "emerging",
+      "firstDetected": "2026-12-19",
+      "lastActive": "2026-12-19",
+      "cooledAt": null,
+      "rationale": "IBM accelerated its post-quantum cryptography (PQC) migration timeline and moved trust roots up after recent warnings about AI-discovered cryptographic weaknesses threatened identity, digital signatures, and public/private keys (Dec 15). This represents a significant industry pivot to accelerate quantum-safe cryptography adoption before quantum threats mature, driven by new AI-based cryptanalysis capabilities.",
+      "signalTypes": [
+        "source_authority",
+        "velocity"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "Dark Reading"
+      ],
+      "articles": [
+        {
+          "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+          "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+          "source": "Dark Reading",
+          "publishedAt": "2026-12-15"
         }
       ]
     },
@@ -326,9 +319,9 @@
       "name": "CI/CD pipeline security emerging as critical access control challenge with production deployment risks",
       "status": "emerging",
       "firstDetected": "2026-12-18",
-      "lastActive": "2026-12-18",
+      "lastActive": "2026-12-19",
       "cooledAt": null,
-      "rationale": "HashiCorp restricted new software releases and advised users to pause automated upgrades after CI attack used automation accounts to run credential-stealing commands (Dec 8). Article on CI/CD pipeline security emphasizes that workflows with production access should be governed like privileged identity, requiring control over who modifies workflows and which production systems jobs can access (Dec 14). These incidents demonstrate that CI/CD pipelines represent high-impact attack surfaces requiring enforcement of privileged access management principles.",
+      "rationale": "HashiCorp restricted new software releases and advised users to pause automated upgrades after CI attack used automation accounts to run credential-stealing commands (Dec 8). Article on CI/CD pipeline security emphasizes that workflows with production access should be governed like privileged identity, requiring control over who modifies workflows and which production systems jobs can access (Dec 14). These incidents demonstrate CI/CD pipelines represent high-impact attack surfaces requiring privileged access management enforcement.",
       "signalTypes": [
         "source_authority",
         "velocity"
@@ -357,7 +350,7 @@
       "name": "Cloud infrastructure provider security incidents forcing systemic credential rotation across customer bases",
       "status": "emerging",
       "firstDetected": "2026-12-18",
-      "lastActive": "2026-12-18",
+      "lastActive": "2026-12-19",
       "cooledAt": null,
       "rationale": "Latitude.sh cloud infrastructure provider suspended customer access to virtual machines and took management services offline while investigating a security incident, requiring all customers to rotate root passwords, check SSH keys, and rotate stored secrets (Dec 8). This represents a systemic credential exposure event affecting an entire customer base of cloud infrastructure users.",
       "signalTypes": [
@@ -382,7 +375,7 @@
       "name": "Targeted espionage campaigns against Gulf strategic sectors using credential phishing and hack-for-hire operations",
       "status": "emerging",
       "firstDetected": "2026-12-18",
-      "lastActive": "2026-12-18",
+      "lastActive": "2026-12-19",
       "cooledAt": null,
       "rationale": "Suspected hack-for-hire group TA393 targets government, investment, and energy organizations in UAE and Saudi Arabia, as well as consultancies, law firms, and advisory institutions through espionage-motivated credential phishing (Dec 17). This demonstrates focused nation-state or commercial espionage targeting of critical Gulf infrastructure sectors and their advisory ecosystem.",
       "signalTypes": [
@@ -399,6 +392,50 @@
           "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
           "source": "The Hacker News",
           "publishedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "critical-infrastructure-vulnerabilities-in-foundational-netw",
+      "name": "Critical infrastructure vulnerabilities in foundational identity and API management platforms under active exploitation",
+      "status": "cooled",
+      "firstDetected": "2026-12-04",
+      "lastActive": "2026-12-18",
+      "cooledAt": "2026-12-19",
+      "rationale": "CISA added three critical flaws impacting Ping Identity PingIDM and Microsoft Azure API Management to Known Exploited Vulnerabilities catalog with active exploitation (Dec 5). Emperador ransomware group used credentials obtained from one intrusion to target sister companies in coordinated attacks, demonstrating lateral movement via compromised credentials (Dec 10). IBM accelerated post-quantum cryptography migration timeline after warnings about AI-discovered cryptographic weaknesses threatened identity and digital signatures (Dec 15).",
+      "signalTypes": [
+        "claim_magnitude",
+        "velocity"
+      ],
+      "articleCount": 4,
+      "sources": [
+        "The Hacker News",
+        "Dark Reading"
+      ],
+      "articles": [
+        {
+          "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+          "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+          "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+          "source": "The Hacker News",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+          "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+          "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+          "source": "Dark Reading",
+          "publishedAt": "2026-12-15"
         }
       ]
     },
