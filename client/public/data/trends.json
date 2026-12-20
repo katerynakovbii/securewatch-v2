@@ -1,12 +1,12 @@
 {
-  "lastRunAt": "2026-12-19T03:12:24.501Z",
+  "lastRunAt": "2026-12-20T02:55:27.200Z",
   "trends": [
     {
       "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
       "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
       "status": "confirmed",
       "firstDetected": "2026-11-27",
-      "lastActive": "2026-12-19",
+      "lastActive": "2026-12-20",
       "cooledAt": null,
       "rationale": "Attackers exploited critical Vite bug to plant backdoors targeting AI coding tools like Claude Code and Codex, stealing credentials and tokens (Dec 14). Malicious Firefox extensions stole banking credentials from Banco do Brasil corporate customers (Dec 15). Bex supply chain attack dumped production secrets into GitHub Actions logs via credential-harvesting hooks (Dec 15). Citizen developers in finance and marketing using AI assistants lack credential guardrails, creating expanded attack surface (Dec 15).",
       "signalTypes": [],
@@ -101,7 +101,7 @@
       "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
       "status": "confirmed",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-19",
+      "lastActive": "2026-12-20",
       "cooledAt": null,
       "rationale": "Agentic attack on German engine diagnostics used Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations (Dec 15). NemesIIS attackers used ARTEX AI framework to hunt for machine keys and database credentials on compromised ASP.NET servers within seconds of initial access (Dec 12). FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks (Dec 7).",
       "signalTypes": [
@@ -189,7 +189,7 @@
       "name": "2026 year-end industry reflections highlight underutilization of security technology and need for dealer selectivity",
       "status": "emerging",
       "firstDetected": "2026-12-10",
-      "lastActive": "2026-12-19",
+      "lastActive": "2026-12-20",
       "cooledAt": null,
       "rationale": "Genetec State of Physical Security report reveals most organizations aren't fully using their physical security investments (Dec 9). Security industry vets at Resideo CONNECT 2026 emphasized buyers getting choosier and dealers needing to match technology to customer needs (Dec 7). SIA released report identifying 10 forces reshaping the security industry rooted in AI, software platforms and enterprise intelligence (Dec 16). Multiple executive reflections from ASIS International, PSA, and Convergint leadership discuss technology staying power and industry dynamics (Dec 7-17).",
       "signalTypes": [
@@ -263,9 +263,9 @@
       "name": "K-12 emergency response gap between alerting and actual incident response coordination",
       "status": "emerging",
       "firstDetected": "2026-12-18",
-      "lastActive": "2026-12-19",
+      "lastActive": "2026-12-20",
       "cooledAt": null,
-      "rationale": "Security Sales published multiple articles focused on the gap between emergency alerting systems and actual coordinated response in K-12 schools, emphasizing that seconds matter in school emergencies (Dec 17). The Emergency Response Gap whitepaper makes both a case to school districts and a business case for security integrators (Dec 14). Articles highlight questions about wearable alerting, coordination, and reliability in K-12 emergency response.",
+      "rationale": "Security Sales published multiple articles focused on the gap between emergency alerting systems and actual coordinated response in K-12 schools (Dec 17 and Dec 14). Articles emphasize that seconds matter in school emergencies and highlight questions about wearable alerting, coordination, and reliability in K-12 emergency response. The Emergency Response Gap whitepaper makes both a case to school districts and a business case for security integrators serving those districts.",
       "signalTypes": [
         "source_authority",
         "velocity"
@@ -294,12 +294,13 @@
       "name": "Post-quantum cryptography acceleration driven by AI-discovered cryptographic weaknesses",
       "status": "emerging",
       "firstDetected": "2026-12-19",
-      "lastActive": "2026-12-19",
+      "lastActive": "2026-12-20",
       "cooledAt": null,
-      "rationale": "IBM accelerated its post-quantum cryptography (PQC) migration timeline and moved trust roots up after recent warnings about AI-discovered cryptographic weaknesses threatened identity, digital signatures, and public/private keys (Dec 15). This represents a significant industry pivot to accelerate quantum-safe cryptography adoption before quantum threats mature, driven by new AI-based cryptanalysis capabilities.",
+      "rationale": "IBM accelerated its post-quantum cryptography (PQC) migration timeline after recent warnings about AI-discovered cryptographic weaknesses and moved trust roots up to prioritize identity, digital signatures, and public/private keys (Dec 15). This represents a significant industry pivot to accelerate quantum-safe cryptography adoption before quantum threats mature, driven by new AI-based cryptanalysis capabilities.",
       "signalTypes": [
         "source_authority",
-        "velocity"
+        "velocity",
+        "claim_magnitude"
       ],
       "articleCount": 1,
       "sources": [
@@ -319,7 +320,7 @@
       "name": "CI/CD pipeline security emerging as critical access control challenge with production deployment risks",
       "status": "emerging",
       "firstDetected": "2026-12-18",
-      "lastActive": "2026-12-19",
+      "lastActive": "2026-12-20",
       "cooledAt": null,
       "rationale": "HashiCorp restricted new software releases and advised users to pause automated upgrades after CI attack used automation accounts to run credential-stealing commands (Dec 8). Article on CI/CD pipeline security emphasizes that workflows with production access should be governed like privileged identity, requiring control over who modifies workflows and which production systems jobs can access (Dec 14). These incidents demonstrate CI/CD pipelines represent high-impact attack surfaces requiring privileged access management enforcement.",
       "signalTypes": [
@@ -350,9 +351,9 @@
       "name": "Cloud infrastructure provider security incidents forcing systemic credential rotation across customer bases",
       "status": "emerging",
       "firstDetected": "2026-12-18",
-      "lastActive": "2026-12-19",
+      "lastActive": "2026-12-20",
       "cooledAt": null,
-      "rationale": "Latitude.sh cloud infrastructure provider suspended customer access to virtual machines and took management services offline while investigating a security incident, requiring all customers to rotate root passwords, check SSH keys, and rotate stored secrets (Dec 8). This represents a systemic credential exposure event affecting an entire customer base of cloud infrastructure users.",
+      "rationale": "Latitude.sh cloud infrastructure provider suspended customer access to virtual machines and took management services offline while investigating a security incident, requiring all customers to rotate root passwords, check SSH keys, and rotate stored secrets (Dec 8). This represents a systemic credential exposure event affecting an entire customer base of cloud infrastructure users requiring immediate coordinated remediation.",
       "signalTypes": [
         "claim_magnitude",
         "source_authority"
@@ -375,9 +376,9 @@
       "name": "Targeted espionage campaigns against Gulf strategic sectors using credential phishing and hack-for-hire operations",
       "status": "emerging",
       "firstDetected": "2026-12-18",
-      "lastActive": "2026-12-19",
+      "lastActive": "2026-12-20",
       "cooledAt": null,
-      "rationale": "Suspected hack-for-hire group TA393 targets government, investment, and energy organizations in UAE and Saudi Arabia, as well as consultancies, law firms, and advisory institutions through espionage-motivated credential phishing (Dec 17). This demonstrates focused nation-state or commercial espionage targeting of critical Gulf infrastructure sectors and their advisory ecosystem.",
+      "rationale": "Suspected hack-for-hire group TA393 targets government, investment, and energy organizations in UAE and Saudi Arabia, as well as consultancies, law firms, and advisory institutions through espionage-motivated credential phishing (Dec 17). This demonstrates focused nation-state or commercial espionage targeting of critical Gulf infrastructure sectors and their advisory ecosystem with coordinated credential harvesting tactics.",
       "signalTypes": [
         "claim_magnitude",
         "source_authority"
