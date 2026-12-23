@@ -1,12 +1,12 @@
 {
-  "lastRunAt": "2026-12-22T04:56:47.849Z",
+  "lastRunAt": "2026-12-23T04:06:56.393Z",
   "trends": [
     {
       "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
       "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
       "status": "confirmed",
       "firstDetected": "2026-11-27",
-      "lastActive": "2026-12-22",
+      "lastActive": "2026-12-23",
       "cooledAt": null,
       "rationale": "Critical Vite bug exploited to plant backdoors targeting AI coding tools like Claude Code and Codex, stealing credentials and tokens (Dec 14). Malicious Firefox extensions stole banking credentials from Banco do Brasil corporate customers (Dec 15). Bex supply chain attack dumped production secrets into GitHub Actions logs via credential-harvesting hooks (Dec 15). Citizen developers in finance and marketing using AI assistants lack credential guardrails, expanding attack surface (Dec 15).",
       "signalTypes": [],
@@ -101,7 +101,7 @@
       "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
       "status": "confirmed",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-22",
+      "lastActive": "2026-12-23",
       "cooledAt": null,
       "rationale": "Agentic attack on German engine diagnostics used Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds (Dec 15). NemesIIS attackers used ARTEX AI framework to hunt for machine keys and database credentials on compromised ASP.NET servers within seconds of initial access (Dec 12). These incidents demonstrate AI-powered attacks operating at machine speed, outpacing traditional human-speed incident response.",
       "signalTypes": [
@@ -189,9 +189,9 @@
       "name": "Ivanti cloud platform credential abuse enabling downstream Microsoft 365 compromise",
       "status": "emerging",
       "firstDetected": "2026-12-22",
-      "lastActive": "2026-12-22",
+      "lastActive": "2026-12-23",
       "cooledAt": null,
-      "rationale": "Microsoft disclosed AI-assisted Storm-3429 campaign targeting Ivanti service principals and application integrations in Entra ID tenants since Dec 19 (Dec 22). Ivanti subsequently suspended its cloud ITSM service after attackers accessed customer credential database and used harvested credentials against limited customer Microsoft 365 environments (Dec 21). This two-article sequence from The Hacker News shows a coordinated incident with upstream credential compromise enabling downstream cloud tenant intrusion.",
+      "rationale": "Microsoft disclosed AI-assisted Storm-3429 campaign targeting Ivanti service principals and application integrations in Entra ID tenants since Dec 19 (Dec 22). Ivanti subsequently suspended its cloud ITSM service after attackers accessed customer credential database and used harvested credentials against limited customer Microsoft 365 environments (Dec 21). This two-article sequence demonstrates a coordinated incident with upstream credential compromise enabling downstream cloud tenant intrusion.",
       "signalTypes": [],
       "articleCount": 2,
       "sources": [
@@ -213,19 +213,45 @@
       ]
     },
     {
+      "id": "post-quantum-cryptography-acceleration-driven-by-ai-discover",
+      "name": "Post-quantum cryptography acceleration driven by AI-discovered cryptographic weaknesses",
+      "status": "emerging",
+      "firstDetected": "2026-12-19",
+      "lastActive": "2026-12-23",
+      "cooledAt": null,
+      "rationale": "IBM accelerated its post-quantum cryptography migration timeline after recent warnings about AI-discovered cryptographic weaknesses, moving trust roots up to prioritize identity, digital signatures, and public/private keys (Dec 15). This represents a significant industry pivot by a major vendor to accelerate quantum-safe cryptography adoption before quantum threats mature, driven by new AI-based cryptanalysis capabilities.",
+      "signalTypes": [
+        "source_authority",
+        "velocity",
+        "claim_magnitude"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "Dark Reading"
+      ],
+      "articles": [
+        {
+          "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+          "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+          "source": "Dark Reading",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
       "id": "2026-year-end-industry-reflections-highlight-underutilizatio",
-      "name": "2026 year-end industry reflections highlight underutilization of security technology and need for dealer selectivity",
+      "name": "2026 year-end industry reflections highlight consolidation wave and market selectivity in security integrator M&A",
       "status": "emerging",
       "firstDetected": "2026-12-10",
-      "lastActive": "2026-12-22",
+      "lastActive": "2026-12-23",
       "cooledAt": null,
-      "rationale": "Genetec State of Physical Security report reveals most organizations aren't fully using their physical security investments (Dec 9). SIA released report identifying 10 forces reshaping the security industry rooted in AI, software platforms and enterprise intelligence (Dec 16). Multiple executive reflections from ASIS International, PSA, Convergint, Axis, and other leaders discuss technology staying power and market dynamics (Dec 9-21), emphasizing selective buyer behavior and the need for integrators to match technology to customer needs.",
+      "rationale": "Minuteman Security acquired Security Control Integrators to strengthen enterprise capabilities and expand Northeast presence (Dec 22). Security 101 added A&B Integrators of Raleigh to its franchise organization (Dec 21). Multiple executive reflections discuss technology staying power and market dynamics from leaders at PSA Network, Convergint, Axis, and i-PRO (Dec 9-21). These reflect a consolidation trend with larger platforms acquiring established integrators and selective buyer behavior requiring integrators to demonstrate clear customer ROI.",
       "signalTypes": [
         "source_authority",
         "claim_magnitude",
         "velocity"
       ],
-      "articleCount": 11,
+      "articleCount": 15,
       "sources": [
         "Security Sales"
       ],
@@ -295,6 +321,30 @@
           "title": "Fredrik Nilsson, VP, Americas, Axis Communications: 2026 Reflections",
           "source": "Security Sales",
           "publishedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.securitysales.com/news/minuteman-security-life-safety-security-control-integrators/622213/",
+          "title": "Minuteman Security &#038; Life Safety Adds Security Control Integrators",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.securitysales.com/news/security-101-adds-ab-integrators/622169/",
+          "title": "Security 101 Adds A&#038;B Integrators of Raleigh, North Carolina",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/james-rothstein-i-pro-americas-2026-security-reflections/622077/",
+          "title": "James Rothstein, President/CEO, i-PRO Americas: 2026 Reflections",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/how-to-build-security-integration-business-buyers-will-chase/622071/",
+          "title": "How to Build a Security Integration Business Buyers Will Chase",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-15"
         }
       ]
     },
@@ -303,12 +353,13 @@
       "name": "K-12 emergency response gap between alerting and actual incident response coordination",
       "status": "emerging",
       "firstDetected": "2026-12-18",
-      "lastActive": "2026-12-22",
+      "lastActive": "2026-12-23",
       "cooledAt": null,
       "rationale": "Security Sales published multiple focused articles on the gap between emergency alerting systems and actual coordinated response in K-12 schools (Dec 17 and Dec 14). Articles emphasize that seconds matter in school emergencies and highlight questions about wearable alerting, coordination, and reliability. A whitepaper makes both a case to school districts and a business case for security integrators serving those districts, positioning this as a market opportunity.",
       "signalTypes": [
         "source_authority",
-        "velocity"
+        "velocity",
+        "cross_topic"
       ],
       "articleCount": 2,
       "sources": [
@@ -330,38 +381,92 @@
       ]
     },
     {
-      "id": "post-quantum-cryptography-acceleration-driven-by-ai-discover",
-      "name": "Post-quantum cryptography acceleration driven by AI-discovered cryptographic weaknesses",
+      "id": "supply-chain-attacks-targeting-open-source-development-tools",
+      "name": "Supply chain attacks targeting open-source development tools and repositories",
       "status": "emerging",
-      "firstDetected": "2026-12-19",
-      "lastActive": "2026-12-22",
+      "firstDetected": "2026-12-23",
+      "lastActive": "2026-12-23",
       "cooledAt": null,
-      "rationale": "IBM accelerated its post-quantum cryptography migration timeline after recent warnings about AI-discovered cryptographic weaknesses, moving trust roots up to prioritize identity, digital signatures, and public/private keys (Dec 15). This represents a significant industry pivot by a major vendor to accelerate quantum-safe cryptography adoption before quantum threats mature, driven by new AI-based cryptanalysis capabilities.",
+      "rationale": "PyMilvus package version 3.0.6 on PyPI was compromised with credential-harvesting hooks targeting AI and cloud developers (Dec 22). Vite critical bug exploited to deliver backdoors targeting AI coding tools (Dec 14). Bex repository compromised with credential-harvesting hooks planted in CI scripts to exfiltrate secrets to GitHub Actions logs (Dec 15). These three distinct supply chain incidents across package managers and repositories demonstrate a coordinated attack pattern against open-source development infrastructure.",
       "signalTypes": [
-        "source_authority",
         "velocity",
         "claim_magnitude"
       ],
-      "articleCount": 1,
+      "articleCount": 3,
       "sources": [
-        "Dark Reading"
+        "The Hacker News"
       ],
       "articles": [
         {
-          "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-          "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-          "source": "Dark Reading",
+          "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+          "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+          "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+          "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+          "source": "The Hacker News",
           "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "ai-powered-security-platform-maturation-driving-2027-industr",
+      "name": "AI-powered security platform maturation driving 2027 industry megatrends",
+      "status": "emerging",
+      "firstDetected": "2026-12-23",
+      "lastActive": "2026-12-23",
+      "cooledAt": null,
+      "rationale": "SIA released report identifying 10 forces reshaping the security industry rooted in AI, software platforms and enterprise intelligence (Dec 16). Multiple executive reflections from industry leaders discuss technology with staying power and industry evolution (Dec 9-21). Strong market sentiment captured in SIA Security Market Index showing 4 of 5 citing positive conditions for 4th straight quarter (Dec 22). These sources collectively indicate AI and software platform convergence as the dominant 2027 industry narrative.",
+      "signalTypes": [
+        "source_authority",
+        "velocity"
+      ],
+      "articleCount": 4,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/security-industry-association-2027-security-megatrends/622102/",
+          "title": "Security Industry Association Names 2027 Security Megatrends",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.securitysales.com/news/4-of-5-positive-conditions-security-market-index/622203/",
+          "title": "4 of 5 Cite Positive Conditions for 4th Straight Security Market Index",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/john-nemerofsky-sage-integration-2026-security-industry-reflections/622196/",
+          "title": "John Nemerofsky, SAGE Integration: 2026 Security Industry Reflections",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/tricia-parks-parks-associates-2026-reflections/622130/",
+          "title": "Tricia Parks, Founder, Parks Associates: 2026 Reflections",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-18"
         }
       ]
     },
     {
       "id": "ci-cd-pipeline-security-emerging-as-critical-access-control-",
       "name": "CI/CD pipeline security emerging as critical access control challenge with production deployment risks",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-18",
       "lastActive": "2026-12-22",
-      "cooledAt": null,
+      "cooledAt": "2026-12-23",
       "rationale": "Article on CI/CD pipeline security emphasizes workflows with production access should be governed like privileged identity, requiring control over who modifies workflows and which production systems jobs can access (Dec 14). The article discusses how deployment jobs retrieve cloud credentials and discusses credential use in CI environments, positioning CI/CD pipeline access governance as a critical security control gap.",
       "signalTypes": [
         "source_authority",
@@ -390,10 +495,10 @@
     {
       "id": "targeted-espionage-campaigns-against-gulf-strategic-sectors-",
       "name": "Targeted espionage campaigns against Gulf strategic sectors using credential phishing and hack-for-hire operations",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-18",
       "lastActive": "2026-12-22",
-      "cooledAt": null,
+      "cooledAt": "2026-12-23",
       "rationale": "Suspected hack-for-hire group TA393 targets government, investment, and energy organizations in UAE and Saudi Arabia, as well as consultancies, law firms, and advisory institutions through espionage-motivated credential phishing (Dec 17). This demonstrates focused nation-state or commercial espionage targeting of critical Gulf infrastructure sectors and their advisory ecosystem with coordinated credential harvesting tactics.",
       "signalTypes": [
         "claim_magnitude",
@@ -416,10 +521,10 @@
     {
       "id": "physical-security-technology-upgrade-planning-requires-metho",
       "name": "Physical security technology upgrade planning requires methodical sequencing and cross-team coordination",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-21",
       "lastActive": "2026-12-22",
-      "cooledAt": null,
+      "cooledAt": "2026-12-23",
       "rationale": "Security Sales article on upgrading physical security technology emphasizes methodical sequence for technology selection, requiring coordination between security, IT, and facilities teams and defining needs before phasing rollout (Dec 17). This positions technology selection and implementation planning as a key integrator business capability in an environment where organizations underutilize existing security investments.",
       "signalTypes": [
         "source_authority",
@@ -442,10 +547,10 @@
     {
       "id": "video-storage-sizing-and-codec-selection-as-critical-recorde",
       "name": "Video storage sizing and codec selection as critical recorder planning factors",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-22",
       "lastActive": "2026-12-22",
-      "cooledAt": null,
+      "cooledAt": "2026-12-23",
       "rationale": "Security Sales article emphasizes that integrators must size recorders before quoting cameras, with storage depending on five factors: cameras, resolution, codec, number of days kept, and recording mode (Dec 21). This positions proper storage architecture and codec selection as a foundational integrator competency distinct from camera selection.",
       "signalTypes": [
         "velocity"
@@ -466,10 +571,10 @@
     {
       "id": "credential-abuse-enabling-lateral-movement-across-related-bu",
       "name": "Credential abuse enabling lateral movement across related business entities",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-22",
       "lastActive": "2026-12-22",
-      "cooledAt": null,
+      "cooledAt": "2026-12-23",
       "rationale": "Emperador ransomware attack by threat group Imperialis used credentials obtained from one intrusion to target a sister company in a coordinated attack (Dec 10). This demonstrates how initial credential compromise can enable attackers to move laterally across related organizations through shared infrastructure or vendor relationships.",
       "signalTypes": [
         "claim_magnitude",

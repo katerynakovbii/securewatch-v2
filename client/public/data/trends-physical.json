@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-12-22T04:56:47.849Z",
+  "lastRunAt": "2026-12-23T04:06:56.393Z",
   "trends": [
     {
       "id": "year-end-industry-retrospective-and-forward-looking-strategy",
       "name": "Year-end industry retrospective and forward-looking strategy positioning",
       "status": "emerging",
       "firstDetected": "2026-12-09",
-      "lastActive": "2026-12-22",
+      "lastActive": "2026-12-23",
       "cooledAt": null,
-      "rationale": "Multiple vendor executives and industry leaders released coordinated year-end reflections between Dec 8-16, including ASIS International President Eddie Sorrells (Dec 9), Convergint EVP Eric Yunag (Dec 16), and Axis Communications executives Larry Newman (Dec 15) and Fredrik Nilsson (Dec 21). The Dec 9-10 three-part trend-setting technology roundups demonstrate systematic industry-wide strategic positioning. ESX 2027 registration opening (Dec 10), ASIS 2027 leadership announcements (Dec 16), and multiple major conference speaker calls across Dec 9-15 show coordinated forward-planning momentum across the security integrator and vendor ecosystem.",
+      "rationale": "Multiple vendor executives released coordinated year-end reflections between Dec 15-21, including Axis Communications executives Larry Newman (Dec 15) and Fredrik Nilsson (Dec 21), and Convergint EVP Eric Yunag (Dec 16). ASIS International announced 2027 leadership (Dec 16) and ESX 2027 registration opened (Dec 10), while SIA opened calls for 2027 conference speakers (Dec 15). The Dec 10 trend-setting technology roundup demonstrates systematic industry-wide strategic positioning across the integrator and vendor ecosystem.",
       "signalTypes": [
         "source_authority",
         "velocity"
@@ -117,12 +117,61 @@
       ]
     },
     {
+      "id": "physical-security-technology-upgrade-planning-and-phased-imp",
+      "name": "Physical security technology upgrade planning and phased implementation methodology",
+      "status": "emerging",
+      "firstDetected": "2026-12-19",
+      "lastActive": "2026-12-23",
+      "cooledAt": null,
+      "rationale": "A Dec 17 Security Sales article provides structured guidance on upgrading physical security technology, emphasizing a methodical sequence for security, IT, and facilities teams to coordinate technology selection and phased rollouts. This establishes cross-departmental alignment and planning discipline as an emerging best practice during technology transitions.",
+      "signalTypes": [
+        "velocity",
+        "source_authority"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/sponsored/upgrading-your-physical-security-technology-heres-what-to-do-first/622133/",
+          "title": "Upgrading Your Physical Security Technology? Here’s What to Do First",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "compliance-driven-access-control-modernization-realizing-bro",
+      "name": "Compliance-driven access control modernization realizing broader security benefits",
+      "status": "emerging",
+      "firstDetected": "2026-12-22",
+      "lastActive": "2026-12-23",
+      "cooledAt": null,
+      "rationale": "The Dec 21 Dark Reading article documents SelectQuote's four-year SOX compliance initiative that yielded broader operational and security benefits through improved access control. This case study demonstrates how regulatory compliance drivers catalyze physical security infrastructure modernization and cross-functional organizational improvements.",
+      "signalTypes": [
+        "source_authority"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "Dark Reading"
+      ],
+      "articles": [
+        {
+          "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+          "title": "How SelectQuote Turned Compliance Into Better Access Control",
+          "source": "Dark Reading",
+          "publishedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "physical-security-underutilization-driving-roi-and-integrati",
       "name": "Physical security underutilization driving ROI and integration demand",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-10",
       "lastActive": "2026-12-22",
-      "cooledAt": null,
+      "cooledAt": "2026-12-23",
       "rationale": "The Dec 9 Genetec State of Physical Security report explicitly reveals that most organizations are not fully using their existing physical security systems, creating a market narrative around maximization of current investments and integration improvements. This finding is reinforced by the Dec 17 article on upgrading physical security technology, which emphasizes methodical coordination between security, IT, and facilities teams to optimize utilization. The theme spans multiple sources and directly connects system underutilization to broader ROI and technology upgrade planning.",
       "signalTypes": [
         "source_authority",
@@ -157,55 +206,6 @@
           "title": "Upgrading Your Physical Security Technology? Here’s What to Do First",
           "source": "Security Sales",
           "publishedAt": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "physical-security-technology-upgrade-planning-and-phased-imp",
-      "name": "Physical security technology upgrade planning and phased implementation methodology",
-      "status": "emerging",
-      "firstDetected": "2026-12-19",
-      "lastActive": "2026-12-22",
-      "cooledAt": null,
-      "rationale": "A Dec 17 article provides a methodical sequence for security teams upgrading physical security technology, emphasizing coordination between security, IT, and facilities teams in choosing technology that fits their needs and phasing rollouts. This positions structured upgrade approaches and cross-departmental alignment as emerging industry best practices during technology transitions, with practical guidance on planning before implementation.",
-      "signalTypes": [
-        "velocity",
-        "source_authority"
-      ],
-      "articleCount": 1,
-      "sources": [
-        "Security Sales"
-      ],
-      "articles": [
-        {
-          "url": "https://www.securitysales.com/sponsored/upgrading-your-physical-security-technology-heres-what-to-do-first/622133/",
-          "title": "Upgrading Your Physical Security Technology? Here’s What to Do First",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "id": "compliance-driven-access-control-modernization-realizing-bro",
-      "name": "Compliance-driven access control modernization realizing broader security benefits",
-      "status": "emerging",
-      "firstDetected": "2026-12-22",
-      "lastActive": "2026-12-22",
-      "cooledAt": null,
-      "rationale": "The Dec 21 Dark Reading article documents SelectQuote's four-year journey to improve SOX compliance through better access control, demonstrating how compliance-focused initiatives yield broader operational and security benefits. This case study shows the narrative of regulatory drivers catalyzing physical security infrastructure modernization and cross-functional improvements.",
-      "signalTypes": [
-        "source_authority"
-      ],
-      "articleCount": 1,
-      "sources": [
-        "Dark Reading"
-      ],
-      "articles": [
-        {
-          "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-          "title": "How SelectQuote Turned Compliance Into Better Access Control",
-          "source": "Dark Reading",
-          "publishedAt": "2026-12-21"
         }
       ]
     },
