@@ -1,19 +1,19 @@
 {
-  "lastRunAt": "2026-12-23T04:06:56.393Z",
+  "lastRunAt": "2026-12-24T04:13:23.974Z",
   "trends": [
     {
       "id": "year-end-industry-retrospective-and-forward-looking-strategy",
       "name": "Year-end industry retrospective and forward-looking strategy positioning",
       "status": "emerging",
       "firstDetected": "2026-12-09",
-      "lastActive": "2026-12-23",
+      "lastActive": "2026-12-24",
       "cooledAt": null,
-      "rationale": "Multiple vendor executives released coordinated year-end reflections between Dec 15-21, including Axis Communications executives Larry Newman (Dec 15) and Fredrik Nilsson (Dec 21), and Convergint EVP Eric Yunag (Dec 16). ASIS International announced 2027 leadership (Dec 16) and ESX 2027 registration opened (Dec 10), while SIA opened calls for 2027 conference speakers (Dec 15). The Dec 10 trend-setting technology roundup demonstrates systematic industry-wide strategic positioning across the integrator and vendor ecosystem.",
+      "rationale": "Multiple vendor executives released coordinated year-end reflections between Dec 15-23, including Axis Communications executives Larry Newman (Dec 15) and Fredrik Nilsson (Dec 21), Convergint EVP Eric Yunag (Dec 16), and ESA's Merlin Guilbeau (Dec 23). ASIS International announced 2027 leadership (Dec 16) and SIA opened calls for 2027 conference speakers (Dec 15). This demonstrates systematic industry-wide strategic positioning across the integrator and vendor ecosystem during year-end.",
       "signalTypes": [
         "source_authority",
         "velocity"
       ],
-      "articleCount": 16,
+      "articleCount": 17,
       "sources": [
         "Security Sales"
       ],
@@ -113,6 +113,12 @@
           "title": "Fredrik Nilsson, VP, Americas, Axis Communications: 2026 Reflections",
           "source": "Security Sales",
           "publishedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/merlin-guilbeau-electronic-security-association-2026-reflections/622219/",
+          "title": "Merlin Guilbeau, Electronic Security Association: 2026 Reflections",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-23"
         }
       ]
     },
@@ -121,7 +127,7 @@
       "name": "Physical security technology upgrade planning and phased implementation methodology",
       "status": "emerging",
       "firstDetected": "2026-12-19",
-      "lastActive": "2026-12-23",
+      "lastActive": "2026-12-24",
       "cooledAt": null,
       "rationale": "A Dec 17 Security Sales article provides structured guidance on upgrading physical security technology, emphasizing a methodical sequence for security, IT, and facilities teams to coordinate technology selection and phased rollouts. This establishes cross-departmental alignment and planning discipline as an emerging best practice during technology transitions.",
       "signalTypes": [
@@ -146,11 +152,12 @@
       "name": "Compliance-driven access control modernization realizing broader security benefits",
       "status": "emerging",
       "firstDetected": "2026-12-22",
-      "lastActive": "2026-12-23",
+      "lastActive": "2026-12-24",
       "cooledAt": null,
       "rationale": "The Dec 21 Dark Reading article documents SelectQuote's four-year SOX compliance initiative that yielded broader operational and security benefits through improved access control. This case study demonstrates how regulatory compliance drivers catalyze physical security infrastructure modernization and cross-functional organizational improvements.",
       "signalTypes": [
-        "source_authority"
+        "source_authority",
+        "claim_magnitude"
       ],
       "articleCount": 1,
       "sources": [
@@ -162,6 +169,55 @@
           "title": "How SelectQuote Turned Compliance Into Better Access Control",
           "source": "Dark Reading",
           "publishedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "retail-security-staffing-and-workplace-safety-driven-by-thef",
+      "name": "Retail security staffing and workplace safety driven by theft prevention gaps",
+      "status": "emerging",
+      "firstDetected": "2026-12-24",
+      "lastActive": "2026-12-24",
+      "cooledAt": null,
+      "rationale": "A Dec 23 Security Sales article citing a Verkada retail safety report reveals that 61% of retail workers have considered changing jobs after witnessing co-worker verbal threats, linking inadequate theft prevention measures to employee retention and workplace safety concerns. This demonstrates how retail security gaps are creating operational and HR impacts across the sector.",
+      "signalTypes": [
+        "source_authority",
+        "claim_magnitude"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/theft-prevention-keeps-shoppers-away-stores-verkada-retail-safety/622227/",
+          "title": "Lack of Theft Prevention Measures Keeps Shoppers Away From Stores",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "regional-fire-protection-market-consolidation-through-acquis",
+      "name": "Regional fire protection market consolidation through acquisition",
+      "status": "emerging",
+      "firstDetected": "2026-12-24",
+      "lastActive": "2026-12-24",
+      "cooledAt": null,
+      "rationale": "On Dec 23, Pye-Barker Fire & Safety acquired Cache Valley Fire Protection to strengthen fire protection offerings across Utah, southern Idaho, and southwest Wyoming. This signals continued consolidation within the regional fire protection market as larger integrators expand geographic coverage.",
+      "signalTypes": [
+        "claim_magnitude"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/pye-barker-fire-safety-acquires-cache-valley-fire-protection/622235/",
+          "title": "Pye-Barker Fire &#038; Safety Acquires Cache Valley Fire Protection, LLC",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-23"
         }
       ]
     },
