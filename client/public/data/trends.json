@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-12-24T04:13:23.974Z",
+  "lastRunAt": "2026-12-25T03:56:05.512Z",
   "trends": [
     {
       "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
       "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
       "status": "confirmed",
       "firstDetected": "2026-11-27",
-      "lastActive": "2026-12-24",
+      "lastActive": "2026-12-25",
       "cooledAt": null,
-      "rationale": "Critical Vite bug exploited to plant backdoors targeting AI coding tools like Claude Code and Codex, stealing credentials and tokens (Dec 14). Malicious Firefox extensions stole banking credentials from Banco do Brasil corporate customers (Dec 15). Bex supply chain attack dumped production secrets into GitHub Actions logs via credential-harvesting hooks (Dec 15). PyMilvus package version 3.0.6 on PyPI compromised with credential-harvesting hooks targeting AI and cloud developers (Dec 22).",
+      "rationale": "Critical Vite bug exploited to plant backdoors targeting AI coding tools like Claude Code and Codex, stealing credentials and tokens (Dec 14). Malicious Firefox extensions stole banking credentials from Banco do Brasil corporate customers (Dec 15). Bex supply chain attack dumped production secrets into GitHub Actions logs via credential-harvesting hooks (Dec 15). PyMilvus package version 3.0.6 on PyPI compromised with credential-harvesting hooks targeting AI and cloud developers (Dec 22). These incidents span multiple attack vectors and developer ecosystems.",
       "signalTypes": [],
       "articleCount": 14,
       "sources": [
@@ -107,7 +107,7 @@
       "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
       "status": "confirmed",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-24",
+      "lastActive": "2026-12-25",
       "cooledAt": null,
       "rationale": "Agentic attack on German engine diagnostics used Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds (Dec 15). NemesIIS attackers used ARTEX AI framework to hunt for machine keys and database credentials on compromised ASP.NET servers within seconds of initial access (Dec 12). Microsoft linked Ivanti credential abuse to AI-assisted Storm-3429 campaign targeting service principals since Dec 19 (Dec 22). These incidents demonstrate AI-powered attacks operating at machine speed, outpacing traditional response.",
       "signalTypes": [
@@ -201,9 +201,9 @@
       "name": "Ivanti cloud platform credential abuse enabling downstream Microsoft 365 compromise",
       "status": "emerging",
       "firstDetected": "2026-12-22",
-      "lastActive": "2026-12-24",
+      "lastActive": "2026-12-25",
       "cooledAt": null,
-      "rationale": "Ivanti suspended its cloud ITSM service after attackers accessed customer credential database (Dec 21). Microsoft disclosed AI-assisted Storm-3429 campaign targeting Ivanti service principals and application integrations in Entra ID tenants since Dec 19 (Dec 22). Attackers used stolen Ivanti credentials to create their own application secrets in Microsoft environments, leaving backdoors after credential rotation (Dec 23). Scylla attackers similarly regained access using stolen credentials already deleted from build systems (Dec 23).",
+      "rationale": "Ivanti suspended its cloud ITSM service after attackers accessed customer credential database (Dec 21). Microsoft disclosed AI-assisted Storm-3429 campaign targeting Ivanti service principals and application integrations in Entra ID tenants since Dec 19 (Dec 22). Attackers used stolen Ivanti credentials to create their own application secrets in Microsoft environments, leaving backdoors after credential rotation (Dec 23). Scylla attackers similarly regained access using stolen credentials already deleted from build systems (Dec 23), establishing a pattern where stolen credentials persist as security holes.",
       "signalTypes": [],
       "articleCount": 4,
       "sources": [
@@ -241,9 +241,9 @@
       "name": "Post-quantum cryptography acceleration driven by AI-discovered cryptographic weaknesses",
       "status": "emerging",
       "firstDetected": "2026-12-19",
-      "lastActive": "2026-12-24",
+      "lastActive": "2026-12-25",
       "cooledAt": null,
-      "rationale": "IBM accelerated its post-quantum cryptography migration timeline after recent warnings about AI-discovered cryptographic weaknesses, moving trust roots up to prioritize identity, digital signatures, and public/private keys (Dec 15). This represents a significant industry pivot by a major vendor to accelerate quantum-safe cryptography adoption before quantum threats mature, driven by new AI-based cryptanalysis capabilities.",
+      "rationale": "IBM accelerated its post-quantum cryptography migration timeline after recent warnings about AI-discovered cryptographic weaknesses, moving trust roots up to prioritize identity, digital signatures, and public/private keys (Dec 15). Dark Reading reported this represents a significant industry pivot by a major vendor, though only a single article substantiates the trend currently.",
       "signalTypes": [
         "source_authority",
         "velocity",
@@ -263,12 +263,173 @@
       ]
     },
     {
+      "id": "ai-powered-security-platform-maturation-driving-2027-industr",
+      "name": "AI-powered security platform maturation driving 2027 industry megatrends",
+      "status": "confirmed",
+      "firstDetected": "2026-12-23",
+      "lastActive": "2026-12-25",
+      "cooledAt": null,
+      "rationale": "SIA released report identifying 10 forces reshaping the security industry rooted in AI, software platforms and enterprise intelligence (Dec 16). Dark Reading published predictions on identity security 2027 highlighting agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and platform consolidation (Dec 22). SIA Security Market Index showed 4 of 5 citing positive conditions for 4th straight quarter (Dec 22). Multiple executive reflections from Honeywell, Axis, PSA Network, Convergint, and others discuss technology with staying power and industry evolution (Dec 9-22).",
+      "signalTypes": [
+        "source_authority",
+        "velocity"
+      ],
+      "articleCount": 7,
+      "sources": [
+        "Security Sales",
+        "Dark Reading"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/security-industry-association-2027-security-megatrends/622102/",
+          "title": "Security Industry Association Names 2027 Security Megatrends",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.securitysales.com/news/4-of-5-positive-conditions-security-market-index/622203/",
+          "title": "4 of 5 Cite Positive Conditions for 4th Straight Security Market Index",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/john-nemerofsky-sage-integration-2026-security-industry-reflections/622196/",
+          "title": "John Nemerofsky, SAGE Integration: 2026 Security Industry Reflections",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/tricia-parks-parks-associates-2026-reflections/622130/",
+          "title": "Tricia Parks, Founder, Parks Associates: 2026 Reflections",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+          "title": "Identity Security 2027: Four Predictions and Recommendations",
+          "source": "Dark Reading",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/merlin-guilbeau-electronic-security-association-2026-reflections/622219/",
+          "title": "Merlin Guilbeau, Electronic Security Association: 2026 Reflections",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/steve-partridge-honeywell-best-security-advice/622186/",
+          "title": "Steve Partridge, General Manager, Americas, Honeywell: Best Advice",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "retail-theft-prevention-as-business-driver-for-security-inve",
+      "name": "Retail theft prevention as business driver for security investment and customer retention",
+      "status": "emerging",
+      "firstDetected": "2026-12-24",
+      "lastActive": "2026-12-25",
+      "cooledAt": null,
+      "rationale": "Verkada retail safety report found that 61% of retail workers have considered changing jobs after witnessing co-worker verbal threats, with lack of theft prevention measures keeping shoppers away from stores (Dec 23). This frames physical security infrastructure as a customer retention and workforce retention tool rather than a compliance cost, potentially shifting how retailers evaluate physical security ROI.",
+      "signalTypes": [
+        "source_authority",
+        "claim_magnitude"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/theft-prevention-keeps-shoppers-away-stores-verkada-retail-safety/622227/",
+          "title": "Lack of Theft Prevention Measures Keeps Shoppers Away From Stores",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "security-integrator-m-a-consolidation-wave-with-focus-on-ent",
+      "name": "Security integrator M&A consolidation wave with focus on enterprise capabilities and geographic expansion",
+      "status": "emerging",
+      "firstDetected": "2026-12-25",
+      "lastActive": "2026-12-25",
+      "cooledAt": null,
+      "rationale": "Pye-Barker Fire & Safety acquired Cache Valley Fire Protection to strengthen fire protection offerings in Utah, Idaho, and Wyoming (Dec 23). Minuteman Security acquired Security Control Integrators to strengthen enterprise capabilities and expand Northeast presence (Dec 22). Security 101 added A&B Integrators of Raleigh to its franchise organization (Dec 21). These acquisitions from multiple platforms demonstrate strategic consolidation focused on enterprise scope and regional penetration.",
+      "signalTypes": [
+        "claim_magnitude",
+        "velocity"
+      ],
+      "articleCount": 3,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/pye-barker-fire-safety-acquires-cache-valley-fire-protection/622235/",
+          "title": "Pye-Barker Fire &#038; Safety Acquires Cache Valley Fire Protection, LLC",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.securitysales.com/news/minuteman-security-life-safety-security-control-integrators/622213/",
+          "title": "Minuteman Security &#038; Life Safety Adds Security Control Integrators",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.securitysales.com/news/security-101-adds-ab-integrators/622169/",
+          "title": "Security 101 Adds A&#038;B Integrators of Raleigh, North Carolina",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "credential-harvesting-and-lateral-movement-speed-accelerated",
+      "name": "Credential harvesting and lateral movement speed accelerated by AI-driven reconnaissance",
+      "status": "emerging",
+      "firstDetected": "2026-12-25",
+      "lastActive": "2026-12-25",
+      "cooledAt": null,
+      "rationale": "Citizen developer security article highlights how AI assistants expanded the credential layer across finance and marketing teams, with credential exposure now spanning non-technical users (Dec 15). Redis and ScyllaDB breaches demonstrate attackers regaining access using stolen credentials that had been rotated or deleted, showing persistence challenges (Dec 23). The pattern shows AI tools enabling faster credential hunting and exploitation across broader organizational surfaces.",
+      "signalTypes": [
+        "velocity",
+        "cross_topic"
+      ],
+      "articleCount": 3,
+      "sources": [
+        "The Hacker News"
+      ],
+      "articles": [
+        {
+          "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+          "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+          "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+          "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "2026-year-end-industry-reflections-highlight-underutilizatio",
       "name": "2026 year-end industry reflections highlight consolidation wave and market selectivity in security integrator M&A",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-10",
       "lastActive": "2026-12-24",
-      "cooledAt": null,
+      "cooledAt": "2026-12-25",
       "rationale": "Pye-Barker Fire & Safety acquired Cache Valley Fire Protection to strengthen fire protection offerings in Utah, Idaho, and Wyoming (Dec 23). Minuteman Security acquired Security Control Integrators to strengthen enterprise capabilities and expand Northeast presence (Dec 22). Security 101 added A&B Integrators of Raleigh to its franchise organization (Dec 21). Multiple executive reflections discuss acquisition criteria and business valuations from leaders at PSA Network, Bridgepoint Advisors, and other integrator platforms (Dec 9-21).",
       "signalTypes": [
         "source_authority",
@@ -381,10 +542,10 @@
     {
       "id": "k-12-emergency-response-gap-between-alerting-and-actual-inci",
       "name": "K-12 emergency response gap between alerting and actual incident response coordination",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-18",
       "lastActive": "2026-12-24",
-      "cooledAt": null,
+      "cooledAt": "2026-12-25",
       "rationale": "Security Sales published focused content on the gap between emergency alerting systems and actual coordinated response in K-12 schools, emphasizing that seconds matter and highlighting questions about wearable alerting, coordination, and reliability (Dec 17). A whitepaper makes both a case to school districts and a business case for security integrators serving those districts, positioning this as a market opportunity (Dec 14).",
       "signalTypes": [
         "source_authority",
@@ -407,87 +568,6 @@
           "title": "The Emergency Response Gap: An Integrator Business Case",
           "source": "Security Sales",
           "publishedAt": "2026-12-14"
-        }
-      ]
-    },
-    {
-      "id": "ai-powered-security-platform-maturation-driving-2027-industr",
-      "name": "AI-powered security platform maturation driving 2027 industry megatrends",
-      "status": "confirmed",
-      "firstDetected": "2026-12-23",
-      "lastActive": "2026-12-24",
-      "cooledAt": null,
-      "rationale": "SIA released report identifying 10 forces reshaping the security industry rooted in AI, software platforms and enterprise intelligence (Dec 16). Dark Reading published predictions on identity security 2027 highlighting agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and platform consolidation (Dec 22). SIA Security Market Index showed 4 of 5 citing positive conditions for 4th straight quarter (Dec 22). Multiple executive reflections discuss technology with staying power and industry evolution from leaders at Honeywell, Axis, PSA Network, and Convergint (Dec 9-22).",
-      "signalTypes": [
-        "source_authority",
-        "velocity"
-      ],
-      "articleCount": 6,
-      "sources": [
-        "Security Sales",
-        "Dark Reading"
-      ],
-      "articles": [
-        {
-          "url": "https://www.securitysales.com/news/security-industry-association-2027-security-megatrends/622102/",
-          "title": "Security Industry Association Names 2027 Security Megatrends",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-16"
-        },
-        {
-          "url": "https://www.securitysales.com/news/4-of-5-positive-conditions-security-market-index/622203/",
-          "title": "4 of 5 Cite Positive Conditions for 4th Straight Security Market Index",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-22"
-        },
-        {
-          "url": "https://www.securitysales.com/insights/john-nemerofsky-sage-integration-2026-security-industry-reflections/622196/",
-          "title": "John Nemerofsky, SAGE Integration: 2026 Security Industry Reflections",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-22"
-        },
-        {
-          "url": "https://www.securitysales.com/insights/tricia-parks-parks-associates-2026-reflections/622130/",
-          "title": "Tricia Parks, Founder, Parks Associates: 2026 Reflections",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-18"
-        },
-        {
-          "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-          "title": "Identity Security 2027: Four Predictions and Recommendations",
-          "source": "Dark Reading",
-          "publishedAt": "2026-12-22"
-        },
-        {
-          "url": "https://www.securitysales.com/insights/merlin-guilbeau-electronic-security-association-2026-reflections/622219/",
-          "title": "Merlin Guilbeau, Electronic Security Association: 2026 Reflections",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "retail-theft-prevention-as-business-driver-for-security-inve",
-      "name": "Retail theft prevention as business driver for security investment and customer retention",
-      "status": "emerging",
-      "firstDetected": "2026-12-24",
-      "lastActive": "2026-12-24",
-      "cooledAt": null,
-      "rationale": "Verkada retail safety report found that 61% of retail workers have considered changing jobs after witnessing co-worker verbal threats, with lack of theft prevention measures keeping shoppers away from stores (Dec 23). This frames security infrastructure as a customer retention and workforce retention tool rather than a compliance cost, potentially shifting how retailers evaluate physical security ROI.",
-      "signalTypes": [
-        "source_authority",
-        "claim_magnitude"
-      ],
-      "articleCount": 1,
-      "sources": [
-        "Security Sales"
-      ],
-      "articles": [
-        {
-          "url": "https://www.securitysales.com/news/theft-prevention-keeps-shoppers-away-stores-verkada-retail-safety/622227/",
-          "title": "Lack of Theft Prevention Measures Keeps Shoppers Away From Stores",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-23"
         }
       ]
     },
