@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-12-25T03:56:05.512Z",
+  "lastRunAt": "2026-12-26T03:54:20.564Z",
   "trends": [
     {
       "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
       "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
       "status": "confirmed",
       "firstDetected": "2026-11-27",
-      "lastActive": "2026-12-25",
+      "lastActive": "2026-12-26",
       "cooledAt": null,
-      "rationale": "Critical Vite bug exploited to plant backdoors targeting AI coding tools like Claude Code and Codex, stealing credentials and tokens (Dec 14). Malicious Firefox extensions stole banking credentials from Banco do Brasil corporate customers (Dec 15). Bex supply chain attack dumped production secrets into GitHub Actions logs via credential-harvesting hooks (Dec 15). PyMilvus package version 3.0.6 on PyPI compromised with credential-harvesting hooks targeting AI and cloud developers (Dec 22). These incidents span multiple attack vectors and developer ecosystems.",
+      "rationale": "Critical Vite bug exploited to plant backdoors targeting AI coding tools like Claude Code and Codex, stealing credentials and tokens (Dec 14). Malicious Firefox extensions stole banking credentials from Banco do Brasil corporate customers (Dec 15). Bex supply chain attack dumped production secrets into GitHub Actions logs via credential-harvesting hooks (Dec 15). PyMilvus package version 3.0.6 on PyPI compromised with credential-harvesting hooks targeting AI and cloud developers (Dec 22). These incidents span multiple attack vectors, developer ecosystems, and timeframes.",
       "signalTypes": [],
       "articleCount": 14,
       "sources": [
@@ -107,9 +107,9 @@
       "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
       "status": "confirmed",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-25",
+      "lastActive": "2026-12-26",
       "cooledAt": null,
-      "rationale": "Agentic attack on German engine diagnostics used Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds (Dec 15). NemesIIS attackers used ARTEX AI framework to hunt for machine keys and database credentials on compromised ASP.NET servers within seconds of initial access (Dec 12). Microsoft linked Ivanti credential abuse to AI-assisted Storm-3429 campaign targeting service principals since Dec 19 (Dec 22). These incidents demonstrate AI-powered attacks operating at machine speed, outpacing traditional response.",
+      "rationale": "Agentic attack on German engine diagnostics used Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds (Dec 15). Microsoft linked Ivanti credential abuse to AI-assisted Storm-3429 campaign targeting service principals and application integrations in Entra ID tenants since Dec 19 (Dec 22). Dark Reading covered these incidents demonstrating AI-powered attacks operating at machine speed, outpacing traditional response mechanisms.",
       "signalTypes": [
         "source_authority",
         "cross_topic",
@@ -198,12 +198,12 @@
     },
     {
       "id": "ivanti-cloud-platform-credential-abuse-enabling-downstream-m",
-      "name": "Ivanti cloud platform credential abuse enabling downstream Microsoft 365 compromise",
+      "name": "Ivanti cloud platform credential abuse enabling downstream Microsoft 365 compromise and persistent backdoors",
       "status": "emerging",
       "firstDetected": "2026-12-22",
-      "lastActive": "2026-12-25",
+      "lastActive": "2026-12-26",
       "cooledAt": null,
-      "rationale": "Ivanti suspended its cloud ITSM service after attackers accessed customer credential database (Dec 21). Microsoft disclosed AI-assisted Storm-3429 campaign targeting Ivanti service principals and application integrations in Entra ID tenants since Dec 19 (Dec 22). Attackers used stolen Ivanti credentials to create their own application secrets in Microsoft environments, leaving backdoors after credential rotation (Dec 23). Scylla attackers similarly regained access using stolen credentials already deleted from build systems (Dec 23), establishing a pattern where stolen credentials persist as security holes.",
+      "rationale": "Ivanti suspended its cloud ITSM service after attackers accessed customer credential database (Dec 21). Microsoft disclosed AI-assisted Storm-3429 campaign targeting Ivanti service principals and application integrations in Entra ID tenants since Dec 19 (Dec 22). Attackers used stolen Ivanti credentials to create their own application secrets in Microsoft environments, leaving backdoors that persist even after credential rotation (Dec 23). This three-day cascade demonstrates how single platform compromise enables cascading unauthorized access to downstream systems.",
       "signalTypes": [],
       "articleCount": 4,
       "sources": [
@@ -237,39 +237,13 @@
       ]
     },
     {
-      "id": "post-quantum-cryptography-acceleration-driven-by-ai-discover",
-      "name": "Post-quantum cryptography acceleration driven by AI-discovered cryptographic weaknesses",
-      "status": "emerging",
-      "firstDetected": "2026-12-19",
-      "lastActive": "2026-12-25",
-      "cooledAt": null,
-      "rationale": "IBM accelerated its post-quantum cryptography migration timeline after recent warnings about AI-discovered cryptographic weaknesses, moving trust roots up to prioritize identity, digital signatures, and public/private keys (Dec 15). Dark Reading reported this represents a significant industry pivot by a major vendor, though only a single article substantiates the trend currently.",
-      "signalTypes": [
-        "source_authority",
-        "velocity",
-        "claim_magnitude"
-      ],
-      "articleCount": 1,
-      "sources": [
-        "Dark Reading"
-      ],
-      "articles": [
-        {
-          "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-          "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-          "source": "Dark Reading",
-          "publishedAt": "2026-12-15"
-        }
-      ]
-    },
-    {
       "id": "ai-powered-security-platform-maturation-driving-2027-industr",
-      "name": "AI-powered security platform maturation driving 2027 industry megatrends",
+      "name": "AI-powered security platform maturation driving 2027 industry megatrends and market consolidation",
       "status": "confirmed",
       "firstDetected": "2026-12-23",
-      "lastActive": "2026-12-25",
+      "lastActive": "2026-12-26",
       "cooledAt": null,
-      "rationale": "SIA released report identifying 10 forces reshaping the security industry rooted in AI, software platforms and enterprise intelligence (Dec 16). Dark Reading published predictions on identity security 2027 highlighting agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and platform consolidation (Dec 22). SIA Security Market Index showed 4 of 5 citing positive conditions for 4th straight quarter (Dec 22). Multiple executive reflections from Honeywell, Axis, PSA Network, Convergint, and others discuss technology with staying power and industry evolution (Dec 9-22).",
+      "rationale": "SIA released report identifying 10 forces reshaping the security industry rooted in AI, software platforms and enterprise intelligence (Dec 16). Dark Reading published predictions on identity security 2027 highlighting agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and platform consolidation (Dec 22). SIA Security Market Index showed 4 of 5 citing positive conditions for 4th straight quarter (Dec 22). Multiple industry executives from Honeywell, Axis Communications, PSA Network, and Convergint provided year-end reflections citing technology with staying power.",
       "signalTypes": [
         "source_authority",
         "velocity"
@@ -329,9 +303,9 @@
       "name": "Retail theft prevention as business driver for security investment and customer retention",
       "status": "emerging",
       "firstDetected": "2026-12-24",
-      "lastActive": "2026-12-25",
+      "lastActive": "2026-12-26",
       "cooledAt": null,
-      "rationale": "Verkada retail safety report found that 61% of retail workers have considered changing jobs after witnessing co-worker verbal threats, with lack of theft prevention measures keeping shoppers away from stores (Dec 23). This frames physical security infrastructure as a customer retention and workforce retention tool rather than a compliance cost, potentially shifting how retailers evaluate physical security ROI.",
+      "rationale": "Verkada retail safety report found that 61% of retail workers have considered changing jobs after witnessing co-worker verbal threats, with lack of theft prevention measures keeping shoppers away from stores (Dec 23). This frames physical security infrastructure as a customer retention and workforce retention tool rather than a compliance cost, potentially shifting how retailers evaluate physical security ROI and justification.",
       "signalTypes": [
         "source_authority",
         "claim_magnitude"
@@ -354,9 +328,9 @@
       "name": "Security integrator M&A consolidation wave with focus on enterprise capabilities and geographic expansion",
       "status": "emerging",
       "firstDetected": "2026-12-25",
-      "lastActive": "2026-12-25",
+      "lastActive": "2026-12-26",
       "cooledAt": null,
-      "rationale": "Pye-Barker Fire & Safety acquired Cache Valley Fire Protection to strengthen fire protection offerings in Utah, Idaho, and Wyoming (Dec 23). Minuteman Security acquired Security Control Integrators to strengthen enterprise capabilities and expand Northeast presence (Dec 22). Security 101 added A&B Integrators of Raleigh to its franchise organization (Dec 21). These acquisitions from multiple platforms demonstrate strategic consolidation focused on enterprise scope and regional penetration.",
+      "rationale": "Pye-Barker Fire & Safety acquired Cache Valley Fire Protection to strengthen fire protection offerings in Utah, Idaho, and Wyoming (Dec 23). Minuteman Security acquired Security Control Integrators to strengthen enterprise capabilities and expand Northeast presence (Dec 22). Security 101 added A&B Integrators of Raleigh to its franchise organization (Dec 21). These acquisitions from multiple platforms across a three-day period demonstrate strategic consolidation focused on enterprise scope and regional penetration.",
       "signalTypes": [
         "claim_magnitude",
         "velocity"
@@ -387,12 +361,100 @@
       ]
     },
     {
+      "id": "post-quantum-cryptography-acceleration-driven-by-ai-discover",
+      "name": "Post-quantum cryptography acceleration driven by AI-discovered cryptographic weaknesses",
+      "status": "emerging",
+      "firstDetected": "2026-12-19",
+      "lastActive": "2026-12-26",
+      "cooledAt": null,
+      "rationale": "IBM accelerated its post-quantum cryptography migration timeline after recent warnings about AI-discovered cryptographic weaknesses, moving trust roots up to prioritize identity, digital signatures, and public/private keys (Dec 15). This represents a significant industry pivot by a major vendor to prioritize identity infrastructure in response to emerging AI-enabled cryptanalysis threats.",
+      "signalTypes": [
+        "source_authority",
+        "velocity",
+        "claim_magnitude"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "Dark Reading"
+      ],
+      "articles": [
+        {
+          "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+          "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+          "source": "Dark Reading",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "stolen-credentials-persisting-as-backdoors-after-rotation-an",
+      "name": "Stolen credentials persisting as backdoors after rotation and deletion creating detective challenges",
+      "status": "emerging",
+      "firstDetected": "2026-12-26",
+      "lastActive": "2026-12-26",
+      "cooledAt": null,
+      "rationale": "Redis confirmed stolen credentials were used to gain unauthorized access after breach, with attackers continuing attempts even after credentials were rotated (Dec 23). ScyllaDB attackers regained access using stolen credentials that had already been deleted from Jenkins build systems (Dec 23). These incidents demonstrate that credential rotation and deletion alone do not eliminate attacker access, forcing organizations to assume persistent compromise.",
+      "signalTypes": [
+        "velocity",
+        "cross_topic"
+      ],
+      "articleCount": 2,
+      "sources": [
+        "The Hacker News"
+      ],
+      "articles": [
+        {
+          "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+          "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+          "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "k-12-emergency-response-gap-creating-security-integrator-bus",
+      "name": "K-12 emergency response gap creating security integrator business opportunity",
+      "status": "emerging",
+      "firstDetected": "2026-12-26",
+      "lastActive": "2026-12-26",
+      "cooledAt": null,
+      "rationale": "Security Sales sponsored content on closing K-12 emergency response gaps highlighted that seconds matter in school emergencies and that alerting systems must include wearable alerting, coordination, and reliability (Dec 17). A related whitepaper makes both a school district business case and a business case for integrators serving districts (Dec 14). This frames physical security infrastructure as addressing operational gaps that create liability and safety risks.",
+      "signalTypes": [
+        "source_authority",
+        "claim_magnitude"
+      ],
+      "articleCount": 2,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/sponsored/alerting-isnt-responding-closing-the-gap-in-k-12-emergency-response/622141/",
+          "title": "Alerting Isn&#8217;t Responding: Closing the Gap in K-12 Emergency Response",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-17"
+        },
+        {
+          "url": "https://www.securitysales.com/insights/the-emergency-response-gap-an-integrator-business-case/622054/",
+          "title": "The Emergency Response Gap: An Integrator Business Case",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
       "id": "credential-harvesting-and-lateral-movement-speed-accelerated",
       "name": "Credential harvesting and lateral movement speed accelerated by AI-driven reconnaissance",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-25",
       "lastActive": "2026-12-25",
-      "cooledAt": null,
+      "cooledAt": "2026-12-26",
       "rationale": "Citizen developer security article highlights how AI assistants expanded the credential layer across finance and marketing teams, with credential exposure now spanning non-technical users (Dec 15). Redis and ScyllaDB breaches demonstrate attackers regaining access using stolen credentials that had been rotated or deleted, showing persistence challenges (Dec 23). The pattern shows AI tools enabling faster credential hunting and exploitation across broader organizational surfaces.",
       "signalTypes": [
         "velocity",
