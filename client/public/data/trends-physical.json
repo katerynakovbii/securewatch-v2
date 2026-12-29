@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-12-28T03:57:55.821Z",
+  "lastRunAt": "2026-12-29T01:23:24.305Z",
   "trends": [
     {
       "id": "year-end-industry-retrospective-and-forward-looking-strategy",
       "name": "Year-end industry retrospective and forward-looking strategy positioning",
       "status": "emerging",
       "firstDetected": "2026-12-09",
-      "lastActive": "2026-12-28",
+      "lastActive": "2026-12-29",
       "cooledAt": null,
-      "rationale": "Multiple vendor executives and industry associations released coordinated year-end reflections and 2027 positioning between Dec 15-23. Axis Communications executives Larry Newman (Dec 15) and Fredrik Nilsson (Dec 21), Convergint EVP Eric Yunag (Dec 16), and ESA's Merlin Guilbeau (Dec 23) all published reflections on 2026 and industry direction. ASIS International announced 2027 leadership (Dec 16) and SIA opened calls for 2027 conference speakers (Dec 15), demonstrating systematic strategic positioning across the integrator and vendor ecosystem.",
+      "rationale": "Four separate articles from Security Sales published between Dec 16-23 feature year-end reflections from major industry executives: Fredrik Nilsson (Axis Communications VP, Dec 21), Eric Yunag (Convergint EVP, Dec 16), and Merlin Guilbeau (Electronic Security Association, Dec 23). ASIS International also announced 2027 leadership on Dec 16. This coordinated wave of strategic positioning across vendors, integrators, and associations demonstrates systematic industry-wide retrospective and forward-planning activity.",
       "signalTypes": [
         "source_authority",
         "velocity"
@@ -127,9 +127,9 @@
       "name": "Physical security technology upgrade planning and phased implementation methodology",
       "status": "emerging",
       "firstDetected": "2026-12-19",
-      "lastActive": "2026-12-28",
+      "lastActive": "2026-12-29",
       "cooledAt": null,
-      "rationale": "A Dec 17 Security Sales article provides structured guidance on upgrading physical security technology, emphasizing a methodical sequence for security, IT, and facilities teams to coordinate technology selection and phased rollouts. This establishes cross-departmental alignment and planning discipline as an emerging best practice during technology transitions in an increasingly complex integrated environment.",
+      "rationale": "A Dec 17 Security Sales article provides structured guidance on upgrading physical security technology with emphasis on methodical sequencing for security, IT, and facilities team coordination. The article frames a phased rollout approach as a best practice for technology selection and implementation during complex integrated environment transitions.",
       "signalTypes": [
         "velocity",
         "source_authority",
@@ -153,9 +153,9 @@
       "name": "Compliance-driven access control modernization realizing broader security benefits",
       "status": "emerging",
       "firstDetected": "2026-12-22",
-      "lastActive": "2026-12-28",
+      "lastActive": "2026-12-29",
       "cooledAt": null,
-      "rationale": "A Dec 21 Dark Reading article documents SelectQuote's four-year SOX compliance initiative that yielded broader operational and security benefits through improved access control systems. This case study demonstrates how regulatory compliance drivers catalyze physical security infrastructure modernization and deliver tangible cross-functional organizational improvements beyond initial compliance scope.",
+      "rationale": "A Dec 21 Dark Reading case study documents SelectQuote's four-year SOX compliance initiative that generated broader operational and security improvements through access control system modernization. The article demonstrates how regulatory compliance serves as a catalyst for physical security infrastructure upgrades with measurable cross-functional organizational benefits.",
       "signalTypes": [
         "source_authority",
         "claim_magnitude",
@@ -179,9 +179,9 @@
       "name": "Retail security staffing and workplace safety driven by theft prevention gaps",
       "status": "emerging",
       "firstDetected": "2026-12-24",
-      "lastActive": "2026-12-28",
+      "lastActive": "2026-12-29",
       "cooledAt": null,
-      "rationale": "A Dec 23 Security Sales article citing a Verkada retail safety report reveals that 61% of retail workers have considered changing jobs after witnessing co-worker verbal threats, linking inadequate theft prevention measures to employee retention and workplace safety concerns. This demonstrates how retail security gaps are creating significant operational and HR impacts across the sector.",
+      "rationale": "A Dec 23 Security Sales article citing Verkada's retail safety report reveals 61% of retail workers have considered job changes after witnessing co-worker verbal threats, directly linking inadequate theft prevention to employee retention and workplace safety. This demonstrates how retail security gaps create significant operational and HR impacts.",
       "signalTypes": [
         "source_authority",
         "claim_magnitude"
@@ -204,9 +204,9 @@
       "name": "Regional fire protection market consolidation through acquisition",
       "status": "emerging",
       "firstDetected": "2026-12-24",
-      "lastActive": "2026-12-28",
+      "lastActive": "2026-12-29",
       "cooledAt": null,
-      "rationale": "On Dec 23, Pye-Barker Fire & Safety acquired Cache Valley Fire Protection to strengthen fire protection offerings across Utah, southern Idaho, and southwest Wyoming. This signals continued consolidation within the regional fire protection market as larger integrators expand geographic coverage and service capabilities.",
+      "rationale": "On Dec 23, Pye-Barker Fire & Safety acquired Cache Valley Fire Protection to expand service coverage across Utah, southern Idaho, and southwest Wyoming. This signals continued consolidation within the regional fire protection market as larger integrators strengthen geographic presence and service portfolios.",
       "signalTypes": [
         "claim_magnitude",
         "source_authority"
@@ -229,9 +229,9 @@
       "name": "Perimeter security design standards and crash-rating specifications for integrators",
       "status": "emerging",
       "firstDetected": "2026-12-25",
-      "lastActive": "2026-12-28",
+      "lastActive": "2026-12-29",
       "cooledAt": null,
-      "rationale": "A Dec 24 Security Sales article provides technical guidance on bollard vehicle protection, emphasizing crash ratings, penetration distances, and installation requirements for security integrators planning perimeter security. This signals growing focus on standardized technical specifications and best practices for perimeter vehicle barriers as a core competency for integrator education.",
+      "rationale": "A Dec 24 Security Sales article provides technical guidance on bollard vehicle protection emphasizing crash ratings, penetration distances, and installation requirements for security integrators. This signals growing focus on standardized technical specifications and best practices for perimeter vehicle barriers as a core integrator competency.",
       "signalTypes": [
         "cross_topic",
         "source_authority"
