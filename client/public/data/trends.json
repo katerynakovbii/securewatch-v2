@@ -1,16 +1,16 @@
 {
-  "lastRunAt": "2026-12-29T01:23:24.305Z",
+  "lastRunAt": "2026-12-30T13:26:36.943Z",
   "trends": [
     {
       "id": "credential-exposure-in-developer-platforms-and-ai-coding-too",
       "name": "Credential exposure in developer platforms and AI coding tools creating systemic risk",
       "status": "confirmed",
       "firstDetected": "2026-11-27",
-      "lastActive": "2026-12-29",
+      "lastActive": "2026-12-30",
       "cooledAt": null,
-      "rationale": "PyMilvus package version 3.0.6 on PyPI compromised with credential-harvesting hooks targeting AI and cloud developers (Dec 22). Nine backdoored AdalFlow releases on PyPI with stealer that survives uninstallation (Dec 28). React2Shell attacker stole LiteLLM master key with $1M budget and attempted to target AI infrastructure to steal credentials and compromise cloud accounts (Dec 28). These incidents span multiple Python package repositories within a single week, demonstrating a coordinated attack pattern against developer credential stores.",
+      "rationale": "PyMilvus package version 3.0.6 on PyPI compromised with credential-harvesting hooks targeting AI and cloud developers (Dec 22). Nine backdoored AdalFlow releases on PyPI with stealer surviving uninstallation (Dec 28). React2Shell attacker stole LiteLLM master key with $1M budget targeting AI infrastructure (Dec 28). Ansible Galaxy compromised with malicious collections stealing GitHub OAuth tokens (Dec 29). This represents a coordinated campaign pattern across multiple Python and automation package repositories within one week.",
       "signalTypes": [],
-      "articleCount": 16,
+      "articleCount": 17,
       "sources": [
         "The Hacker News",
         "Dark Reading"
@@ -111,6 +111,12 @@
           "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
           "source": "The Hacker News",
           "publishedAt": "2026-12-28"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+          "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-29"
         }
       ]
     },
@@ -119,9 +125,9 @@
       "name": "AI agents creating new unauthorized access and control risks requiring runtime enforcement",
       "status": "confirmed",
       "firstDetected": "2026-11-23",
-      "lastActive": "2026-12-29",
+      "lastActive": "2026-12-30",
       "cooledAt": null,
-      "rationale": "Microsoft linked Ivanti credential abuse to AI-assisted Storm-3429 campaign targeting service principals and application integrations in Entra ID tenants since Dec 19 (Dec 22). Dark Reading published identity security 2027 predictions highlighting agentic AI adoption and SOC-identity team collaboration as critical 2027 priorities (Dec 22). These incidents demonstrate AI-powered attacks operating at machine speed to abuse identity platforms, requiring new detection and response mechanisms.",
+      "rationale": "Microsoft linked Ivanti credential abuse to AI-assisted Storm-3429 campaign targeting service principals and application integrations in Entra ID tenants since Dec 19 (Dec 22). Dark Reading published identity security 2027 predictions highlighting agentic AI adoption and SOC-identity team collaboration as critical priorities (Dec 22). This demonstrates AI-powered attacks operating at machine speed to abuse identity platforms, requiring new detection and response mechanisms.",
       "signalTypes": [
         "source_authority",
         "cross_topic",
@@ -219,7 +225,7 @@
       "name": "Ivanti cloud platform credential abuse enabling downstream Microsoft 365 compromise and persistent backdoors",
       "status": "emerging",
       "firstDetected": "2026-12-22",
-      "lastActive": "2026-12-29",
+      "lastActive": "2026-12-30",
       "cooledAt": null,
       "rationale": "Ivanti suspended its cloud ITSM service after attackers accessed customer credential database (Dec 21). Microsoft disclosed AI-assisted Storm-3429 campaign targeting Ivanti service principals in Entra ID tenants since Dec 19 (Dec 22). Attackers created their own application secrets in Microsoft environments, leaving backdoors that persist even after credential rotation (Dec 23). This three-day cascade demonstrates how single platform compromise cascades to downstream systems with persistent access mechanisms.",
       "signalTypes": [],
@@ -255,12 +261,199 @@
       ]
     },
     {
+      "id": "stolen-credentials-persisting-as-backdoors-after-rotation-an",
+      "name": "Stolen credentials persisting as backdoors after rotation and deletion creating detective challenges",
+      "status": "emerging",
+      "firstDetected": "2026-12-26",
+      "lastActive": "2026-12-30",
+      "cooledAt": null,
+      "rationale": "Redis confirmed stolen credentials were used to gain unauthorized access with attackers continuing attempts even after credentials were rotated (Dec 23). ScyllaDB attackers regained access using stolen credentials that had already been deleted from Jenkins build systems (Dec 23). Hackers behind Ivanti breach created their own application secrets in Microsoft environments, leaving backdoors that persist even after credential rotation (Dec 23). These incidents demonstrate that standard credential remediation procedures are insufficient.",
+      "signalTypes": [
+        "velocity",
+        "cross_topic"
+      ],
+      "articleCount": 3,
+      "sources": [
+        "The Hacker News"
+      ],
+      "articles": [
+        {
+          "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+          "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+          "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+          "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "security-integrator-m-a-consolidation-wave-with-focus-on-ent",
+      "name": "Security integrator M&A consolidation wave with focus on enterprise capabilities and geographic expansion",
+      "status": "emerging",
+      "firstDetected": "2026-12-25",
+      "lastActive": "2026-12-30",
+      "cooledAt": null,
+      "rationale": "Pye-Barker Fire & Safety acquired Cache Valley Fire Protection to expand in Utah, Idaho, and Wyoming (Dec 23). Minuteman Security acquired Security Control Integrators to strengthen enterprise capabilities and expand Northeast presence (Dec 22). Security 101 added A&B Integrators of Raleigh to its franchise (Dec 21). StoneOne acquired EMCI Wireless and Com-Tech Telecommunications with six Florida branch locations (Dec 28). These acquisitions across four different platforms within one week demonstrate strategic consolidation focused on enterprise scope and regional penetration.",
+      "signalTypes": [
+        "claim_magnitude",
+        "velocity"
+      ],
+      "articleCount": 4,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/pye-barker-fire-safety-acquires-cache-valley-fire-protection/622235/",
+          "title": "Pye-Barker Fire &#038; Safety Acquires Cache Valley Fire Protection, LLC",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.securitysales.com/news/minuteman-security-life-safety-security-control-integrators/622213/",
+          "title": "Minuteman Security &#038; Life Safety Adds Security Control Integrators",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.securitysales.com/news/security-101-adds-ab-integrators/622169/",
+          "title": "Security 101 Adds A&#038;B Integrators of Raleigh, North Carolina",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.securitysales.com/news/stoneone-acquires-emci-wireless-com-tech-telecommunications/622279/",
+          "title": "StoneOne Acquires EMCI Wireless and Com-Tech Telecommunications",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "third-party-saas-platform-breaches-cascading-through-custome",
+      "name": "Third-party SaaS platform breaches cascading through customer infrastructure creating supply chain risk",
+      "status": "emerging",
+      "firstDetected": "2026-12-30",
+      "lastActive": "2026-12-30",
+      "cooledAt": null,
+      "rationale": "Apache Software Foundation breached via public Syncope demo exposing backups and credentials (Dec 30). Google confirmed attackers stole Gemini 4 AI model code via employee credential flaw in cloud testing environment (Dec 29). Citrix Endpoint Management cloud service breached with customer data copied and attackers urged all customers to rotate credentials (Dec 29). These incidents demonstrate how breaches of widely-used third-party platforms create systemic risk across customer bases and require broad remediation.",
+      "signalTypes": [],
+      "articleCount": 3,
+      "sources": [
+        "The Hacker News"
+      ],
+      "articles": [
+        {
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+          "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-30"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-29"
+        },
+        {
+          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "retail-theft-prevention-and-workplace-safety-as-customer-ret",
+      "name": "Retail theft prevention and workplace safety as customer retention and revenue protection drivers",
+      "status": "emerging",
+      "firstDetected": "2026-12-30",
+      "lastActive": "2026-12-30",
+      "cooledAt": null,
+      "rationale": "Verkada retail safety report found that 61% of retail workers considered changing jobs after witnessing co-worker verbal threats, with lack of theft prevention measures keeping shoppers away from stores (Dec 23). This frames physical security infrastructure as a customer retention and workforce retention tool, shifting how retailers evaluate physical security ROI from compliance cost to revenue protection and operational effectiveness.",
+      "signalTypes": [
+        "source_authority",
+        "claim_magnitude"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "Security Sales"
+      ],
+      "articles": [
+        {
+          "url": "https://www.securitysales.com/news/theft-prevention-keeps-shoppers-away-stores-verkada-retail-safety/622227/",
+          "title": "Lack of Theft Prevention Measures Keeps Shoppers Away From Stores",
+          "source": "Security Sales",
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "wordpress-ecosystem-under-coordinated-attack-combining-crede",
+      "name": "WordPress ecosystem under coordinated attack combining credential theft, ClickFix, and payment skimming",
+      "status": "emerging",
+      "firstDetected": "2026-12-30",
+      "lastActive": "2026-12-30",
+      "cooledAt": null,
+      "rationale": "Dark Reading reported SyncPress campaign combining credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers (Dec 23). This demonstrates convergence of multiple attack techniques targeting a single platform ecosystem, creating compounded risk for retail and small business sites.",
+      "signalTypes": [
+        "source_authority"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "Dark Reading"
+      ],
+      "articles": [
+        {
+          "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+          "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+          "source": "Dark Reading",
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "credential-phishing-targeting-gulf-strategic-sectors-suggest",
+      "name": "Credential phishing targeting Gulf strategic sectors suggesting geopolitical espionage escalation",
+      "status": "emerging",
+      "firstDetected": "2026-12-30",
+      "lastActive": "2026-12-30",
+      "cooledAt": null,
+      "rationale": "Cybersecurity researchers disclosed TA393, a suspected hack-for-hire group targeting government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia through targeted credential phishing (Dec 17). This represents espionage-motivated activity focused on strategic sectors in a specific region.",
+      "signalTypes": [
+        "source_authority"
+      ],
+      "articleCount": 1,
+      "sources": [
+        "The Hacker News"
+      ],
+      "articles": [
+        {
+          "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+          "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+          "source": "The Hacker News",
+          "publishedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
       "id": "ai-powered-security-platform-maturation-driving-2027-industr",
       "name": "AI-powered security platform maturation driving 2027 industry megatrends and market consolidation",
-      "status": "confirmed",
+      "status": "cooled",
       "firstDetected": "2026-12-23",
       "lastActive": "2026-12-29",
-      "cooledAt": null,
+      "cooledAt": "2026-12-30",
       "rationale": "SIA released report identifying 10 forces reshaping security industry rooted in AI, software platforms and enterprise intelligence (Dec 16). Dark Reading published predictions on identity security 2027 highlighting agentic AI adoption, platform consolidation, and SOC-identity team collaboration (Dec 22). SIA Security Market Index showed 4 of 5 citing positive conditions for 4th straight quarter, indicating strong industry confidence in technology-driven transformation (Dec 22). Multiple industry executives provided year-end reflections emphasizing technology with staying power.",
       "signalTypes": [
         "source_authority",
@@ -319,10 +512,10 @@
     {
       "id": "retail-theft-prevention-as-business-driver-for-security-inve",
       "name": "Retail theft prevention as business driver for security investment and customer retention",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-24",
       "lastActive": "2026-12-29",
-      "cooledAt": null,
+      "cooledAt": "2026-12-30",
       "rationale": "Verkada retail safety report found that 61% of retail workers considered changing jobs after witnessing co-worker verbal threats, with lack of theft prevention measures keeping shoppers away from stores (Dec 23). This frames physical security infrastructure as a customer retention and workforce retention tool, shifting how retailers evaluate physical security ROI from compliance cost to revenue protection and operational effectiveness.",
       "signalTypes": [
         "source_authority",
@@ -342,92 +535,12 @@
       ]
     },
     {
-      "id": "security-integrator-m-a-consolidation-wave-with-focus-on-ent",
-      "name": "Security integrator M&A consolidation wave with focus on enterprise capabilities and geographic expansion",
-      "status": "emerging",
-      "firstDetected": "2026-12-25",
-      "lastActive": "2026-12-29",
-      "cooledAt": null,
-      "rationale": "Pye-Barker Fire & Safety acquired Cache Valley Fire Protection to expand in Utah, Idaho, and Wyoming (Dec 23). Minuteman Security acquired Security Control Integrators to strengthen enterprise capabilities and expand Northeast presence (Dec 22). Security 101 added A&B Integrators of Raleigh to its franchise (Dec 21). StoneOne acquired EMCI Wireless and Com-Tech Telecommunications with six Florida branch locations (Dec 28). These acquisitions across four different platforms within one week demonstrate strategic consolidation focused on enterprise scope and regional penetration.",
-      "signalTypes": [
-        "claim_magnitude",
-        "velocity"
-      ],
-      "articleCount": 4,
-      "sources": [
-        "Security Sales"
-      ],
-      "articles": [
-        {
-          "url": "https://www.securitysales.com/news/pye-barker-fire-safety-acquires-cache-valley-fire-protection/622235/",
-          "title": "Pye-Barker Fire &#038; Safety Acquires Cache Valley Fire Protection, LLC",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-23"
-        },
-        {
-          "url": "https://www.securitysales.com/news/minuteman-security-life-safety-security-control-integrators/622213/",
-          "title": "Minuteman Security &#038; Life Safety Adds Security Control Integrators",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-22"
-        },
-        {
-          "url": "https://www.securitysales.com/news/security-101-adds-ab-integrators/622169/",
-          "title": "Security 101 Adds A&#038;B Integrators of Raleigh, North Carolina",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-21"
-        },
-        {
-          "url": "https://www.securitysales.com/news/stoneone-acquires-emci-wireless-com-tech-telecommunications/622279/",
-          "title": "StoneOne Acquires EMCI Wireless and Com-Tech Telecommunications",
-          "source": "Security Sales",
-          "publishedAt": "2026-12-28"
-        }
-      ]
-    },
-    {
-      "id": "stolen-credentials-persisting-as-backdoors-after-rotation-an",
-      "name": "Stolen credentials persisting as backdoors after rotation and deletion creating detective challenges",
-      "status": "emerging",
-      "firstDetected": "2026-12-26",
-      "lastActive": "2026-12-29",
-      "cooledAt": null,
-      "rationale": "Redis confirmed stolen credentials were used to gain unauthorized access with attackers continuing attempts even after credentials were rotated (Dec 23). ScyllaDB attackers regained access using stolen credentials that had already been deleted from Jenkins build systems (Dec 23). Hackers behind Ivanti breach created their own application secrets in Microsoft environments, leaving backdoors that persist even after credential rotation (Dec 23). These incidents demonstrate that credential rotation and deletion alone do not eliminate attacker access.",
-      "signalTypes": [
-        "velocity",
-        "cross_topic"
-      ],
-      "articleCount": 3,
-      "sources": [
-        "The Hacker News"
-      ],
-      "articles": [
-        {
-          "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-          "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-          "source": "The Hacker News",
-          "publishedAt": "2026-12-23"
-        },
-        {
-          "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-          "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-          "source": "The Hacker News",
-          "publishedAt": "2026-12-23"
-        },
-        {
-          "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-          "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-          "source": "The Hacker News",
-          "publishedAt": "2026-12-23"
-        }
-      ]
-    },
-    {
       "id": "college-sports-venue-security-requires-distinct-operational-",
       "name": "College sports venue security requires distinct operational approach from professional sports",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-29",
       "lastActive": "2026-12-29",
-      "cooledAt": null,
+      "cooledAt": "2026-12-30",
       "rationale": "Security Sales published analysis that securing college sports stadiums and arenas requires different tactics than professional venues, covering parking, tailgating, ticketing, and screening operations (Dec 28). This represents a niche but specific segment within physical security requiring integrators to develop specialized venue security competencies distinct from enterprise and retail models.",
       "signalTypes": [
         "cross_topic",
@@ -449,10 +562,10 @@
     {
       "id": "video-storage-sizing-and-codec-selection-becoming-critical-i",
       "name": "Video storage sizing and codec selection becoming critical integrator presales competency",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-29",
       "lastActive": "2026-12-29",
-      "cooledAt": null,
+      "cooledAt": "2026-12-30",
       "rationale": "Security Sales published guidance that integrators must size recorders before quoting cameras, covering storage calculations based on resolution, codec, retention days, and recording mode (Dec 21). This represents a shift toward integrators developing technical capacity planning expertise to prevent costly oversizing or undersizing of infrastructure.",
       "signalTypes": [
         "cross_topic"
@@ -473,10 +586,10 @@
     {
       "id": "wordpress-attack-ecosystem-combining-credential-theft-clickf",
       "name": "WordPress attack ecosystem combining credential theft, ClickFix, and payment skimming",
-      "status": "emerging",
+      "status": "cooled",
       "firstDetected": "2026-12-29",
       "lastActive": "2026-12-29",
-      "cooledAt": null,
+      "cooledAt": "2026-12-30",
       "rationale": "Dark Reading reported SyncPress campaign combining credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers (Dec 23). This demonstrates convergence of multiple attack techniques targeting a single platform ecosystem, creating compounded risk for retail and small business sites.",
       "signalTypes": [
         "claim_magnitude",
