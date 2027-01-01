@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-12-31T04:26:32.380Z",
+  "lastRunAt": "2027-01-01T04:43:26.095Z",
   "trends": [
     {
       "id": "year-end-industry-retrospective-and-forward-looking-strategy",
       "name": "Year-end industry retrospective and forward-looking strategy positioning",
       "status": "emerging",
       "firstDetected": "2026-12-09",
-      "lastActive": "2026-12-31",
+      "lastActive": "2027-01-01",
       "cooledAt": null,
-      "rationale": "Five articles from Security Sales published between Dec 21-29 feature year-end reflections from major industry executives: Tim Palmquist (Milestone Systems VP Americas, Dec 29), Paul Timm (Allegion Director of Education Safety, Dec 29), Merlin Guilbeau (Electronic Security Association, Dec 23), and Fredrik Nilsson (Axis Communications VP Americas, Dec 21). This coordinated wave of strategic positioning across camera vendors, access control manufacturers, integrators, and industry associations demonstrates systematic industry-wide retrospective and forward-planning activity at year-end.",
+      "rationale": "Five articles from Security Sales published between Dec 21-29 feature year-end reflections from major industry executives: Tim Palmquist (Milestone Systems VP Americas, Dec 29), Paul Timm (Allegion Director of Education Safety, Dec 29), Merlin Guilbeau (Electronic Security Association, Dec 23), and Fredrik Nilsson (Axis Communications VP Americas, Dec 21). This coordinated wave of strategic positioning across camera vendors, access control manufacturers, and industry associations demonstrates systematic industry-wide retrospective and forward-planning activity at year-end.",
       "signalTypes": [
         "source_authority",
         "velocity"
@@ -139,7 +139,7 @@
       "name": "Compliance-driven access control modernization realizing broader security benefits",
       "status": "emerging",
       "firstDetected": "2026-12-22",
-      "lastActive": "2026-12-31",
+      "lastActive": "2027-01-01",
       "cooledAt": null,
       "rationale": "A Dec 21 Dark Reading case study documents SelectQuote's four-year SOX compliance initiative that generated broader operational and security improvements through access control system modernization. The article demonstrates how regulatory compliance serves as a catalyst for physical security infrastructure upgrades with measurable cross-functional organizational benefits.",
       "signalTypes": [
@@ -165,12 +165,13 @@
       "name": "Retail security staffing and workplace safety driven by theft prevention gaps",
       "status": "emerging",
       "firstDetected": "2026-12-24",
-      "lastActive": "2026-12-31",
+      "lastActive": "2027-01-01",
       "cooledAt": null,
       "rationale": "A Dec 23 Security Sales article citing Verkada's retail safety report reveals 61% of retail workers have considered job changes after witnessing co-worker verbal threats, directly linking inadequate theft prevention to employee retention and workplace safety. This demonstrates how retail security gaps create significant operational and HR impacts.",
       "signalTypes": [
         "source_authority",
-        "claim_magnitude"
+        "claim_magnitude",
+        "cross_topic"
       ],
       "articleCount": 1,
       "sources": [
@@ -187,12 +188,12 @@
     },
     {
       "id": "regional-fire-protection-market-consolidation-through-acquis",
-      "name": "Regional fire protection market consolidation through acquisition",
+      "name": "Regional fire protection market consolidation through acquisition and M&A valuation shift",
       "status": "emerging",
       "firstDetected": "2026-12-24",
-      "lastActive": "2026-12-31",
+      "lastActive": "2027-01-01",
       "cooledAt": null,
-      "rationale": "On Dec 23, Pye-Barker Fire & Safety acquired Cache Valley Fire Protection to expand service coverage across Utah, southern Idaho, and southwest Wyoming. Additionally, a Dec 30 article forecasts that fire inspection revenue will become a deciding factor in M&A valuations and integrator acquisitions by 2027. These signals demonstrate continued consolidation within the regional fire protection market as larger integrators strengthen geographic presence and service portfolios.",
+      "rationale": "On Dec 23, Pye-Barker Fire & Safety acquired Cache Valley Fire Protection to expand service coverage across Utah, southern Idaho, and southwest Wyoming. A Dec 30 Security Sales article forecasts that fire inspection revenue will become a deciding factor in M&A valuations and integrator acquisitions by 2027. These signals demonstrate continued consolidation within the regional fire protection market as larger integrators strengthen geographic presence and service portfolios.",
       "signalTypes": [
         "claim_magnitude",
         "source_authority"
@@ -221,7 +222,7 @@
       "name": "Perimeter security design standards and crash-rating specifications for integrators",
       "status": "emerging",
       "firstDetected": "2026-12-25",
-      "lastActive": "2026-12-31",
+      "lastActive": "2027-01-01",
       "cooledAt": null,
       "rationale": "A Dec 24 Security Sales article provides technical guidance on bollard vehicle protection emphasizing crash ratings, penetration distances, and installation requirements for security integrators. This signals growing focus on standardized technical specifications and best practices for perimeter vehicle barriers as a core integrator competency.",
       "signalTypes": [
